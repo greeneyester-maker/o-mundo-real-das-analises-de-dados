@@ -1,0 +1,35 @@
+﻿# Dependencias
+node_modules/
+.npm
+
+# Variaveis de ambiente (nunca versionar)
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Build (gerado em CI pelo GitHub Actions)
+dist/
+
+# Copias locais do livro em arquivo unico (regeraveis via npm run build)
+ABRIR-O-LIVRO-AQUI.html
+Desvendendo_o_Mundo_da_An*lise_de_Dados.html
+
+# Logs e cache
+*.log
+npm-debug.log*
+.cache/
+.vite/
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Material-fonte das ilustracoes (nao versionado; usado localmente)
+imagens/

@@ -1,0 +1,347 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================
+   DESIGN SYSTEM espelhado do portfólio
+   https://jose-cabral-perfil-profissional.lovable.app/#perfil
+   ============================================================ */
+
+:root {
+  --radius: 0.5rem;
+
+  --background: oklch(100% 0 0);
+  --foreground: oklch(22% 0.006 260);
+  --card: oklch(100% 0 0);
+  --card-foreground: var(--foreground);
+  --popover: oklch(100% 0 0);
+  --popover-foreground: var(--foreground);
+  --primary: #92400e;
+  --primary-foreground: #ffffff;
+  --secondary: oklch(95% 0.003 260);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(96.9% 0.003 260);
+  --muted-foreground: oklch(51% 0.008 260);
+  --accent: #fffbeb;
+  --accent-foreground: #92400e;
+  --border: oklch(90% 0.004 260);
+  --input: var(--border);
+  --ring: #b45309;
+
+  --hero-surface: #f9f1e4;
+  --header-surface: oklch(100% 0 0 / 0.88);
+
+  --ink: oklch(19% 0.003 260);
+  --ink-foreground: oklch(98% 0.002 260);
+  --ink-muted: oklch(74% 0.006 260);
+  --ink-accent: #fbbf24;
+  --ink-border: oklch(34% 0.004 260);
+
+  /* paleta de categorias — azul cobalto (alinha ao cristal da capa) */
+  --cat-caso: #b45309;
+  --cat-trajetoria: #92400e;
+  --cat-ia: #d97706;
+  --cat-desafio: #78350f;
+  --cat-plano90: #92400e;
+  --cat-referencias: #78716c;
+}
+
+.dark {
+  --background: oklch(19% 0.003 260);
+  --foreground: oklch(98% 0.002 260);
+  --card: oklch(24% 0.004 260);
+  --card-foreground: var(--foreground);
+  --popover: oklch(24% 0.004 260);
+  --popover-foreground: var(--foreground);
+  --primary: #f59e0b;
+  --primary-foreground: #451a03;
+  --secondary: oklch(23% 0.004 260);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(23% 0.004 260);
+  --muted-foreground: oklch(73% 0.006 260);
+  --accent: rgba(245, 158, 11, 0.12);
+  --accent-foreground: #fbbf24;
+  --border: oklch(34% 0.004 260);
+  --input: var(--border);
+  --ring: #fbbf24;
+
+  /* superfície do hero deve acompanhar o tema (senão texto claro fica ilegível) */
+  --hero-surface: #0f172a;
+  --header-surface: oklch(19% 0.003 260 / 0.88);
+
+  --cat-caso: #fbbf24;
+  --cat-trajetoria: #f59e0b;
+  --cat-ia: #fbbf24;
+  --cat-desafio: #f59e0b;
+  --cat-plano90: #f59e0b;
+  --cat-referencias: #a8a29e;
+}
+
+/* ============================================================
+   CAPA (Hero) — ilustração hero-bg.png
+   Imersiva: a ilustração cobre a lateral direita de cima a
+   baixo, funde com o fundo do card sem linha de corte e, no
+   modo escuro, o fundo claro da imagem desaparece no azul
+   profundo — so o cristal brilhando.
+   ============================================================ */
+@layer components {
+  /* ============================================================
+     CAPA (Hero) — ilustração hero-bg.jpeg
+     A imagem cobre a lateral direita e se funde com o fundo da capa
+     (sem linha de corte). Um véu graduado protege o texto do lado
+     esquerdo; no modo escuro a imagem clara é contida para o cristal
+     não ofuscar a leitura.
+     Paleta própria deste livro (azul cobalto): --hero-surface é
+     #f9f1e4 no claro e #0f172a no escuro.
+     ============================================================ */
+  .hero-capa {
+    position: relative;
+    isolation: isolate;
+    background-color: var(--hero-surface);
+  }
+
+  /* camada 1 — a ilustração (decorativa: alt vazio, sem leitor de tela) */
+  .hero-capa-img {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+    pointer-events: none;
+  }
+
+  /* camada 2 — fusão com o fundo + proteção do texto */
+  .hero-capa::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background-image: linear-gradient(
+      to right,
+      #f9f1e4 0%,
+      #f9f1e4 38%,
+      rgba(236, 239, 241, 0.25) 66%,
+      transparent 100%
+    );
+  }
+
+  /* Modo escuro: a imagem clara perde brilho e ganha véus que a
+     aproximam da superfície escura da capa. */
+  .dark .hero-capa-img {
+    filter: brightness(0.62) saturate(1.15);
+  }
+
+  .dark .hero-capa::after {
+    background-image:
+      linear-gradient(
+        to right,
+        #0f172a 0%,
+        #0f172a 36%,
+        rgba(11, 19, 43, 0.45) 62%,
+        rgba(11, 19, 43, 0.8) 100%
+      ),
+      linear-gradient(
+        to top,
+        rgba(11, 19, 43, 0.35) 0%,
+        rgba(11, 19, 43, 0.55) 45%,
+        rgba(11, 19, 43, 0.9) 100%
+      );
+  }
+
+  /* Tablet: ilustração proporcional, ancorada no canto inferior direito */
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .hero-capa-img {
+      top: auto;
+      left: auto;
+      width: 45%;
+      height: 78%;
+      object-position: right bottom;
+    }
+  }
+
+  /* Mobile: tela cheia com véu — a imagem fica atrás do texto,
+     que mantém contraste total. */
+  @media (max-width: 767px) {
+    .hero-capa::after {
+      background-image: linear-gradient(
+        to bottom,
+        #f9f1e4 0%,
+        rgba(236, 239, 241, 0.92) 10%,
+        rgba(236, 239, 241, 0.55) 48%,
+        rgba(236, 239, 241, 0.55) 62%,
+        rgba(236, 239, 241, 0.92) 90%,
+        #f9f1e4 100%
+      );
+    }
+
+    .dark .hero-capa::after {
+      background-image: linear-gradient(
+        to bottom,
+        #0f172a 0%,
+        rgba(11, 19, 43, 0.95) 10%,
+        rgba(11, 19, 43, 0.6) 48%,
+        rgba(11, 19, 43, 0.6) 62%,
+        rgba(11, 19, 43, 0.95) 90%,
+        #0f172a 100%
+      );
+    }
+  }
+}
+
+@theme inline {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-hero: var(--hero-surface);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-accent: var(--ink-accent);
+  --color-ink-border: var(--ink-border);
+  --color-caso: var(--cat-caso);
+  --color-trajetoria: var(--cat-trajetoria);
+  --color-ia: var(--cat-ia);
+  --color-desafio: var(--cat-desafio);
+  --color-plano90: var(--cat-plano90);
+  --color-referencias: var(--cat-referencias);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+/* ---------- conforto de leitura ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+html[data-font-size="p"] {
+  --reading-size: 15.5px;
+  --reading-leading: 1.72;
+}
+html[data-font-size="m"] {
+  --reading-size: 17.5px;
+  --reading-leading: 1.76;
+}
+html[data-font-size="g"] {
+  --reading-size: 20px;
+  --reading-leading: 1.8;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+/* scrollbar discreta, alinhada ao sistema */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+/* termo de glossário interativo */
+/* iOS: campo com fonte < 16px faz o Safari dar zoom na pagina toda.
+   Regra global de seguranca para nao repetir o bug. */
+input,
+textarea,
+select {
+  font-size: 16px;
+}
+@media (min-width: 640px) {
+  input,
+  textarea,
+  select {
+    font-size: 0.95rem;
+  }
+}
+
+.glossary-term {
+  position: relative;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: help;
+  border-bottom: 1px dashed color-mix(in oklch, var(--primary) 55%, transparent);
+  transition: background-color 0.15s ease;
+  border-radius: 3px;
+  padding: 0 1px;
+}
+.glossary-term:hover,
+.glossary-term[data-open="true"] {
+  background: color-mix(in oklch, var(--primary) 14%, transparent);
+}
+
+@keyframes glossary-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.glossary-pop {
+  animation: glossary-in 0.14s ease-out;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.animate-fade-in {
+  animation: fade-in 0.18s ease-out;
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-slide-up {
+  animation: slide-up 0.22s ease-out;
+}
