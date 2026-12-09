@@ -66,7 +66,7 @@
   --ring: #fbbf24;
 
   /* superfície do hero deve acompanhar o tema (senão texto claro fica ilegível) */
-  --hero-surface: #09090b;
+  --hero-surface: #17120c;
   --header-surface: rgba(9, 9, 11, 0.88);
 
   --cat-caso: #fbbf24;
@@ -138,16 +138,16 @@
     background-image:
       linear-gradient(
         to right,
-        #09090b 0%,
-        #09090b 36%,
-        rgba(11, 19, 43, 0.45) 62%,
-        rgba(11, 19, 43, 0.8) 100%
+        #17120c 0%,
+        #17120c 36%,
+        rgba(23, 18, 12, 0.45) 62%,
+        rgba(23, 18, 12, 0.8) 100%
       ),
       linear-gradient(
         to top,
-        rgba(11, 19, 43, 0.35) 0%,
-        rgba(11, 19, 43, 0.55) 45%,
-        rgba(11, 19, 43, 0.9) 100%
+        rgba(23, 18, 12, 0.35) 0%,
+        rgba(23, 18, 12, 0.55) 45%,
+        rgba(23, 18, 12, 0.9) 100%
       );
   }
 
@@ -180,11 +180,11 @@
     .dark .hero-capa::after {
       background-image: linear-gradient(
         to bottom,
-        #09090b 0%,
-        rgba(11, 19, 43, 0.95) 10%,
-        rgba(11, 19, 43, 0.6) 48%,
-        rgba(11, 19, 43, 0.6) 62%,
-        rgba(11, 19, 43, 0.95) 90%,
+        #17120c 0%,
+        rgba(23, 18, 12, 0.95) 10%,
+        rgba(23, 18, 12, 0.6) 48%,
+        rgba(23, 18, 12, 0.6) 62%,
+        rgba(23, 18, 12, 0.95) 90%,
         #09090b 100%
       );
     }
