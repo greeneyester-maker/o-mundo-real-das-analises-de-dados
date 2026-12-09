@@ -2,8 +2,8 @@ import { RotateCcw, ArrowRight, BookMarked, Clock3, LayoutGrid, Sparkles } from 
 import { ChapterAudioPlayer, EXTRA_AUDIO } from "./ChapterAudioPlayer";
 import { SimpleAudioPlayer } from "./SimpleAudioPlayer";
 
-/** Ilustração de fundo da capa (public/hero-bg.png), ancorada à direita. */
-const HERO_BG = `${import.meta.env.BASE_URL}hero-bg.png`;
+/** Ilustração de fundo da capa (public/hero-bg.jpeg), ancorada à direita. */
+const HERO_BG = `${import.meta.env.BASE_URL}hero-bg.jpeg`;
 import type { Chapter } from "@/data/types";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
