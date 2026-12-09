@@ -98,6 +98,12 @@
     position: relative;
     isolation: isolate;
     background-color: var(--hero-surface);
+    /* mesma presenca do padrao da trilogia: hero de ~736px em qualquer
+       conteudo, com o bloco de texto centralizado verticalmente */
+    min-height: 46rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 
   /* camada 1 — a ilustração (decorativa: alt vazio, sem leitor de tela) */
@@ -110,6 +116,9 @@
     object-fit: cover;
     object-position: right center;
     pointer-events: none;
+    /* imagem suavizada: blur leve + saturacao menor para a arte ficar
+       como presenca ambiente, nao como elemento brigando com o texto */
+    filter: blur(1.5px) saturate(0.92) brightness(1.03);
   }
 
   /* camada 2 — fusão com o fundo + proteção do texto */
@@ -123,7 +132,7 @@
       to right,
       #eceff1 0%,
       #eceff1 38%,
-      rgba(236, 239, 241, 0.25) 66%,
+      rgba(236, 239, 241, 0.35) 66%,
       transparent 100%
     );
   }
@@ -131,7 +140,7 @@
   /* Modo escuro: a imagem clara perde brilho e ganha véus que a
      aproximam da superfície escura da capa. */
   .dark .hero-capa-img {
-    filter: brightness(0.62) saturate(1.15);
+    filter: brightness(0.62) saturate(1.1) blur(1.5px);
   }
 
   .dark .hero-capa::after {
