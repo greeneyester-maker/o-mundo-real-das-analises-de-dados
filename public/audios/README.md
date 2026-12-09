@@ -1,53 +1,51 @@
-# Áudios do Site-Livro — "A Revolução dos Dados na Era da IA"
+# Áudios do Site-Livro — "O Mundo Real das Análises de Dados" (Livro 3)
 
 Coloque os arquivos **nesta pasta** (`public/audios/`). O mapa em
-`src/components/book/ChapterAudioPlayer.tsx` já aponta para eles.
+`src/components/book/ChapterAudioPlayer.tsx` tem os nomes já comentados — basta
+preencher quando o autor gravar.
 
 Enquanto um arquivo não existir, o player mostra o aviso discreto
 "Áudio resumo em breve" / "Podcast em breve" — a interface não quebra.
 
-## Faixa "Resumo" (síntese rápida, < 2 min) — **entregue**
+## Faixa "Resumo" (síntese rápida, < 2 min)
 
 | Seção do site | Arquivo |
 |---|---|
-| Prefácio | `resumo_revolucao_dados_cap00_prefacio.m4a` |
-| Capítulo 1 | `resumo_revolucao_dados_cap01.m4a` |
-| Capítulo 2 | `resumo_revolucao_dados_cap02.m4a` |
-| Capítulo 3 | `resumo_revolucao_dados_cap03.m4a` |
-| Capítulo 4 | `resumo_revolucao_dados_cap04.m4a` |
-| Capítulo 5 | `resumo_revolucao_dados_cap05.m4a` |
-| Capítulo 6 | `resumo_revolucao_dados_cap06.m4a` |
-| Capítulo 7 | `resumo_revolucao_dados_cap07.m4a` |
-| Capítulo 8 | `resumo_revolucao_dados_cap08.m4a` |
-| Capítulo 9 | `resumo_revolucao_dados_cap09.m4a` |
-| Capítulo 10 | `resumo_revolucao_dados_cap10.m4a` |
-| Capítulo 11 | `resumo_revolucao_dados_cap11.m4a` |
-| Capítulo Final (Aprenda Mais) | `resumo_revolucao_dados_cap12_final.m4a` |
+| Prefácio | `resumo_mundo_real_cap00_prefacio.m4a` |
+| Capítulo 1 | `resumo_mundo_real_cap01.m4a` |
+| Capítulo 2 | `resumo_mundo_real_cap02.m4a` |
+| Capítulo 3 | `resumo_mundo_real_cap03.m4a` |
+| Capítulo 4 | `resumo_mundo_real_cap04.m4a` |
+| Capítulo 5 | `resumo_mundo_real_cap05.m4a` |
+| Capítulo 6 | `resumo_mundo_real_cap06.m4a` |
+| Capítulo 7 | `resumo_mundo_real_cap07.m4a` |
+| Capítulo 8 | `resumo_mundo_real_cap08.m4a` |
+| Capítulo 9 | `resumo_mundo_real_cap09.m4a` |
+| Capítulo 10 | `resumo_mundo_real_cap10.m4a` |
+| Capítulo 11 | `resumo_mundo_real_cap11.m4a` |
 
-## Faixa "Podcast" (conversa com exemplos e metáforas extras) — **em entrega gradual**
+## Faixa "Podcast" (conversa com exemplos e metáforas extras)
 
-Mesmo padrão, troque `resumo_` por `podcast_`:
+Mesmo padrão, troque `resumo_` por `podcast_`. Se uma seção ficar sem podcast, o player
+mostra a pílula **Podcast** desabilitada — a interface não quebra.
 
-| Seção do site | Arquivo |
+## Extras (faixa única)
+
+| Seção | Arquivo |
 |---|---|
-| Prefácio | `podcast_revolucao_dados_cap00_prefacio.m4a` |
-| Capítulo 1 | `podcast_revolucao_dados_cap01.m4a` |
-| … | … |
-| Capítulo 11 | `podcast_revolucao_dados_cap11.m4a` |
-| Capítulo Final | `podcast_revolucao_dados_cap12_final.m4a` |
-
-Se uma seção ficar sem podcast, o player mostra a pílula **Podcast** desabilitada,
-com o título "Podcast deste capítulo em breve" — a interface não quebra.
+| Capa (boas-vindas) | `capa_boas_vindas.m4a` |
+| Encerramento (Aprenda Mais) | `encerramento.m4a` |
 
 ## Como publicar
 
 1. Salve os arquivos nesta pasta com os nomes das tabelas.
-2. Rode `python publicar.py` (ou me avise — eu rodo e subo).
-3. O player aparece sozinho no capítulo, com as duas faixas.
+2. Preencha as entradas em `src/components/book/ChapterAudioPlayer.tsx`
+   (`CHAPTER_AUDIO` e `EXTRA_AUDIO`).
+3. Rode `python publicar.py` — o player aparece sozinho no capítulo, com as duas faixas.
 
 ## Notas
 
 - Formato **M4A (AAC)** — toca em todos os navegadores modernos.
-- Para trocar um áudio depois: substitua o arquivo mantendo o mesmo nome e repita o passo 2.
+- Para trocar um áudio depois: substitua o arquivo mantendo o mesmo nome e repita o passo 3.
 - Ao alternar entre Resumo e Podcast, o player pausa a faixa anterior, zera o tempo e
   atualiza a duração exibida — nunca dispara reprodução automática.
