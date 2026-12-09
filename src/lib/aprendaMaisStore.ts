@@ -1,24 +1,27 @@
 import { useSyncExternalStore } from "react";
 
 /**
- * Respostas das perguntas da secao "Aprenda Mais".
- * Salvas no localStorage do leitor (chaves aprenda_mais_q1..q4) e
- * espelhadas num store em memoria para as caixas se atualizarem juntas
- * (copy/clear), sem prop-drilling.
+ * Respostas das perguntas da secao "Aprenda Mais" e das caixas de reflexão
+ * dos capítulos. Salvas no localStorage do leitor com prefixo "l3-" (livro 3)
+ * para não misturar com os livros 1 e 2, que dividem a mesma origem no
+ * GitHub Pages, e espelhadas num store em memória para as caixas se
+ * atualizarem juntas (copy/clear), sem prop-drilling.
  */
 
+const PREFIXO = "l3-";
+
 export const AM_KEYS = [
-  "aprenda_mais_q1",
-  "aprenda_mais_q2",
-  "aprenda_mais_q3",
-  "aprenda_mais_q4",
+  "l3-aprenda_mais_q1",
+  "l3-aprenda_mais_q2",
+  "l3-aprenda_mais_q3",
+  "l3-aprenda_mais_q4",
 ] as const;
 
 export const AM_QUESTIONS: { key: string; title: string }[] = [
-  { key: "aprenda_mais_q1", title: "Pergunta 1 — Os números batem na sua empresa?" },
-  { key: "aprenda_mais_q2", title: "Pergunta 2 — Você confia no número sem conferir?" },
-  { key: "aprenda_mais_q3", title: "Pergunta 3 — Seu gráfico vai direto ao ponto?" },
-  { key: "aprenda_mais_q4", title: "Pergunta 4 — O que você pode passar para a IA?" },
+  { key: "l3-aprenda_mais_q1", title: "Pergunta 1 — Os números batem na sua empresa?" },
+  { key: "l3-aprenda_mais_q2", title: "Pergunta 2 — Você confia no número sem conferir?" },
+  { key: "l3-aprenda_mais_q3", title: "Pergunta 3 — Seu gráfico vai direto ao ponto?" },
+  { key: "l3-aprenda_mais_q4", title: "Pergunta 4 — O que você pode passar para a IA?" },
 ];
 
 let values: Record<string, string> = {};
@@ -49,11 +52,11 @@ function persist(): void {
 }
 
 export function getAnswer(key: string): string {
-  return values[key] ?? "";
+  return values[PREFIXO + key] ?? "";
 }
 
 export function setAnswer(key: string, value: string): void {
-  values[key] = value;
+  values[PREFIXO + key] = value;
   persist();
   emit();
 }
@@ -97,6 +100,7 @@ export async function copyAnswers(): Promise<boolean> {
 }
 
 export function useAnswer(key: string): string {
+  const k = PREFIXO + key;
   return useSyncExternalStore(
     (listener) => {
       listeners.add(listener);
@@ -104,7 +108,7 @@ export function useAnswer(key: string): string {
         listeners.delete(listener);
       };
     },
-    () => values[key] ?? "",
+    () => values[k] ?? "",
     () => "",
   );
 }

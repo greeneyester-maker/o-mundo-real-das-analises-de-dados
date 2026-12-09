@@ -15,11 +15,13 @@ import { PixModal } from "@/components/book/PixModal";
 
 export default function App() {
   const { theme, toggle } = useTheme();
-  const [fontSize, setFontSize] = useLocalStorageString<FontSize>("book-font-size", "m");
-  const [readIds, setReadIds] = useLocalStorage<string[]>("book-read", []);
-  const [checked, setChecked] = useLocalStorage<Record<string, boolean>>("book-checklists", {});
-  const [collapsed, setCollapsed] = useLocalStorage<boolean>("book-sidebar-collapsed", false);
-  const [lastChapterId, setLastChapterId] = useLocalStorageString<string>("book-last-chapter", "");
+  // livro 3: chaves com prefixo proprio — a origem do GitHub Pages eh compartilhada
+  // com os livros 1 e 2, e sem prefixo o progresso de um vazaria no outro.
+  const [fontSize, setFontSize] = useLocalStorageString<FontSize>("l3-book-font-size", "m");
+  const [readIds, setReadIds] = useLocalStorage<string[]>("l3-book-read", []);
+  const [checked, setChecked] = useLocalStorage<Record<string, boolean>>("l3-book-checklists", {});
+  const [collapsed, setCollapsed] = useLocalStorage<boolean>("l3-book-sidebar-collapsed", false);
+  const [lastChapterId, setLastChapterId] = useLocalStorageString<string>("l3-book-last-chapter", "");
   const { route, navigate } = useHashRoute();
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);

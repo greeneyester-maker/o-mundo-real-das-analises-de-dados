@@ -10,7 +10,7 @@
 
 ### O organograma diz quem manda. O mapa real diz quem decide. Por que os dois quase nunca coincidem?
 
-*Pergunta para você: Na sua empresa, a última decisão importante sobre dados foi tomada por quem estava no topo do organograma?*
+*Pergunta para você: Segundo a seção, quais são as cinco perguntas em que o organograma e o mapa real dão respostas diferentes?*
 
 Todo mundo já viu o organograma: caixinhas arrumadas, linhas retas, uma pirâmide limpa que sobe do analista até o presidente. Ele é honesto sobre reporte e dishonest sobre poder. Foi desenhado para o RH, para o relatório anual e para o crachá de visita — não para explicar por que uma demanda morreu numa quinta-feira sem que ninguém a negasse formalmente. Conhecê-lo é necessário; confiar nele é ingênuo.
 
@@ -34,7 +34,7 @@ E um aviso aos puros: ler o mapa real não é fazer política. É cartografia. O
 
 ### Se a decisão não nasce na sala de reunião, onde ela nasce?
 
-*Pergunta para você: Onde, concretamente, nasceu a última decisão de dados que você viu ser tomada — na reunião ou antes dela?*
+*Pergunta para você: Segundo a seção, onde nasce a decisão de dados — e o que a reunião oficial representa?*
 
 A decisão nasce antes. Nasce no corredor entre uma reunião e outra, na conversa de cinco minutos antes do diretor entrar na sala, no e-mail das 23h que só duas pessoas leram, no alinhamento por mensagem que o grupo inteiro finge não existir. A reunião oficial é o batismo: ela celebra uma decisão que já foi tomada em outro lugar. Quem não entende isso chega à reunião preparado para convencer — e chega tarde.
 
@@ -42,23 +42,19 @@ A cadeia de comando, quando respeitada, é o que faz a informação sobreviver �
 
 Há um sintoma que denuncia a cadeia quebrada antes de qualquer falha de número: a duplicidade de pedido. Dois gestores cobram o mesmo entregável, com recortes diferentes e prazos diferentes, e ninguém sabe que o outro também pediu. O analista, pressionado pelos dois, entrega duas versões do mesmo número — e a reunião em que os dois números aparecem juntos é a constrangedora comemoração da desorganização. Preparar-se para isso é simples: perguntar, sempre, quem mais está esperando o mesmo número.
 
-```diagrama: A cadeia formal e a cadeia real da decisão
+```fluxo: A cadeia formal e a cadeia real da decisão
 
-  ORGANOGRAMA FORMAL                 MAPA REAL DE DECISÃO
-  +---------------------+           +------------------------+
-  | VP pede o número    |           | quem SEGURA o          |
-  |        |            |           |   orçamento da área    |
-  | Diretor traduz      |           | quem a diretoria       |
-  |        |            |           |   consulta ANTES       |
-  | Gerente filtra      |           | quem sobreviveu à      |
-  |        |            |           |   última reestruturação|
-  | Analista entrega    |           | quem decide no         |
-  +---------------------+           |   corredor             |
-          |                        +------------------------+
-          v                                  |
-  número nasce com 4 leituras                v
-  e 0 contexto oficial          A DECISÃO NASCE AQUI —
-                                 a reunião só assina
+## Organograma formal
+VP pede o número
+Diretor traduz
+Gerente filtra
+Analista entrega
+
+## Mapa real de decisão
+Quem segura o orçamento da área
+Quem a diretoria consulta antes
+Quem sobreviveu à reestruturação
+Quem decide no corredor
 ```
 
 O mapa real também explica o fenômeno mais frustrante da profissão: a demanda que morre sem ser negada. Ninguém disse não. O gerente não respondeu, o diretor não priorizou, o VP esqueceu — e o analista fica meses cobrando uma aprovação que nunca existiu. A demanda não morreu por incapacidade: morreu porque o mapa real mostrou, para quem decide, que ela não valia o custo político de ser priorizada. Ler esse sinal cedo economiza o recurso mais escasso do analista: a credibilidade gasta em trabalho que ninguém queria.
@@ -67,7 +63,7 @@ O mapa real também explica o fenômeno mais frustrante da profissão: a demanda
 
 ### Como se lê, na prática, o mapa de influência de uma empresa?
 
-*Pergunta para você: Quem, na sua empresa, consegue fazer uma demanda atravessar três áreas em uma tarde?*
+*Pergunta para você: Segundo o que vimos acima, quais são as três pistas que diferenciam o mapa real de decisão do organograma formal?*
 
 Existem três pistas confiáveis para ler o mapa real, e nenhuma delas está no organograma. A primeira é o orçamento: quem aprova gasto sem comitê tem poder de decisão, não importa o cargo. A segunda é a informação: quem recebe o relatório antes de todos, ou sabe do resultado antes da publicação, está mais perto do centro. A terceira é a crise: numa reestruturação, quem manteve a equipe e o assento revela onde a empresa realmente apostou — o organograma mentirá, a crise não.
 
@@ -83,7 +79,7 @@ E há um dever que vem com a leitura: nunca usar o mapa para culpar o mensageiro
 
 ### Quando o número sai errado, por que a culpa nunca sobe nem desce — ela sempre para no mensageiro?
 
-*Pergunta para você: Na última vez que um número errado apareceu numa reunião, quem foi cobrado — quem criou a condição do erro ou quem o entregou?*
+*Pergunta para você: Segundo o texto, para onde vai a culpa quando o número sai errado — e onde ela nunca pousa?*
 
 Desenhe o fluxo. A reunião começa, o número está errado, e a culpa viaja por um caminho previsível: se falta prazo, a culpa é do analista; se falta ferramenta, a culpa é do analista, que cobra a TI; se a ferramenta é nova e o resultado é absurdo, a culpa é da própria ferramenta — e, modernamente, da inteligência artificial que a alimenta; se o dado de entrada veio torto, a culpa é da área de negócio, que só descobre que era dona do dado quando ele quebra. Em nenhum desses caminhos a culpa pousa onde deveria: no processo que permitiu que um número sem dono chegasse a uma reunião com poder de decisão.
 
@@ -91,20 +87,18 @@ Esse fluxo tem um nome clássico em toda organização: o mensageiro é o bode e
 
 O silo é o combustível desse fluxo. Cada área defende o seu número como se defendesse um filho — e, na prática, defende mesmo: o número da área é a prova do trabalho da área. Quando duas áreas trazem dois números para a mesma reunião, ninguém está mentindo: cada uma está certa dentro da sua própria régua. O problema é que a reunião transforma divergência de régua em julgamento de caráter, e a pessoa que está no meio — o analista — paga pela régua que ela não escolheu.
 
-```diagrama: O fluxograma da culpa — para onde ela vai quando o número sai errado
+```fluxo: O fluxograma da culpa
 
-  número errado na reunião
-        |
-        +--> "faltou prazo" .............. culpa do ANALISTA
-        +--> "faltou ferramenta" ......... culpa do ANALISTA + TI
-        +--> "a IA errou" ................ culpa da FERRAMENTA
-        +--> "o negócio mandou torto" .... culpa da ÁREA (some na próxima reunião)
-        +--> "ninguém foi avisado" ....... culpa de TODOS = culpa de NINGUÉM
-        |
-        v
-  onde a culpa NUNCA pousa:
-  no processo que deixou um número sem dono
-  chegar a uma reunião com poder de decisão
+## O caminho que a culpa viaja hoje
+Faltou prazo — culpa do analista
+Faltou ferramenta — culpa do analista e da TI
+A IA errou — culpa da ferramenta
+O negócio mandou torto — culpa da área, que some na próxima reunião
+Ninguém foi avisado — culpa de todos, que é culpa de ninguém
+
+## Onde ela deveria pousar
+No processo que deixou um número sem dono chegar a uma reunião com poder de decisão
+Aí o mensageiro deixa de ser réu — e a má notícia chega a tempo de ser útil
 ```
 
 A saída não é inocência coletiva — é desenho. O antídoto para o fluxograma da culpa é fazer a culpa pousar em algo que possa ser consertado: uma definição sem dono, um prazo sem negociação, um dado sem selo de confiabilidade. Quando o erro volta a ser tratado como falha de processo, o mensageiro para de ser réu e volta a ser o profissional que entrega a má notícia mais cedo — que é o único jeito de a má notícia chegar a tempo de ser útil.
@@ -115,7 +109,7 @@ A saída não é inocência coletiva — é desenho. O antídoto para o fluxogra
 
 ### Como desenhar os dois mapas da sua área sem parecer que está fazendo política?
 
-*Pergunta para você: O que você mudaria na sua entrega de amanhã se soubesse, com certeza, quem decide o quê antes da reunião começar?*
+*Pergunta para você: Quais são os cinco passos do protocolo para desenhar os dois mapas da sua área?*
 
 Desenhar os mapas leva uma tarde e não precisa de permissão de ninguém. Comece pelo organograma oficial — esse você já tem. Depois, numa folha ao lado, liste quem decide de fato: quem aprova prazo, quem aprova escopo, quem valida número, quem fala com quem manda. Quando os dois mapas divergirem, marque os pontos de divergência: são exatamente as falhas por onde as demandas morrem e as culpas nascem.
 

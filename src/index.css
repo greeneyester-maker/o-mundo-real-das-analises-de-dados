@@ -11,70 +11,70 @@
   --radius: 0.5rem;
 
   --background: oklch(100% 0 0);
-  --foreground: oklch(22% 0.006 260);
+  --foreground: #18181b; /* zinc-900 — texto principal no modo claro */
   --card: oklch(100% 0 0);
   --card-foreground: var(--foreground);
   --popover: oklch(100% 0 0);
   --popover-foreground: var(--foreground);
-  --primary: #92400e;
+  --primary: #d97706;
   --primary-foreground: #ffffff;
-  --secondary: oklch(95% 0.003 260);
+  --secondary: #f8fafc;
   --secondary-foreground: var(--foreground);
-  --muted: oklch(96.9% 0.003 260);
-  --muted-foreground: oklch(51% 0.008 260);
-  --accent: #fffbeb;
-  --accent-foreground: #92400e;
-  --border: oklch(90% 0.004 260);
+  --muted: #f8fafc;
+  --muted-foreground: #475569;
+  --accent: #f8fafc;
+  --accent-foreground: #b45309;
+  --border: #e2e8f0;
   --input: var(--border);
-  --ring: #b45309;
+  --ring: #d97706;
 
-  --hero-surface: #f9f1e4;
+  --hero-surface: #eceff1;
   --header-surface: oklch(100% 0 0 / 0.88);
 
-  --ink: oklch(19% 0.003 260);
-  --ink-foreground: oklch(98% 0.002 260);
-  --ink-muted: oklch(74% 0.006 260);
+  --ink: #09090b;
+  --ink-foreground: #fafafa;
+  --ink-muted: #a1a1aa;
   --ink-accent: #fbbf24;
-  --ink-border: oklch(34% 0.004 260);
+  --ink-border: #2e2e33;
 
   /* paleta de categorias — azul cobalto (alinha ao cristal da capa) */
-  --cat-caso: #b45309;
-  --cat-trajetoria: #92400e;
-  --cat-ia: #d97706;
-  --cat-desafio: #78350f;
-  --cat-plano90: #92400e;
-  --cat-referencias: #78716c;
+  --cat-caso: #d97706;
+  --cat-trajetoria: #475569;
+  --cat-ia: #b45309;
+  --cat-desafio: #09090b;
+  --cat-plano90: #d97706;
+  --cat-referencias: #64748b;
 }
 
 .dark {
-  --background: oklch(19% 0.003 260);
+  --background: #09090b;
   --foreground: oklch(98% 0.002 260);
-  --card: oklch(24% 0.004 260);
+  --card: #18181b;
   --card-foreground: var(--foreground);
-  --popover: oklch(24% 0.004 260);
+  --popover: #18181b;
   --popover-foreground: var(--foreground);
   --primary: #f59e0b;
-  --primary-foreground: #451a03;
-  --secondary: oklch(23% 0.004 260);
+  --primary-foreground: #18181b;
+  --secondary: #1f1f23;
   --secondary-foreground: var(--foreground);
-  --muted: oklch(23% 0.004 260);
-  --muted-foreground: oklch(73% 0.006 260);
-  --accent: rgba(245, 158, 11, 0.12);
+  --muted: #1f1f23;
+  --muted-foreground: #a1a1aa;
+  --accent: #27272a;
   --accent-foreground: #fbbf24;
-  --border: oklch(34% 0.004 260);
+  --border: #2e2e33;
   --input: var(--border);
   --ring: #fbbf24;
 
   /* superfície do hero deve acompanhar o tema (senão texto claro fica ilegível) */
-  --hero-surface: #0f172a;
-  --header-surface: oklch(19% 0.003 260 / 0.88);
+  --hero-surface: #09090b;
+  --header-surface: rgba(9, 9, 11, 0.88);
 
   --cat-caso: #fbbf24;
-  --cat-trajetoria: #f59e0b;
+  --cat-trajetoria: #a1a1aa;
   --cat-ia: #fbbf24;
-  --cat-desafio: #f59e0b;
-  --cat-plano90: #f59e0b;
-  --cat-referencias: #a8a29e;
+  --cat-desafio: #e4e4e7;
+  --cat-plano90: #fbbf24;
+  --cat-referencias: #71717a;
 }
 
 /* ============================================================
@@ -92,7 +92,7 @@
      esquerdo; no modo escuro a imagem clara é contida para o cristal
      não ofuscar a leitura.
      Paleta própria deste livro (azul cobalto): --hero-surface é
-     #f9f1e4 no claro e #0f172a no escuro.
+     #eceff1 no claro e #09090b no escuro.
      ============================================================ */
   .hero-capa {
     position: relative;
@@ -121,8 +121,8 @@
     pointer-events: none;
     background-image: linear-gradient(
       to right,
-      #f9f1e4 0%,
-      #f9f1e4 38%,
+      #eceff1 0%,
+      #eceff1 38%,
       rgba(236, 239, 241, 0.25) 66%,
       transparent 100%
     );
@@ -138,8 +138,8 @@
     background-image:
       linear-gradient(
         to right,
-        #0f172a 0%,
-        #0f172a 36%,
+        #09090b 0%,
+        #09090b 36%,
         rgba(11, 19, 43, 0.45) 62%,
         rgba(11, 19, 43, 0.8) 100%
       ),
@@ -168,24 +168,24 @@
     .hero-capa::after {
       background-image: linear-gradient(
         to bottom,
-        #f9f1e4 0%,
+        #eceff1 0%,
         rgba(236, 239, 241, 0.92) 10%,
         rgba(236, 239, 241, 0.55) 48%,
         rgba(236, 239, 241, 0.55) 62%,
         rgba(236, 239, 241, 0.92) 90%,
-        #f9f1e4 100%
+        #eceff1 100%
       );
     }
 
     .dark .hero-capa::after {
       background-image: linear-gradient(
         to bottom,
-        #0f172a 0%,
+        #09090b 0%,
         rgba(11, 19, 43, 0.95) 10%,
         rgba(11, 19, 43, 0.6) 48%,
         rgba(11, 19, 43, 0.6) 62%,
         rgba(11, 19, 43, 0.95) 90%,
-        #0f172a 100%
+        #09090b 100%
       );
     }
   }
@@ -303,7 +303,7 @@ select {
 }
 .glossary-term:hover,
 .glossary-term[data-open="true"] {
-  background: color-mix(in oklch, var(--primary) 14%, transparent);
+  background: transparent;
 }
 
 @keyframes glossary-in {

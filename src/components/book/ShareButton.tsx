@@ -5,7 +5,7 @@ import { QRCodeSVG } from "qrcode.react";
 import { Button } from "@/components/ui/button";
 
 const SITE = "https://greeneyester-maker.github.io/revolucao-dos-dados/";
-const LIVRO = "A Revolução dos Dados na Era da IA";
+const LIVRO = "O Mundo Real das Análises de Dados";
 
 interface ShareButtonProps {
   chapterId: string;

@@ -25,7 +25,7 @@ export function SupportCard({ onSupport, chapterLabel }: SupportCardProps) {
         </div>
         <SupportButton
           onSupport={onSupport}
-          className="shrink-0 bg-[#92400e] text-white hover:bg-[#78350f]"
+          className="shrink-0 bg-[#d97706] text-white hover:bg-[#b45309]"
         />
       </div>
     </section>

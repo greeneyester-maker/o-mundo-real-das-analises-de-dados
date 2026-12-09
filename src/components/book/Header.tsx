@@ -52,7 +52,7 @@ export function Header({
           </span>
           <span className="hidden min-w-0 flex-col leading-none sm:flex">
             <span className="truncate text-[13px] font-extrabold tracking-tight">
-              A Revolução dos Dados na Era da IA
+              O Mundo Real das Análises de Dados
             </span>
             <span className="truncate text-[10px] font-medium text-muted-foreground">
               José Cabral · edição digital

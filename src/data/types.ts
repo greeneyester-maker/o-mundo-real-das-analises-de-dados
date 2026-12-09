@@ -63,10 +63,11 @@ export type BookBlock =
       rows: string[][];
     }
   | {
-      type: "diagrama";
+      type: "fluxo";
       id: string;
       title?: string;
-      lines: string[];
+      /** Colunas lado a lado: a 1a em tom neutro (formal/problema), a 2a em ambar (real/solucao). */
+      columns: { label: string; steps: string[] }[];
     }
   | {
       type: "question";

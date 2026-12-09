@@ -7,7 +7,7 @@ export function Footer() {
     <footer className="mt-10 border-t border-border py-8">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <div>
-          <p className="text-sm font-bold">A Revolução dos Dados na Era da IA: o que a máquina absorve e o que sobra para você</p>
+          <p className="text-sm font-bold">O Mundo Real das Análises de Dados: desmistificando o que acontece nos bastidores das empresas</p>
           <p className="text-xs text-muted-foreground">
             José Cabral · São Paulo, 2026 · Edição digital interativa — leitura completa na web.
           </p>

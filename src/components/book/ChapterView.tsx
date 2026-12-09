@@ -12,6 +12,7 @@ import { SupportCard } from "./SupportCard";
 import { FigureCard } from "./FigureCard";
 import { BookFigure } from "./BookFigure";
 import { QuestionBlock } from "./QuestionBlock";
+import { FluxoCard } from "./FluxoCard";
 import { CHAPTER_AUDIO, ChapterAudioPlayer, EXTRA_AUDIO } from "./ChapterAudioPlayer";
 import { SimpleAudioPlayer } from "./SimpleAudioPlayer";
 import { FIGURE_SOURCES } from "@/data/figures";
@@ -197,50 +198,6 @@ function QuestionNumber({ text }: { text: string }) {
   );
 }
 
-/**
- * Caixa branca: espaco para o leitor anotar a resposta ANTES de ler os
- * paragrafos (formato das materias de estudo). Fica salva no navegador.
- */
-function AnswerBox({ storageKey }: { storageKey: string }) {
-  const chave = "resposta-" + storageKey;
-  const [valor, setValor] = useState<string>(() => {
-    try {
-      return localStorage.getItem(chave) ?? "";
-    } catch {
-      return "";
-    }
-  });
-  return (
-    <div className="mt-2 mb-5 rounded-md border border-border bg-card p-3">
-      <textarea
-        value={valor}
-        onChange={(e) => {
-          setValor(e.target.value);
-          // a caixa cresce conforme a pessoa escreve
-          const el = e.target;
-          el.style.height = "auto";
-          el.style.height = el.scrollHeight + "px";
-          try {
-            localStorage.setItem(chave, e.target.value);
-          } catch {
-            /* navegacao privada: segue sem salvar */
-          }
-        }}
-        ref={(el) => {
-          if (el) {
-            el.style.height = "auto";
-            el.style.height = el.scrollHeight + "px";
-          }
-        }}
-        rows={1}
-        aria-label="Anote sua resposta depois de ler"
-        placeholder="Anote sua resposta depois de ler..."
-        className="w-full min-h-[1.6em] resize-none overflow-hidden border-0 bg-transparent p-0 text-base leading-relaxed text-foreground outline-none placeholder:text-muted-foreground/60 focus:ring-0"
-      />
-    </div>
-  );
-}
-
 /** Alternância manual Lido / Não lido no rodapé do capítulo. */
 function ReadToggle({
   isRead,
@@ -401,20 +358,15 @@ function BlockRenderer({
 }) {
   switch (block.type) {
     case "recap":
+      // recapitulação: mesma caixa única das perguntas (título + um campo)
       return (
         <div id={block.id} className="scroll-mt-24">
-          <div className="flex gap-2.5">
-            <span
-              aria-hidden="true"
-              className="mt-[0.35em] h-1.5 w-1.5 shrink-0 rounded-full bg-primary"
-            />
-            <div className="min-w-0 flex-1">
-              <p className="text-[0.98em] font-medium leading-relaxed text-foreground">
-                {block.text}
-              </p>
-              <AnswerBox storageKey={chapterId + "-" + block.id} />
-            </div>
-          </div>
+          <QuestionBlock
+            id={block.id + "-q"}
+            title="Pergunta para você"
+            text={block.text}
+            storageKey={chapterId + "-" + block.id}
+          />
         </div>
       );
     case "heading":
@@ -431,14 +383,13 @@ function BlockRenderer({
                   boldLead={false}
                 />
               </h3>
-              <AnswerBox storageKey={chapterId + "-" + block.id} />
             </div>
           );
         }
         return (
           <h2
             id={block.id}
-            className="scroll-mt-24 mt-8 border-l-4 border-l-primary bg-primary/5 py-2 pl-3 pr-2 text-[1.28em] font-extrabold tracking-tight first:mt-0"
+            className="scroll-mt-24 mt-8 border-l-4 border-l-primary bg-muted py-2 pl-3 pr-2 text-[1.28em] font-extrabold tracking-tight first:mt-0"
           >
             <QuestionNumber text={block.text} />
             <RichText
@@ -465,7 +416,7 @@ function BlockRenderer({
       return (
         <h2
           id={block.id}
-          className="scroll-mt-24 mt-8 border-l-4 border-l-primary bg-primary/5 py-2 pl-3 pr-2 text-[1.28em] font-extrabold tracking-tight first:mt-0"
+          className="scroll-mt-24 mt-8 border-l-4 border-l-primary bg-muted py-2 pl-3 pr-2 text-[1.28em] font-extrabold tracking-tight first:mt-0"
         >
           <RichText
             text={block.text}
@@ -503,7 +454,7 @@ function BlockRenderer({
       return (
         <blockquote
           id={block.id}
-          className="scroll-mt-24 rounded-lg border-l-4 border-l-primary bg-accent/60 px-5 py-4 text-[1.05em] font-semibold"
+          className="scroll-mt-24 rounded-lg border-l-4 border-l-primary bg-muted px-5 py-4 text-[1.05em] font-semibold"
         >
           <RichText
             text={block.text}
@@ -535,7 +486,7 @@ function BlockRenderer({
                 {block.headers.map((h, i) => (
                   <th
                     key={i}
-                    className="border border-border bg-primary/5 px-3 py-2 text-left align-bottom font-bold text-primary"
+                    className="border border-border bg-muted px-3 py-2 text-left align-bottom font-bold text-[#b45309] dark:text-[#fbbf24]"
                   >
                     <RichText text={h} glossary={glossary} onOpenGlossary={onOpenGlossary} boldLead={false} />
                   </th>
@@ -556,21 +507,13 @@ function BlockRenderer({
           </table>
         </div>
       );
-    case "diagrama":
+    case "fluxo":
       return (
-        <div
-          id={block.id}
-          className="scroll-mt-24 overflow-hidden rounded-lg border border-border border-l-4 border-l-primary bg-muted/40"
-        >
-          {block.title && (
-            <p className="border-b border-border/60 px-4 pb-2 pt-3 text-[0.8em] font-bold uppercase tracking-wide text-primary">
-              {block.title}
-            </p>
-          )}
-          <pre className="overflow-x-auto px-4 py-3 font-mono text-[0.76em] leading-relaxed text-foreground/90">
-            {block.lines.join("\n")}
-          </pre>
-        </div>
+        <FluxoCard
+          block={block}
+          glossary={glossary}
+          onOpenGlossary={onOpenGlossary}
+        />
       );
     case "box":
       if (block.category !== "referencias" && block.category !== "licao") {

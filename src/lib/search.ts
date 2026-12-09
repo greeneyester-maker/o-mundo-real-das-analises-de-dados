@@ -5,7 +5,7 @@ export interface SearchHit {
   chapterId: string;
   chapterLabel: string;
   blockId: string;
-  kind: "chapter" | "box" | "paragraph" | "heading" | "list" | "quote" | "figure" | "question" | "glossary" | "recap" | "table" | "diagrama";
+  kind: "chapter" | "box" | "paragraph" | "heading" | "list" | "quote" | "figure" | "question" | "glossary" | "recap" | "table" | "fluxo";
   title: string;
   snippet: string;
   score: number;
@@ -35,8 +35,8 @@ function blockTexts(bl: BookBlock): string[] {
       return [bl.title, bl.text];
     case "table":
       return [...bl.headers, ...bl.rows.flat()];
-    case "diagrama":
-      return [bl.title ?? "", ...bl.lines];
+    case "fluxo":
+      return [bl.title ?? "", ...bl.columns.flatMap((c) => [c.label, ...c.steps])];
     case "box": {
       const out = [bl.title, bl.subtitle ?? "", ...bl.rows];
       if (bl.checklist) out.push(...bl.checklist.items.map((i) => i.text));

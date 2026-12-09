@@ -10,7 +10,7 @@
 
 ### Na faculdade o dado vem limpinho. Na empresa, ele chega às 8h de segunda com três donos diferentes. Qual dos dois prepara você para o emprego?
 
-*Pergunta para você: O que muda, na prática, entre consultar um dataset de exercício e alimentar uma decisão real?*
+*Pergunta para você: Segundo a tabela desta seção, quais são as três diferenças entre o dado do exercício e o dado que chega às 8h de segunda?*
 
 Todo curso de BI começa pelo melhor momento da profissão: o dataset limpo. Linhas completas, colunas batizadas, uma única verdade, um gabarito no fim do capítulo. É um exercício honesto e necessário — ninguém aprende a andar sem corrimão. Mas ele é um espelho fiel do dia a dia? Não. E a distância entre os dois começa pontualmente às 8h de uma segunda-feira qualquer.
 
@@ -34,22 +34,19 @@ Há ainda uma diferença que nenhum currículo ensina: o destino do número. No 
 
 Pense numa linha de montagem. O operador que monta a peça errada recebe a peça errada e a monta com capricho — o erro não é dele, mas a peça torta sai com o nome dele estampado. A analítica corporativa funciona assim: o dado entra torto, sai torcido, e a assinatura embaixo é a do analista. Neste livro, vamos falar muito dessa distância entre quem erra a entrada e quem assina a saída.
 
-```diagrama: A distância entre o exercício e a decisão
+```fluxo: A distância entre o exercício e a decisão
 
-  DADO DO EXERCÍCIO                DADO DA EMPRESA
-  +------------------+             +------------------------+
-  | limpo            |             | 3 sistemas, 2 donos,   |
-  | 1 verdade        |   ---->     | 0 gabarito             |
-  | prazo depois     |             | prazo ANTES do dado    |
-  +------------------+             +------------------------+
-           |                                  |
-           v                                  v
-  +------------------+             +------------------------+
-  | arquivo .csv     |             | REUNIAO com o diretor  |
-  | ninguem decide   |             | estoque/preco/bonus    |
-  +------------------+             | alguem responde pelo   |
-                                    | numero que nao criou   |
-                                    +------------------------+
+## Dado do exercício
+Limpo, documentado, com uma verdade só
+O gabarito existe e vem no fim do capítulo
+O prazo nasce depois do dado
+Termina no arquivo — ninguém decide nada
+
+## Dado da empresa
+Três sistemas que não se falam, dois donos, zero gabarito
+O prazo nasce antes do dado
+Vira reunião, preço, estoque e bônus
+A reunião decide — e alguém responde pelo número que não criou
 ```
 
 ## O choque de realidade: quando o dado encontra gente

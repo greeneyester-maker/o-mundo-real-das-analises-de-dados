@@ -114,12 +114,21 @@ Todos os casos têm desfecho comFramework/protocolo aplicado e checklist de segu
    (todos calculados pelo build).
 4. **Escaneabilidade:** parágrafos de 3–4 linhas; 5–6 H2 por capítulo; listas em negrito;
    callouts (Regra de Ouro / Armadilha dos Bastidores / Na Prática); 1 tabela comparativa e
-   1 diagrama por capítulo (blocos novos do pipeline).
-5. **Glossário:** 5–8 termos marcados por capítulo; 100% cobertos pelo glossário
+   1 **fluxo nativo** por capítulo.
+5. **PROIBIDO diagrama ASCII:** nada de caixas `+---+`, `|`, `v` ou `monospace` no texto.
+   Fluxos e comparações usam o bloco ```` ```fluxo ```` (componente HTML/Tailwind: grid de
+   2 colunas no desktop, empilhado no mobile, setas vetoriais, Manrope, 1ª coluna neutra
+   = formal/problema, 2ª coluna âmbar = real/solução). O pipeline **avisa e descarta**
+   qualquer bloco ```diagrama``` — o ASCII nunca entra no livro.
+6. **Perguntas-espelho:** toda pergunta de reflexão é objetiva e tem a resposta **literal**
+   nos parágrafos imediatamente anteriores (ex.: "quais são as três pistas que diferenciam…").
+   Zero perguntas genéricas de opinião; zero duplicidade de caixas — cada pergunta rende
+   **uma única caixa** ("Pergunta para você" + um campo de anotação).
+7. **Glossário:** 5–8 termos marcados por capítulo; 100% cobertos pelo glossário
    (`auditar_asteriscos.py` precisa fechar com "orfaos: 0").
-6. **Fechamento prático:** Checklist de Ação (4–5 passos de segunda-feira) + Caixa de
+8. **Fechamento prático:** Checklist de Ação (4–5 passos de segunda-feira) + Caixa de
    Reflexão interativa.
-7. **Voz:** primeira pessoa; diagnóstico honesto sem vitimização; solução aplicável;
+9. **Voz:** primeira pessoa; diagnóstico honesto sem vitimização; solução aplicável;
    empatia com quem está na trincheira.
 
 ---
