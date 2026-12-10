@@ -99,26 +99,26 @@
     isolation: isolate;
     background-color: var(--hero-surface);
     /* mesma presenca do padrao da trilogia: hero de ~736px em qualquer
-       conteudo, com o bloco de texto centralizado verticalmente */
+       conteudo; o texto comeca no topo (como no livro 2) e o respiro
+       fica no rodape, onde entrara o player de audio */
     min-height: 46rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
   }
 
-  /* camada 1 — a ilustração (decorativa: alt vazio, sem leitor de tela) */
+  /* camada 1 — a ilustração (decorativa: alt vazio, sem leitor de tela).
+     No desktop a arte fica menor, ancorada no canto direito e um pouco
+     abaixo da borda — presenca leve, sem disputar com o texto. */
   .hero-capa-img {
     position: absolute;
-    inset: 0;
+    top: auto;
+    left: auto;
+    right: 0;
+    bottom: 0;
     z-index: 0;
-    width: 100%;
-    height: 100%;
+    width: 56%;
+    height: 58%;
     object-fit: cover;
-    object-position: right center;
+    object-position: right bottom;
     pointer-events: none;
-    /* imagem suavizada: blur leve + saturacao menor para a arte ficar
-       como presenca ambiente, nao como elemento brigando com o texto */
-    filter: blur(1.5px) saturate(0.92) brightness(1.03);
   }
 
   /* camada 2 — fusão com o fundo + proteção do texto */
@@ -140,7 +140,7 @@
   /* Modo escuro: a imagem clara perde brilho e ganha véus que a
      aproximam da superfície escura da capa. */
   .dark .hero-capa-img {
-    filter: brightness(0.62) saturate(1.1) blur(1.5px);
+    filter: brightness(0.62) saturate(1.15);
   }
 
   .dark .hero-capa::after {
@@ -165,8 +165,8 @@
     .hero-capa-img {
       top: auto;
       left: auto;
-      width: 45%;
-      height: 78%;
+      width: 62%;
+      height: 56%;
       object-position: right bottom;
     }
   }
@@ -174,6 +174,17 @@
   /* Mobile: tela cheia com véu — a imagem fica atrás do texto,
      que mantém contraste total. */
   @media (max-width: 767px) {
+    /* no celular a arte volta a ocupar a tela inteira (o veu to-bottom
+       foi desenhado para esse formato) */
+    .hero-capa-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: right center;
+    }
+
     .hero-capa::after {
       background-image: linear-gradient(
         to bottom,
