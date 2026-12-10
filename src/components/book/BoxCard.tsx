@@ -145,7 +145,7 @@ export function BoxCard({ block, glossary, checked, onToggleCheck, onOpenGlossar
           className={cn(
             "flex items-start gap-3 px-5 py-3.5",
             !isRefs && "border-b border-border/70",
-            isRefs && "cursor-pointer select-none transition-colors duration-300 ease-out hover:bg-accent/40",
+            isRefs && "cursor-pointer select-none transition-colors duration-150 ease-out hover:bg-accent/40",
           )}
           onClick={isRefs ? () => setRefsAberto((v) => !v) : undefined}
           onKeyDown={

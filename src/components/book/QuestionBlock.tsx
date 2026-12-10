@@ -70,8 +70,8 @@ export function QuestionBlock({
       <textarea
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        rows={2}
-        placeholder="Anote sua resposta depois de ler..."
+        rows={4}
+        placeholder="Anotação opcional: um lembrete, uma dúvida ou uma pesquisa adicional."
         aria-label={title}
         className="mt-2.5 w-full resize-y rounded-md border border-border bg-background px-3 py-2 text-base leading-relaxed text-foreground transition-colors placeholder:text-muted-foreground/70 focus-visible:border-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/40"
       />
