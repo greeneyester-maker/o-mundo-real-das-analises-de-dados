@@ -1,4 +1,4 @@
-﻿name: Deploy Site-Livro para GitHub Pages
+﻿name: Deploy Site-Livro 3 para GitHub Pages
 
 on:
   push:
