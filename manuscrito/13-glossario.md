@@ -14,6 +14,8 @@
 
 **Bode expiatório** — quem paga pela falha de um processo que não criou. Nos bastidores, costuma ser o mensageiro: o analista que entregou o número que a estrutura não garantiu.
 
+**Briefing de 3 perguntas** — o combinado de trinta segundos antes de qualquer demanda: qual decisão o número vai apoiar, com que recorte e até quando. Três respostas escritas evitam o telefone sem fio.
+
 **Bypass hierárquico** — quando alguém pula um nível da cadeia de comando: o diretor cobra o analista direto, sem passar pelo gerente. O atalho resolve o minuto de hoje e destrói a autoridade e a informação do time inteiro.
 
 **Burnout** — exaustão profunda por estresse crônico no trabalho. Em time de dados, nasce da soma de urgência artificial, interrupções constantes e entregáveis sem dono claro.
@@ -33,6 +35,8 @@
 **Data Contract** — mesma coisa que Contrato de dados: o acordo verificável entre quem produz e quem consome o dado.
 
 **Cadeia de comando** — a linha formal de autoridade e reporte de uma empresa. Quando ela é respeitada, a informação flui; quando furada, cada nível perde a condição de responder pelo que não sabia.
+
+**Comunicação blindada** — combinação em que toda exigência relevante passa por um único canal oficial, com cópia para todos os envolvidos e confirmação de recebimento. Blindada não é burocrática: é à prova de "eu não sabia".
 
 **DAMA-DMBOK** — o corpo de conhecimento da DAMA, a associação internacional de gestão de dados: a referência que define papéis como Dono do Dado e Guardião do Dado, além das práticas de qualidade, governança e arquitetura.
 

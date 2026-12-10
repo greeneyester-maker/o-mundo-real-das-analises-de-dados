@@ -158,7 +158,7 @@ Escolha um ponto do fluxo e proponha uma mudança pequena: uma definição com d
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 2 desce um degrau no mesmo mapa: o que acontece quando a cadeia de comando é furada — o telefone sem fio que distorce a exigência, o diretor que cobra o analista direto, e o pingue-pongue entre BI, negócio e TI que termina no "jogo de empurra". Você vai ver o Caso 1 dissecado em quatro atos e receber as três ferramentas que quebram o ciclo: a Matriz RACI, o Briefing de 3 Perguntas e a Comunicação Blindada. Guarde deste capítulo só uma coisa: todo protocolo nasce de um mapa — e mapa a gente desenha antes de andar.
+O Capítulo 2 desce um degrau no mesmo mapa: o que acontece quando a cadeia de comando é furada — o telefone sem fio que distorce a exigência, o diretor que cobra o analista direto, e o pingue-pongue entre BI, negócio e TI que termina no "jogo de empurra". Você vai ver o Caso 1 dissecado em quatro atos e receber as três ferramentas que quebram o ciclo: combinar a régua por escrito, declarar o dono de cada parâmetro e responde pelo canal oficial. Guarde deste capítulo só uma coisa: todo protocolo nasce de um mapa — e mapa a gente desenha antes de andar.
 
 ## Referências
 
