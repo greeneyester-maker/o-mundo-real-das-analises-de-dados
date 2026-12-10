@@ -31,14 +31,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script>
-      // Em dev (localhost) este HTML e a entrada do fonte (/src/main.tsx).
-      // No GitHub Pages o site publicado e o bundle unico de dist/: como o Pages
-      // serve a raiz do repo, redirecionamos para dist/ sem perder o hash da rota.
-      if (!/^(localhost|127\.0\.0\.1|\[::1\]|0\.0\.0\.0)$/.test(location.hostname)) {
-        location.replace("./dist/index.html" + location.search + location.hash);
-      }
-    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
