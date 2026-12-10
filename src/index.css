@@ -105,19 +105,17 @@
   }
 
   /* camada 1 — a ilustração (decorativa: alt vazio, sem leitor de tela).
-     No desktop a arte fica menor, ancorada no canto direito e um pouco
-     abaixo da borda — presenca leve, sem disputar com o texto. */
+     Padrao da trilogia: a imagem preenche o herói inteiro (o fundo cinza
+     do estudio derrete com a superficie) e a arte vive no lado direito;
+     object-position empurra a composicao um pouco para baixo. */
   .hero-capa-img {
     position: absolute;
-    top: auto;
-    left: auto;
-    right: 0;
-    bottom: 0;
+    inset: 0;
     z-index: 0;
-    width: 56%;
-    height: 58%;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
-    object-position: right bottom;
+    object-position: 100% 78%;
     pointer-events: none;
   }
 
@@ -162,12 +160,13 @@
 
   /* Tablet: ilustração proporcional, ancorada no canto inferior direito */
   @media (min-width: 768px) and (max-width: 1023px) {
+    /* tablet: mesma logica do desktop (full-bleed, arte mais para baixo) */
     .hero-capa-img {
       top: auto;
       left: auto;
-      width: 62%;
-      height: 56%;
-      object-position: right bottom;
+      width: 100%;
+      height: 100%;
+      object-position: 100% 78%;
     }
   }
 
