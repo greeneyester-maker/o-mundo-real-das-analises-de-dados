@@ -7,7 +7,7 @@ import { SupportButton } from "@/components/book/SupportButton";
 import { cn } from "@/lib/utils";
 import { toggleFocusMode, useFocusMode } from "@/lib/focusMode";
 
-const PORTFOLIO_URL = "https://jose-cabral-perfil-profissional.lovable.app/";
+const PORTFOLIO_URL = "https://greeneyester-maker.github.io/jose-cabral";
 
 export type FontSize = "p" | "m" | "g";
 

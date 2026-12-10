@@ -227,7 +227,7 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
           type="button"
           onClick={toggle}
           aria-label={playing ? `Pausar ${labelFaixa}` : `Ouvir ${labelFaixa}`}
-          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground transition-transform hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+          className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground transition-colors duration-150 hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
         >
           {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4 translate-x-px" />}
         </button>
