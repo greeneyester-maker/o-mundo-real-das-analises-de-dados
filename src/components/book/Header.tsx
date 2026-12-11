@@ -4,10 +4,12 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { Kbd } from "@/components/ui/kbd";
 import { Progress } from "@/components/ui/progress";
 import { SupportButton } from "@/components/book/SupportButton";
+import { LinkedInIcon } from "@/components/book/LinkedInIcon";
 import { cn } from "@/lib/utils";
 import { toggleFocusMode, useFocusMode } from "@/lib/focusMode";
 
 const PORTFOLIO_URL = "https://greeneyester-maker.github.io/jose-cabral";
+const LINKEDIN_URL = "https://www.linkedin.com/in/jos%C3%A9-cabral-81721a8a";
 
 export type FontSize = "p" | "m" | "g";
 
@@ -152,6 +154,19 @@ export function Header({
         >
           Sobre o autor
           <ExternalLink className="h-3.5 w-3.5" />
+        </a>
+        <a
+          href={LINKEDIN_URL}
+          target="_blank"
+          rel="noreferrer"
+          aria-label="LinkedIn de José Cabral"
+          title="LinkedIn"
+          className={cn(
+            buttonVariants({ variant: "ghost", size: "iconSm" }),
+            "shrink-0 text-muted-foreground hover:text-primary",
+          )}
+        >
+          <LinkedInIcon className="h-4 w-4" />
         </a>
       </div>
       <Progress value={progress} className="absolute bottom-0 left-0 h-0.5 rounded-none" />
