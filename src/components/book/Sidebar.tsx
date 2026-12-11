@@ -17,7 +17,7 @@ import { Progress } from "@/components/ui/progress";
 import { Separator } from "@/components/ui/separator";
 import { cn } from "@/lib/utils";
 
-const PORTFOLIO_URL = "https://jose-cabral-perfil-profissional.lovable.app/";
+const PORTFOLIO_URL = "https://greeneyester-maker.github.io/jose-cabral";
 
 interface SidebarProps {
   chapters: Chapter[];

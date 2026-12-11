@@ -110,7 +110,7 @@ export function HeroCover({
               Glossário interativo
             </Button>
             <a
-              href="https://jose-cabral-perfil-profissional.lovable.app/"
+              href="https://greeneyester-maker.github.io/jose-cabral"
               target="_blank"
               rel="noreferrer"
               className="text-sm font-semibold text-muted-foreground underline-offset-4 transition-colors hover:text-primary hover:underline"

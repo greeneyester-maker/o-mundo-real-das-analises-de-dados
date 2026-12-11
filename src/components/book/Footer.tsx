@@ -1,6 +1,6 @@
 import { ExternalLink } from "lucide-react";
 
-const PORTFOLIO_URL = "https://jose-cabral-perfil-profissional.lovable.app/";
+const PORTFOLIO_URL = "https://greeneyester-maker.github.io/jose-cabral";
 
 export function Footer() {
   return (

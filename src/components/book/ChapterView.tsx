@@ -4,7 +4,7 @@ import type { BookBlock, Chapter, GlossaryEntry } from "@/data/types";
 import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 
-const PORTFOLIO_URL = "https://jose-cabral-perfil-profissional.lovable.app/";
+const PORTFOLIO_URL = "https://greeneyester-maker.github.io/jose-cabral";
 import { RichText } from "./RichText";
 import { BoxCard } from "./BoxCard";
 import { GlossaryPage } from "./GlossaryPage";
