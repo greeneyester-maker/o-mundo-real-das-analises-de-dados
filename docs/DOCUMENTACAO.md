@@ -1,7 +1,8 @@
-# Documentação do Livro 3 — "A Revolução dos Dados na Era da IA"
+# Documentação do Livro 3 — "O Mundo Real das Análises de Dados"
 
 > José Cabral · São Paulo, 2026 · edição digital interativa
-> Última atualização desta documentação: 07/12/2026
+> Subtítulo: Desmistificando o que acontece nos bastidores das empresas
+> Última atualização desta documentação: 10/12/2026
 
 ---
 
@@ -12,99 +13,105 @@ C:\Users\Note HP\OneDrive\Documents\Livros\
 ├── 01-Desvendando o Mundo da Análise de Dados\     <- Livro 1
 │   └── site-livro\                                (repo: desvendando-analise-de-dados)
 │
-├── 03-O Mundo Real das Análises de Dados\         <- Livro 3  ← este documento
-│   ├── livro-3\                                   FONTES DO LIVRO (a fonte da verdade)
-│   │   ├── texto\                                 os 15 markdowns (prefácio + 11 capítulos +
-│   │   │                                          Aprenda Mais + glossário + sobre o autor)
-│   │   ├── gerar_bookdata.py                      markdown -> site (bookData.ts)
-│   │   ├── gerar_txt.py / gerar_md.py             markdown -> exports .txt / .md
-│   │   ├── marcar.py / numerar.py                 marcadores de glossário / numeração (inativa)
-│   │   ├── termos.py                              lista curada de termos com asterisco
-│   │   ├── empresas.py                            etiquetas de empresa (tooltip)
-│   │   ├── auditar_asteriscos.py                  auditoria automática de asteriscos
-│   │   ├── publicar.py                            pipeline completo (ver seção 3)
-│   │   ├── fix_*.py                               scripts das rodadas de revisão (histórico)
-│   │   └── DOCUMENTACAO.md                        este arquivo
-│   │
-│   ├── site-livro-3\                              O SITE (repo: revolucao-dos-dados)
-│   │   ├── manuscrito\                            espelho dos markdowns (versionado = backup)
-│   │   ├── docs\                                  dossiê, exports, prompts, ABRIR-O-LIVRO-2-AQUI.html
-│   │   ├── public\audios\                         áudios (resumo + podcast + capa/encerramento) + README
-│   │   ├── public\hero-bg.jpeg                    ilustração da capa (JPEG 1344×756)
-│   │   ├── src\lib\audioBus.ts                    registro "um áudio por vez", compartilhado
-│   │   └── src\components\book\SimpleAudioPlayer.tsx   player de faixa única (capa e encerramento)
-│   │   └── src\                                   código React do site
-│   │
-│   ├── ABRIR-O-LIVRO-2-AQUI.html                  livro inteiro num arquivo só (duplo-clique)
-│   ├── dossie-fontes-pesquisa.md                  fontes verificadas de todos os fatos
-│   ├── FONTES-COMPLEMENTARES.md                   regras de uso dos PDFs de referência
-│   ├── LIVRO-2-TEXTO-COMPLETO.md / .txt           export completo do livro
-│   ├── RETOMAR-AQUI.md                            guia de retomada (estado, pipeline, pendências)
-│   └── PROMPT-*.md                               prompts de auditoria
+├── 02-A Revolução dos Dados na Era da IA\         <- Livro 2
+│   └── site-livro-2\                              (repo: revolucao-dos-dados)
 │
-├── impressao-atual\                               28 PDFs novos dos dois livros (com texto selecionável)
-├── painel-livros\                                 painel de métricas (asset; ver seção 7)
-├── MIGRACAO-NOVO-NOTEBOOK.md                      inventário + setup do notebook novo
-└── requirements.txt                               stack Python do projeto
+└── 03-O Mundo Real das Análises de Dados\         <- Livro 3  ← este documento
+    ├── livro-3\                                   FONTES DO LIVRO (a fonte da verdade)
+    │   ├── texto\                                 os 15 markdowns (prefácio + 11 capítulos +
+    │   │                                          Aprenda Mais + glossário + sobre o autor)
+    │   ├── gerar_bookdata.py                      markdown -> site (bookData.ts)
+    │   ├── gerar_txt.py / gerar_md.py             markdown -> exports .txt / .md
+    │   ├── marcar.py / numerar.py                 marcadores de glossário / numeração (inativa)
+    │   ├── termos.py                              lista curada de termos com asterisco
+    │   ├── empresas.py                            etiquetas de empresa (tooltip)
+    │   ├── auditar_asteriscos.py                  auditoria automática de asteriscos
+    │   ├── medir_caps.py                          palavras por capítulo (meta 2.000–3.000)
+    │   ├── publicar.py                            pipeline completo (ver seção 3)
+    │   ├── pipeline\                              espelho dos scripts .py dentro do repo (backup)
+    │   ├── RETOMAR-AQUI.md                        guia de retomada (estado, pipeline, pendências)
+    │   ├── OUTLINE_E_FONTES.md                    mapa de fontes e cobertura setorial
+    │   └── DOCUMENTACAO.md                        este arquivo
+    │
+    ├── site-livro-3\                              O SITE (repo: o-mundo-real-das-analises-de-dados)
+    │   ├── manuscrito\                            espelho dos markdowns (versionado = backup)
+    │   ├── docs\                                  espelho da documentação, exports e ABRIR-O-LIVRO-3-AQUI.html
+    │   ├── pipeline\                              cópia dos scripts .py (versionado = backup)
+    │   ├── public\audios\                         áudios (ainda sem arquivos; nomes no README)
+    │   ├── public\hero-bg.jpeg                    ilustração da capa (JPEG 2688×1512)
+    │   ├── .github\workflows\deploy.yml           build + publicação no GitHub Pages
+    │   └── src\                                   código React do site
+    │
+    ├── ABRIR-O-LIVRO-3-AQUI.html                  livro inteiro num arquivo só (duplo-clique)
+    ├── LIVRO-3-TEXTO-COMPLETO.md / .txt           export completo do livro
+    ├── hero-bg.jpeg                               imagem de capa enviada pelo autor (origem)
+    └── _resgate-historico\                        backup da conversa de escrita (transcrição + JSONL)
 ```
 
 **Regra de ouro:** o markdown em `livro-3/texto/` é a única fonte da verdade. O site e os exports são **gerados** — nunca editados à mão.
 
 ---
 
-## 2. O formato de matéria de estudo (padrão "A Sentinela")
+## 2. O formato de matéria de estudo (padrão "Sentinela")
 
 Cada capítulo segue esta anatomia, nesta ordem:
 
 | # | Elemento | Como é |
 |---|---|---|
-| 1 | **Título** | frase + subtítulo provocativo (pergunta) |
+| 1 | **Título** | `# Capítulo N — Título` + tagline em negrito na linha seguinte |
 | 2 | **OBJETIVO** | um parágrafo: o que o leitor vai dominar |
-| 3 | **Tópico** | `## Título` em CAIXA NORMAL, faixa esmeralda de destaque |
-| 4 | **Pergunta-chave** | `### Pergunta?` — sútil (cinza, médio), sem numeração |
+| 3 | **Tópico** | `## Título` — barra lateral âmbar + fundo `bg-primary/5` |
+| 4 | **Pergunta-chave** | `### Pergunta?` — cinza, médio, sem numeração |
 | 5 | **Caixa branca** | campo de uma linha abaixo de cada pergunta; cresce ao escrever; resposta salva no navegador |
-| 6 | **Parágrafos** | texto corrido, sem numeração na margem (removida em 06/12/2026) |
-| 7 | **Resposta curta** | o primeiro parágrafo de cada bloco começa com "A resposta curta para a pergunta que abre..." |
-| 8 | **Da Minha Trajetória** | memória real e inédita + `Conexão com o capítulo:` |
-| 9 | **IA em Ação** | 4 itens (rótulo em negrito + aplicação prática concreta), sempre fechando com `Limite crítico` |
-| 10 | **Como responderia?** | 3 perguntas de recapitulação, cada uma citando a seção onde a resposta está |
-| 11 | **O que vamos ver no próximo capítulo?** | seção `## ` com 3–4 linhas ligando a dor resolvida ao gancho do próximo |
-| 12 | **Referências** | fontes numeradas + data — **carrega recolhida**: cabeçalho clicável "Referências (N fontes)" com chevron, expande/recolhe só aquele capítulo (`transition-all duration-300 ease-out`) |
+| 6 | **Parágrafos** | texto corrido, 3–4 linhas por parágrafo |
+| 7 | **Tabela comparativa** | 1 por capítulo (comparação de leituras, papéis, estágios) |
+| 8 | **Fluxo nativo** | bloco ` ```fluxo ` com 2 colunas (problema × solução) |
+| 9 | **Da Minha Trajetória** | memória real do autor + `Conexão com o capítulo:` |
+| 10 | **IA em Ação** | 4 itens (rótulo em negrito + aplicação prática), sempre fechando com `Limite crítico` |
+| 11 | **Na prática** | `**Checklist de ação:**` + 5 passos de segunda-feira |
+| 12 | **Como responderia?** | perguntas de recapitulação, cada uma citando a seção onde a resposta está |
+| 13 | **O que vamos ver no próximo capítulo?** | 3–4 linhas ligando a dor resolvida ao gancho do próximo |
+| 14 | **Referências** | fontes numeradas — **recolhida**: "Referências (N fontes)" com chevron |
+| 15 | **Glossário** | 5–8 termos marcados por capítulo, 100% cobertos pelo glossário |
 
 **Regras editoriais fixas:**
-- Parágrafos densos e completos (unidade de pensamento, sem picotar frases soltas).
-- Quadros removidos em 07/12/2026 (decisão do autor): **"Na prática"** e **"Caso Ilustrativo (Hipotético)"** não existem mais. As explicações conceituais e os relatos reais permanecem no corpo do texto.
-- **Sem asteriscos de glossário no texto:** os termos ficam sublinhados em azul com tooltip (a marcação `*` continua no `bookData` apenas para o componente; a exibição omite o asterisco). Notas de rodapé foram removidas (`notes: []`).
-- Empresas levam etiqueta (tooltip) via `empresas.py`.
-- Nenhum fato sem fonte no dossiê. Relatos do autor são reais; casos hipotéticos, quando aparecem no corpo, estão marcados no texto.
-- Ernesto aparece no prefácio e no fechamento do Capítulo Final. No prefácio, a cena de abertura é escrita na **2ª pessoa** — o leitor *é* o Ernesto.
-- Gancho de transição: cada capítulo fecha com a seção "O que vamos ver no próximo capítulo?" (resumo de 3–4 linhas).
-- Nomenclatura: sempre **"capítulo"** (nunca "estudo"). O último é **"Capítulo Final — Aprenda mais: da leitura à prática"**, e fecha com o convite ao podcast e aoapoio voluntário.
-- Botões têm micro-animação: `transition-all duration-300 ease-out hover:scale-[1.02] active:scale-[0.98]` (`src/components/ui/button.tsx`).
-- **Exceção — botão de apoio (Pix):** fica 100% estático (sem escala/ flutuação: `!scale-100` em todos os estados), com transição apenas de cor para um azul mais claro da mesma paleta (`transition-colors duration-300 ease-out hover:bg-primary/80`). Regra em `src/components/book/SupportButton.tsx`.
-- **Referências recolhidas:** lógica em `src/components/book/BoxCard.tsx` (`isRefs`); a contagem de fontes vem de `block.rows`.
+- **Densidade:** Prefácio até o Capítulo 11 com **2.000–3.000 palavras** cada; ~400–550 por bloco temático.
+- **Respostas na própria caixa:** toda pergunta tem a resposta literal nos parágrafos imediatamente anteriores.
+- **Cabeçalho real:** badge + H1 + "X min de leitura" + "N palavras" + "N termos explicados" — todos calculados pelo build.
+- **Sem diagrama ASCII:** fluxos e comparações usam o bloco ` ```fluxo ` (componente nativo). O pipeline avisa e descarta qualquer bloco ` ```diagrama `.
+- **Glossário:** 5–8 termos marcados por capítulo; a auditoria precisa fechar com `orfaos: 0`.
+- **Voz:** primeira pessoa; diagnóstico honesto sem vitimização; solução aplicável.
+- **Nomenclatura:** sempre **"capítulo"**. O último é **"Capítulo Final — Aprenda mais: da leitura à prática"**.
 
 ---
 
 ## 3. O pipeline (`python publicar.py`)
 
 ```
-1. gerar_bookdata.py   -> site-livro-3/src/data/bookData.ts   (marca termos, etiquetas de empresa)
-2. gerar_txt.py        -> LIVRO-2-TEXTO-COMPLETO.txt
-3. gerar_md.py         -> LIVRO-2-TEXTO-COMPLETO.md
-4. auditar_asteriscos.py -> precisa dar "asteriscos orfaos: 0"
+1. gerar_bookdata.py      -> site-livro-3/src/data/bookData.ts   (marca termos, etiquetas de empresa)
+2. gerar_txt.py           -> LIVRO-3-TEXTO-COMPLETO.txt
+3. gerar_md.py            -> LIVRO-3-TEXTO-COMPLETO.md
+4. auditar_asteriscos.py  -> precisa dar "orfaos: 0"
 5. espelha livro-3/texto/*.md   -> site-livro-3/manuscrito/
-   espelha dossiê/exports/docs  -> site-livro-3/docs/
-6. npm run build       -> site-livro-3/dist/index.html
-   copia               -> ABRIR-O-LIVRO-2-AQUI.html
-7. (opcional) --git "mensagem"  -> commit + push -> o GitHub Pages publica sozinho
+   espelha livro-3/*.py         -> site-livro-3/pipeline/
+   espelha docs/exports         -> site-livro-3/docs/
+6. npm run build          -> site-livro-3/dist/index.html
+   copia                  -> ABRIR-O-LIVRO-3-AQUI.html
+7. (opcional) --git "mensagem"  -> commit + push
 ```
 
-**Depois de cada `git push`, o site atualiza sozinho** em
-`https://greeneyester-maker.github.io/revolucao-dos-dados/` (propagação de 1 a 3 minutos;
-para conferir: `Ctrl+F5` ou abrir com `?z=` na URL). O repositório antigo
-`livro2-depois-do-dashboard` foi **excluído**; o nome anterior `livro2-revolucao-dos-dados`
-redireciona automaticamente para o novo.
+**Como a publicação acontece hoje:**
+
+- O push na branch **`master`** dispara o workflow `.github/workflows/deploy.yml`
+  (Node 20 → `npm ci` → `npm run build` → publica a pasta `dist/` no GitHub Pages).
+- O `dist/` **também está versionado** de propósito: o Pages serve a raiz do repo, e ter o
+  bundle no git garante que a raiz nunca fique sem `index.html`. Quando você rodar
+  `publicar.py`, o build é regerado e commitado junto.
+- O deploy usa a branch `master` porque a regra de proteção do ambiente `github-pages`
+  só libera ela. A branch `main` existe no remoto apenas como espelho.
+- Propagação de 1 a 3 minutos. Para conferir: `Ctrl+F5` ou abrir a URL com `?z=`.
+
+Site: **https://greeneyester-maker.github.io/o-mundo-real-das-analises-de-dados/**
 
 ---
 
@@ -112,27 +119,38 @@ redireciona automaticamente para o novo.
 
 1. Edite o markdown em `livro-3/texto/NN-capitulo-NN.md` (nunca o `.ts`, nunca o `.txt`).
 2. Rode `python publicar.py`.
-3. Confira no preview (seção 5) ou imprimindo o site (seção 6).
+3. Confira no preview (seção 5).
 4. Rode `python publicar.py --git "o que mudou"`.
 
 ### Convenções do markdown
 
 ```markdown
-# Capítulo 8 — Título do capítulo          <- título + tagline em negrito na linha seguinte
+# Capítulo 4 — Título do capítulo          <- título + tagline em negrito na linha seguinte
 
 **OBJETIVO:** uma frase do que o leitor vai dominar.
 
 ---
 
-## Tópico em caixa normal                  <- h2: faixa esmeralda
+## Tópico em caixa normal                  <- h2: barra lateral âmbar
 
 ### Pergunta-chave que abre o bloco?      <- h3: sem numeração
 
-Parágrafo de corpo. A resposta curta para a pergunta que abre a seção: ...
+*Pergunta para você: Pergunta de reflexão? (na seção "Título da ## que responde")*
 
-- **Termo em negrito:** listas com bullet (`- `) ficam fora da contagem de parágrafos.
+Parágrafo de corpo...
 
 ---
+
+| Coluna A | Coluna B |                  <- tabela comparativa (1 por capítulo)
+|---|---|
+| a | b |
+
+```fluxo: Título do fluxo                  <- bloco nativo: 2 colunas
+## Problema
+passo 1
+## Solução
+passo 2
+```
 
 ## Da Minha Trajetória
 
@@ -142,39 +160,36 @@ Texto da memória real...
 
 **Conexão com o capítulo:** ...
 
----
-
-## Caso Ilustrativo (Hipotético)
-**O problema:** ... **O erro:** ... **A virada:** ... **A lição:** ...
-
 ## IA em Ação — como a máquina acelera esta etapa
-- item 1 / item 2 / item 3 / item 4 (Limite crítico)
+- **Rótulo:** aplicação prática concreta.
 
-## Na prática
-**Cenário:** ... **O que fazer:** 1..3  **Checagem rápida:** 2 perguntas
+## Na prática — o que fazer na segunda-feira
+
+**Checklist de ação:**
+
+passo 1
 
 ## Como responderia?
-*Pergunta para você: Pergunta de recapitulação? (na seção "Título da ### que responde")*
+
+*Pergunta para você: Pergunta? (na seção "Tópico")*
+
+## O que vamos ver no próximo capítulo?
+
+3–4 linhas de gancho.
 
 ## Referências
-[1] Fonte. data. Disponível em: ...
+
+[1] Fonte. data. (comentário do que a fonte sustenta.)
 ```
 
 **Links** usam sintaxe markdown `[texto](https://...)` — o renderizador (`src/lib/richText.ts`)
 converte em link clicável; nos exports `.txt` viram `texto (url)`.
 
-**Áudios:** os caminhos dos capítulos ficam em `CHAPTER_AUDIO` e os de faixa única (capa e
-encerramento) em `EXTRA_AUDIO`, ambos em `src/components/book/ChapterAudioPlayer.tsx`; nomes de
-arquivo e pasta em `public/audios/README.md`. Sem o arquivo, o player mostra
-"Áudio resumo em breve" / "Podcast em breve" — a interface não quebra.
-
-**Três players, dois componentes:**
-- `ChapterAudioPlayer` — Resumo/Podcast, no prefácio e nos 11 capítulos. Falha **por faixa**:
-  o podcast indisponível não derruba o resumo.
-- `SimpleAudioPlayer` — faixa única, sem seletor. Na capa (depois dos botões, em `max-w-md`)
-  e no Capítulo Final (abaixo do título).
-- `src/lib/audioBus.ts` — registro compartilhado "um áudio por vez" entre os dois componentes;
-  ao iniciar uma faixa, a anterior pausa.
+**Áudios:** os caminhos ficam em `CHAPTER_AUDIO` (capítulos) e `EXTRA_AUDIO` (capa e
+encerramento), ambos em `src/components/book/ChapterAudioPlayer.tsx`. **Ainda não há arquivos
+de áudio do livro 3** — o mapa está comentado; sem o arquivo, o player mostra
+"Áudio resumo em breve" / "Podcast em breve" e a interface não quebra. Nomes sugeridos
+em `public/audios/README.md`.
 
 ---
 
@@ -185,25 +200,27 @@ arquivo e pasta em `public/audios/README.md`. Sem o arquivo, o player mostra
 cd "C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados\livro-3"
 python publicar.py
 
-# publicar e subir para o GitHub
+# publicar e subir para o GitHub (dispara o deploy automaticamente)
 python publicar.py --git "o que mudou"
+
+# medir palavras por capítulo (meta: 2.000–3.000)
+python medir_caps.py
+
+# auditoria rápida de asteriscos (precisa fechar com "orfaos: 0")
+python auditar_asteriscos.py
 
 # ver o livro no computador (preview, porta 4173)
 cd "..\site-livro-3"
 npm.cmd run preview
 
 # livro sem servidor nenhum (duplo-clique)
-..\ABRIR-O-LIVRO-2-AQUI.html
-
-# auditoria rápida de asteriscos
-python auditar_asteriscos.py
+..\ABRIR-O-LIVRO-3-AQUI.html
 ```
 
 **Imprimir o site para auditoria** (PDF com texto selecionável, via Edge headless):
 ```
-msedge --headless --disable-gpu --virtual-time-budget=20000 --print-to-pdf=saida.pdf "https://greeneyester-maker.github.io/revolucao-dos-dados/#/capitulo/capitulo-1"
+msedge --headless --disable-gpu --virtual-time-budget=20000 --print-to-pdf=saida.pdf "https://greeneyester-maker.github.io/o-mundo-real-das-analises-de-dados/#/capitulo-4"
 ```
-Os 28 PDFs atuais estão em `Livros\impressao-atual\`.
 
 ---
 
@@ -211,67 +228,77 @@ Os 28 PDFs atuais estão em `Livros\impressao-atual\`.
 
 | Uso | Cor |
 |---|---|
-| Cor principal (destaque, links, bordas) | azul cobalto `#154c79` |
-| Fundo | branco / cinza muito claro |
+| Cor principal (destaque, links, bordas) | âmbar `#d97706` (claro) / `#f59e0b` (escuro) |
+| Fundo | branco / `#09090b` no escuro |
 | Texto | escuro de alto contraste |
-| Categorias dos quadros | família azul (`#1d4ed8`, `#154c79`, `#2563eb`, `#0f385a`, neutro) |
-| Termo de glossário | azul + sublinhado pontilhado + tooltip (o asterisco aparece na impressão) |
+| Categorias dos quadros | família âmbar (`caso #d97706`, `ia #b45309`, `trajetória #475569`, `desafio #09090b`, `referências #64748b`) |
+| Termo de glossário | âmbar + sublinhado pontilhado + tooltip (o asterisco aparece na impressão) |
 | Etiqueta de empresa | mesmo estilo, ícone de prédio |
-| Modo escuro | primária `#60a5fa`, acento `#93c5fd`, superfície do hero `#0b132b` |
+| Superfície do hero | `#eceff1` no claro, `#17120c` no escuro |
 
-**Capa (HeroCover):** a ilustração é um `<img className="hero-capa-img" src={HERO_BG}>` dentro da
+**Capa (HeroCover):** `<img className="hero-capa-img" src={HERO_BG}>` dentro da
 `<section className="hero-capa">`, com `HERO_BG = ${import.meta.env.BASE_URL}hero-bg.jpeg`
-(JPEG de 1344×756, 384 KB). Duas camadas no `src/index.css`:
+(JPEG de 2688×1512, 1,5 MB). A imagem cobre a lateral direita (`object-position: right center`);
+no modo escuro recebe `brightness(0.62) saturate(1.15)` mais gradientes que dissolvem o fundo.
+Tablet: imagem recua para 45% × 78%. Mobile: tela cheia com véu vertical.
 
-| Camada | O que faz |
-|---|---|
-| `.hero-capa-img` | `position:absolute; inset:0; object-fit:cover; object-position:right center` — a imagem cobre a lateral direita de cima a baixo |
-| `.hero-capa::after` | véu de fusão: no claro, gradiente para a direita casando com `--hero-surface: #eceff1`; no escuro, `brightness(0.62) saturate(1.15)` na imagem mais dois gradientes sobrepostos que dissolvem o fundo claro no `#0b132b`, preservando a base onde fica o boneco |
+**Botões:** base com `transition-colors duration-150 ease-out` (sem escala).
+**Exceção — botão de apoio (Pix):** `transition-colors duration-300 ease-out` com
+`!scale-100` em todos os estados (`src/components/book/SupportButton.tsx`).
+**Referências recolhidas:** lógica em `src/components/book/BoxCard.tsx` (`isRefs`); a contagem
+de fontes vem de `block.rows`.
 
-Tablet (768–1023px): imagem recua para `45% × 78%`, ancorada em `right bottom`. Mobile (<768px):
-tela cheia com véu **vertical**, para o texto nunca competir com a ilustração.
-
-O mesmo `brightness(0.62) saturate(1.15)` foi validado no livro 1 — os dois livros chegaram ao
-mesmo número por caminhos independentes.
-
-Funcionalidades do leitor: barra lateral com progresso (salvo no navegador), busca no livro
+**Funcionalidades do leitor:** barra lateral com progresso (salvo no navegador), busca
 (`Ctrl K`), tamanho de fonte P/M/G, tema claro/escuro, modo foco, checklists com persistência,
-glossário completo, apoio via Pix, **player de áudio** (Resumo/Podcast) no prefácio e nos 11
-capítulos, **boas-vindas em áudio** na capa (depois dos botões) e **encerramento em áudio** no
-Capítulo Final — ambos de faixa única via `SimpleAudioPlayer`, **botão Compartilhar** no topo e no
-fim de cada capítulo
-(link do capítulo, copiar, LinkedIn, WhatsApp, e-mail, compartilhamento nativo e QR Code) e
-**Cloudflare Web Analytics** (beacon sem cookies, sem banner de consentimento).
+glossário completo, apoio via Pix, botão Compartilhar no topo e no fim de cada capítulo e
+Cloudflare Web Analytics (beacon sem cookies).
 
 ---
 
-## 7. Estado do trabalho (07/12/2026)
+## 7. Estado do trabalho (10/12/2026)
 
-**Formato:** os 13 estudos (prefácio + capítulos 1–11 + Capítulo Final) estão **todos** no
-formato Sentinela. A numeração de parágrafos foi **removida** (06/12) e as recapitulações
-passaram a citar a seção onde a resposta está — nada quebra quando o texto muda.
+**Formato:** as 13 seções no formato Sentinela (prefácio + capítulos 1–11 + Capítulo Final)
+estão **todas** escritas e validadas. Glossário com 83 verbetes. As recapitulações citam a
+seção onde a resposta está — nada quebra quando o texto muda.
+
+**Contagem real (calculada pelo build):**
+
+| Seção | Palavras | Termos | Min |
+|---|---|---|---|
+| Prefácio | 2.861 | 8 | 14 |
+| Cap. 1 — O Fluxo Real da Decisão | 2.825 | 6 | 14 |
+| Cap. 2 — Telefone Sem Fio e Bypass | 2.330 | 7 | 12 |
+| Cap. 3 — O Mensageiro no Fogo Cruzado | 2.301 | 6 | 12 |
+| Cap. 4 — A Guerra das Múltiplas Verdades | 2.227 | 8 | 11 |
+| Cap. 5 — Microgerenciamento e Urgência | 2.206 | 7 | 11 |
+| Cap. 6 — Com Quem Fica o Dado? | 2.145 | 7 | 11 |
+| Cap. 7 — Ser a Ponte Entre Departamentos | 2.111 | 7 | 11 |
+| Cap. 8 — O Futuro das Ferramentas | 2.054 | 7 | 10 |
+| Cap. 9 — Como a IA Ajuda e Atrapalha | 2.050 | 7 | 10 |
+| Cap. 10 — Gestão de Prazos e o Manual | 2.031 | 6 | 10 |
+| Cap. 11 — Do Zero à Coordenação | 2.191 | 5 | 11 |
+| Cap. Final — Aprenda Mais | 1.422 | 6 | 7 |
+| **Total** | **29.091** | — | — |
 
 **Rodadas já aplicadas e publicadas:**
 
 | Rodada | Conteúdo |
 |---|---|
-| Gemini 1–3 | typos, duplicações, "estudo"→"capítulo", quadros enxutos, ganchos em todos os capítulos |
-| Numeração | remoção da numeração marginal e dos ranges; recaps por seção; prefácio e docs atualizados |
-| Editorial | correções gramaticais (caps. 1, 4, 5, 7, 8, 12), enumerações em prosa → bullets, parágrafos que estavam colados em um bloco (todos os capítulos) separados de novo |
-| Compartilhar | botão + modal nos dois livros (`5284f31`) |
-| Cloudflare | beacon de analytics nos dois livros (`d095ae7`) |
-| Áudios | mapa `CHAPTER_AUDIO` com 13 seções; pasta `public/audios/` documentada (`a800802`) |
-| Prefácio | voz em 2ª pessoa (o leitor é o Ernesto), labels novas (Power Query/Pivot/Maps/BI, Agentes de IA, Bristol-Myers), negrito na abertura das 4 atitudes, link para o livro 1, "O mapa desta viagem" reescrito (`472070a`) |
-| Knuth/Galuppo | 1 parágrafo no cap. 2 (Christmas Lecture + 3 referências) e 1 no cap. 10 (parceria humano-máquina) (`472070a`) |
-| Impressos | 28 PDFs novos gerados por Edge headless e auditados (zero truncamento, zero perda de texto) |
+| Estrutura | pipeline do livro 3 montado (gerar_bookdata, exports, auditoria, espelhos) |
+| Caps. 1–3 | escritos e validados (2.000–3.000 palavras, 6–7 termos, orfãos 0) |
+| Caps. 4–7 | escritos e validados; bug do `chapter_notes` (alias) corrigido |
+| Caps. 8–11 + Aprenda Mais | livro completo; CAPA publicada no GitHub Pages |
+| Formato | perguntas e recapitulação alinhadas ao livro 2 (`AnswerBox`); `QuestionBlock` e `BoxCard` idênticos ao livro 2 |
+| Capa | nova `hero-bg.jpeg` (2688×1512) em `public/` e no build |
+| Pipeline | `publicar.py` corrigido (git no repo certo, push por `HEAD`) e `deploy.yml` criado |
 
-**Pendências:
+**Pendências:**
 
 | # | Item | Estado |
 |---|---|---|
-| 1 | Áudios do livro 3 | aguardando os arquivos do autor em `public/audios/` (nomes no README da pasta) |
-| 2 | Painel de analytics | construir quando o Cloudflare acumular ~24h de dados (o painel em `painel-livros/` é asset reaproveitável) |
-| 3 | Livro 1: "Desafio do Analista" → "Na prática" | opcional, alinhamento de nomenclatura entre os livros |
-| 4 | Revisão de leitura completa | reler os 13 estudos em sequência no site (agora com tudo padronizado) |
+| 1 | Áudios do livro 3 (resumo + podcast) | aguardando os arquivos do autor em `public/audios/` (nomes no README da pasta) |
+| 2 | Imagens/figuras dos capítulos | a serem enviadas pelo autor |
+| 3 | Revisão de leitura completa | reler as 13 seções em sequência no site |
+| 4 | Painel de analytics | construir quando o Cloudflare acumular ~24h de dados |
 
-Backups: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\` (tar.gz dos dois projetos).
+Backups: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\` (tar.gz dos projetos).

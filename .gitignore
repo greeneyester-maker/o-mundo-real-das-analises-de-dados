@@ -8,7 +8,10 @@ node_modules/
 .env.*.local
 .env.production
 
-# Build (gerado em CI pelo GitHub Actions)
+# Build: gerado localmente por `npm run build` e versionado DE PROPOSITO.
+# O GitHub Pages serve a raiz do repo, entao o bundle precisa estar no git;
+# o workflow (.github/workflows/deploy.yml) reconstroi e republica a cada push na master.
+# Para commitar uma nova versao do build: git add -f dist
 dist/
 
 # Copias locais do livro em arquivo unico (regeraveis via npm run build)
