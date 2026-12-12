@@ -23,6 +23,19 @@ const EXPLICIT_LABELS = [
  * Detecta subtítulo embutido no início do texto (ex.: "Geração 2 - BI visual e
  * self-service*:"). Retorna o rótulo (com os dois-pontos) e o restante.
  */
+/**
+ * Indice do primeiro ':' que NAO esteja dentro de um par de negrito
+ * (<strong>…</strong> ou **…**). Os pares sao mascarados por espacos do mesmo
+ * tamanho (indices preservados): sem isso, "**OBJETIVO:**" era cortado no meio
+ * do par e os asteriscos vazavam como texto literal na tela.
+ */
+function primeiroIndiceDeRotulo(text: string): number {
+  const semMarca = text
+    .replace(/<strong>[\s\S]*?<\/strong>/g, (m) => " ".repeat(m.length))
+    .replace(/\*\*[\s\S]*?\*\*/g, (m) => " ".repeat(m.length));
+  return semMarca.indexOf(":");
+}
+
 function splitEmbeddedLabel(
   text: string,
 ): { label: string; rest: string } | null {
@@ -31,7 +44,7 @@ function splitEmbeddedLabel(
       return { label, rest: text.slice(label.length) };
     }
   }
-  const idx = text.indexOf(":");
+  const idx = primeiroIndiceDeRotulo(text);
   if (idx <= 0) return null;
   const core = text.slice(0, idx);
   if (core.length < 2 || core.length > 48) return null;
