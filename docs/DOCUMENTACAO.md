@@ -1,5 +1,7 @@
 # Documentação do Livro 3 — "O Mundo Real das Análises de Dados"
 
+> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+
 > José Cabral · São Paulo, 2026 · edição digital interativa
 > Subtítulo: Desmistificando o que acontece nos bastidores das empresas
 > Última atualização desta documentação: 10/12/2026

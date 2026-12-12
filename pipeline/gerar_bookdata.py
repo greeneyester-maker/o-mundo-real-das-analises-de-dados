@@ -19,7 +19,7 @@ META = {
 }
 
 AUTOR_TEXT = (
-    "José Cabral é coordenador de Inteligência Comercial, com mais de dez anos dedicados a BI e "
+    "José Cabral foi coordenador de BI, Analytics e Data Delivery, com mais de dez anos dedicados a BI e "
     "Analytics e uma trajetória que começou nas operações comerciais - Bristol-Myers Squibb (2005-2006) "
     "e Kimberly-Clark (2006-2012), analisando sell-in e sell-out em vendas B2B. Na Newell Brands "
     "(2012-2017), foi analista de BI LATAM e de marketing de canal; na Stanley Black & Decker "

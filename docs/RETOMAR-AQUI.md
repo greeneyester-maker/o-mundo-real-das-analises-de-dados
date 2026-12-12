@@ -1,5 +1,7 @@
 # RETOMAR AQUI — Livro 3 "O Mundo Real das Análises de Dados"
 
+> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+
 > Atualizado em 10/12/2026. Este arquivo é o ponto de entrada quando você voltar ao projeto.
 
 ## Onde tudo está

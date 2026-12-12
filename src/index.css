@@ -4,7 +4,7 @@
 
 /* ============================================================
    DESIGN SYSTEM espelhado do portfólio
-   https://jose-cabral-perfil-profissional.lovable.app/#perfil
+   https://greeneyester-maker.github.io/jose-cabral/#perfil
    ============================================================ */
 
 :root {
@@ -363,4 +363,106 @@ select {
 }
 .animate-slide-up {
   animation: slide-up 0.22s ease-out;
+}
+/* ============================================================
+   APOIO — botão "Apoie o Autor" da barra superior (12/12/2026)
+   Alinhado aos Livros 1 e 2. Pílula com borda fina (1.5px) de
+   degradê cônico girando em 4s; o interior fica escuro e sólido,
+   para o brilho chamar atenção sem competir com a leitura.
+   TESTE (pedido do autor): as cores do efeito são as do LIVRO 1
+   (âmbar → esmeralda no claro; esmeralda → dourado no escuro).
+   ============================================================ */
+:root {
+  --apoio-brilho-a: #f59e0b;
+  --apoio-brilho-b: #10b981;
+  /* superfície escura da pílula (valores da casa, iguais aos do L1/L2) */
+  --ink: oklch(19% .003 260);
+  --ink-foreground: oklch(98% .002 260);
+  --ink-accent: oklch(81% .093 164);
+  --ink-border: oklch(34% .004 260);
+}
+.dark {
+  --apoio-brilho-a: #34d399;
+  --apoio-brilho-b: #fbbf24;
+}
+@layer components {
+  .apoio-pill {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    padding: 1.5px;
+    border-radius: 9999px;
+    overflow: hidden;
+    background: transparent;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .apoio-pill-brilho {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 220%;
+    height: 0;
+    padding-bottom: 220%;
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      var(--apoio-brilho-a) 18deg,
+      var(--apoio-brilho-b) 40deg,
+      transparent 76deg,
+      transparent 360deg
+    );
+    transform: translate(-50%, -50%) rotate(0deg);
+    animation: apoio-brilho 4s linear infinite;
+    pointer-events: none;
+  }
+  .apoio-pill-interno {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 5px 0.875rem;
+    border-radius: 9999px;
+    background: var(--ink);
+    color: var(--ink-foreground);
+    line-height: 1;
+  }
+  @media (min-width: 640px) {
+    .apoio-pill-interno {
+      padding: 6px 0.875rem;
+    }
+  }
+  .apoio-pill-interno svg {
+    color: var(--ink-accent);
+  }
+  .apoio-pill:hover .apoio-pill-interno {
+    background: var(--ink-border);
+  }
+  .apoio-pill:active .apoio-pill-interno {
+    background: var(--ink-border);
+  }
+  .apoio-pill:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .apoio-pill-brilho {
+      animation: none;
+      background: conic-gradient(
+        from 140deg,
+        var(--apoio-brilho-a) 0deg,
+        var(--apoio-brilho-b) 180deg,
+        var(--apoio-brilho-a) 360deg
+      );
+    }
+  }
+}
+@keyframes apoio-brilho {
+  from {
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
 }
