@@ -79,7 +79,7 @@ export function HeroCover({
             <div>
               <p className="text-sm font-bold">por {meta.author}</p>
               <p className="text-xs text-muted-foreground">
-                Coordenador de Inteligência Comercial · BI & Analytics
+                BI & Analytics · foi coordenador de BI, Analytics e Data Delivery
               </p>
             </div>
           </div>

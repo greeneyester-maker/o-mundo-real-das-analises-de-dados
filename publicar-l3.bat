@@ -1,4 +1,4 @@
-@echo off
+﻿@echo off
 chcp 65001 >nul
 cd /d "C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados\site-livro-3\"
 echo Publicando LIVRO 3...
