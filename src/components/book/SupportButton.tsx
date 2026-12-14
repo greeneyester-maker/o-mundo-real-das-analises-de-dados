@@ -63,14 +63,14 @@ export function SupportButton({
         "gap-2 !scale-100 transition-colors duration-300 ease-out hover:!scale-100 hover:bg-primary/80 active:!scale-100",
         className,
       )}
-      title="Apoiar o autor (Pix)"
-      aria-label="Apoiar o autor"
+      title="Apoie via Pix"
+      aria-label="Apoie via Pix"
     >
       <HeartHandshake className="h-4 w-4" />
       {compact ? (
-        <span className="hidden xl:inline">Apoiar o autor</span>
+        <span className="hidden xl:inline">Apoie via Pix</span>
       ) : (
-        "Apoiar o autor"
+        "Apoie via Pix"
       )}
     </Button>
   );

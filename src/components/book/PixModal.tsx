@@ -63,7 +63,7 @@ export function PixModal({ open, onClose }: PixModalProps) {
         className="animate-slide-up relative w-full max-w-md overflow-hidden rounded-xl border border-border bg-popover shadow-2xl"
         role="dialog"
         aria-modal="true"
-        aria-label="Apoiar o autor"
+        aria-label="Apoie via Pix"
       >
         <header className="flex items-start justify-between gap-3 border-b border-border px-5 py-4">
           <div className="flex items-start gap-3">
@@ -71,7 +71,7 @@ export function PixModal({ open, onClose }: PixModalProps) {
               <HeartHandshake className="h-4 w-4" />
             </span>
             <div>
-              <h2 className="text-base font-bold leading-tight">Apoiar o autor</h2>
+              <h2 className="text-base font-bold leading-tight">Apoie via Pix</h2>
               <p className="text-xs text-muted-foreground">
                 Qualquer valor ajuda a manter a obra acessível
               </p>

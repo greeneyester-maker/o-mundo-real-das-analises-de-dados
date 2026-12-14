@@ -134,8 +134,8 @@ export function Sidebar({
           type="button"
           onClick={onOpenPix}
           className="flex h-8 w-8 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent hover:text-accent-foreground"
-          title="Apoiar o autor (Pix)"
-          aria-label="Apoiar o autor (Pix)"
+          title="Apoie via Pix"
+          aria-label="Apoie via Pix"
         >
           <HeartHandshake className="h-4 w-4" />
         </button>
@@ -282,10 +282,10 @@ export function Sidebar({
         <button
           type="button"
           onClick={onOpenPix}
-          className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[#d97706] px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#b45309]"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-md bg-black px-3 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#26262b] dark:bg-white dark:text-black dark:hover:bg-[#e4e4e7]"
         >
           <HeartHandshake className="h-3.5 w-3.5" />
-          Apoiar o autor (Pix)
+          Apoie via Pix
         </button>
         <p className="text-[10px] leading-relaxed text-muted-foreground">
           São Paulo, 2026 · Todos os direitos reservados.
