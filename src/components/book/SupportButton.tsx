@@ -37,8 +37,8 @@ export function SupportButton({
       <button
         type="button"
         onClick={onSupport}
-        title="Apoiar o autor (Pix)"
-        aria-label="Apoie o Autor"
+        title="Apoie via Pix"
+        aria-label="Apoie via Pix"
         className={cn("apoio-pill shrink-0", className)}
       >
         {/* camada do degradê: elemento real (não ::before) para a animação
@@ -47,7 +47,7 @@ export function SupportButton({
         <span className="apoio-pill-interno">
           <HeartHandshake className="h-3.5 w-3.5" aria-hidden="true" />
           <span className="whitespace-nowrap text-xs font-semibold max-[359px]:hidden">
-            Apoie o Autor
+            Apoie via Pix
           </span>
         </span>
       </button>

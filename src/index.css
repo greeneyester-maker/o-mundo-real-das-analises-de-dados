@@ -416,6 +416,8 @@ select {
     animation: apoio-brilho 4s linear infinite;
     pointer-events: none;
   }
+  /* interior sólido: esconde o miolo do degradê, sobra a borda.
+     Preenchimento PRETO no modo claro (pedido do autor, 14/12/2026). */
   .apoio-pill-interno {
     position: relative;
     z-index: 1;
@@ -424,7 +426,7 @@ select {
     gap: 0.25rem;
     padding: 5px 0.875rem;
     border-radius: 9999px;
-    background: var(--ink);
+    background: #000000;
     color: var(--ink-foreground);
     line-height: 1;
   }
@@ -437,10 +439,10 @@ select {
     color: var(--ink-accent);
   }
   .apoio-pill:hover .apoio-pill-interno {
-    background: var(--ink-border);
+    background: #26262b;
   }
   .apoio-pill:active .apoio-pill-interno {
-    background: var(--ink-border);
+    background: #26262b;
   }
   .apoio-pill:focus-visible {
     outline: 2px solid var(--ring);
