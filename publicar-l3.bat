@@ -1,6 +1,6 @@
 @echo off
 chcp 65001 >nul
-cd /d "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\livros-jose-cabral\03-O Mundo Real das Análises de Dados\site-livro-3\"
+cd /d "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\03-O Mundo Real das Análises de Dados\site-livro-3\"
 echo Publicando LIVRO 3...
 git branch -M main
 git add .
