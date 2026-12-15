@@ -28,7 +28,7 @@ são relatos composites baseados em experiências reais do autor. "Da Minha Traj
 ## Como trabalhar aqui
 
 ```powershell
-cd "C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados\livro-3"
+cd "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\03-O Mundo Real das Análises de Dados\livro-3"
 
 python publicar.py                # regera tudo (site, exports, espelhos, build)
 python publicar.py --git "o que"  # o mesmo + commit + push (publica sozinho)
