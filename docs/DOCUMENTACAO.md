@@ -1,17 +1,18 @@
 # Documentação do Livro 3 — "O Mundo Real das Análises de Dados"
 
-> ⚖️ **Cânon ativo (11/12/2026):** bios, anos de experiência, cargo e cronologia do autor são decididos em `Livros\_CANON\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
+> ⚖️ **Cânon ativo:** bios, anos de experiência, cargo e cronologia do autor são decididos em
+> `Meus Projetos\03-Canon\BIO-CANONICA.md`. Leia-o antes de editar qualquer um desses temas.
 
 > José Cabral · São Paulo, 2026 · edição digital interativa
 > Subtítulo: Desmistificando o que acontece nos bastidores das empresas
-> Última atualização desta documentação: 10/12/2026
+> Última atualização desta documentação: 15/12/2026 (ressincronização de caminhos e estado)
 
 ---
 
 ## 1. Onde tudo mora
 
 ```
-C:\Users\Note HP\OneDrive\Documents\Livros\
+C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\
 ├── 01-Desvendando o Mundo da Análise de Dados\     <- Livro 1
 │   └── site-livro\                                (repo: desvendando-analise-de-dados)
 │
@@ -109,8 +110,11 @@ Cada capítulo segue esta anatomia, nesta ordem:
 - O `dist/` **também está versionado** de propósito: o Pages serve a raiz do repo, e ter o
   bundle no git garante que a raiz nunca fique sem `index.html`. Quando você rodar
   `publicar.py`, o build é regerado e commitado junto.
-- O deploy usa a branch `master` porque a regra de proteção do ambiente `github-pages`
-  só libera ela. A branch `main` existe no remoto apenas como espelho.
+- O deploy usa a branch `master` por causa da regra de proteção do ambiente `github-pages`;
+  a `main` é a branch de trabalho. **Atenção:** o `publicar.py --git` commita e pusha na
+  branch local (`main`) — depois de um push em `main`, sincronize com
+  `git push origin main:master` (fast-forward, sem force), senão o deploy não roda.
+  Em 15/12/2026 as duas estavam 1 commit fora de sincronia e foram alinhadas assim.
 - Propagação de 1 a 3 minutos. Para conferir: `Ctrl+F5` ou abrir a URL com `?z=`.
 
 Site: **https://greeneyester-maker.github.io/o-mundo-real-das-analises-de-dados/**
@@ -199,7 +203,7 @@ em `public/audios/README.md`.
 
 ```powershell
 # publicar tudo (sem git)
-cd "C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados\livro-3"
+cd "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\03-O Mundo Real das Análises de Dados\livro-3"
 python publicar.py
 
 # publicar e subir para o GitHub (dispara o deploy automaticamente)
@@ -293,6 +297,9 @@ seção onde a resposta está — nada quebra quando o texto muda.
 | Formato | perguntas e recapitulação alinhadas ao livro 2 (`AnswerBox`); `QuestionBlock` e `BoxCard` idênticos ao livro 2 |
 | Capa | nova `hero-bg.jpeg` (2688×1512) em `public/` e no build |
 | Pipeline | `publicar.py` corrigido (git no repo certo, push por `HEAD`) e `deploy.yml` criado |
+| Capa canônica | 13/12/2026 — cargo no passado ("foi coordenador de BI, Analytics e Data Delivery"), verificada no ar |
+| Apoio Pix | 14/12/2026 — botões "Apoie via Pix" (card de capítulo, sidebar e modal), verificados no ar |
+| Infra | 15/12/2026 — `publicar-l3.bat` corrigido para a estrutura nova (`Meus Projetos\02-Livros\`); branches `main`/`master` sincronizadas por fast-forward |
 
 **Pendências:**
 
@@ -303,4 +310,4 @@ seção onde a resposta está — nada quebra quando o texto muda.
 | 3 | Revisão de leitura completa | reler as 13 seções em sequência no site |
 | 4 | Painel de analytics | construir quando o Cloudflare acumular ~24h de dados |
 
-Backups: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\` (tar.gz dos projetos).
+Backups: `C:\Users\Note HP\OneDrive\Desktop\Cabral\Backup_Livros_2026-12-04\` — caminho antigo do Desktop, reorganizado em 14/12/2026; conferir `Meus Projetos\06-Material-Processos\Cabral\`.

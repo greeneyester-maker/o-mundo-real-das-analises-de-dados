@@ -136,7 +136,7 @@ Todos os casos têm desfecho comFramework/protocolo aplicado e checklist de segu
 ## 6. DIA A DIA DO PIPELINE (LIVRO 3)
 
 ```powershell
-cd "C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados\livro-3"
+cd "C:\Users\Note HP\OneDrive\Documents\Meus Projetos\02-Livros\03-O Mundo Real das Análises de Dados\livro-3"
 python medir_caps.py                  # palavras por capítulo (meta: 2.000–3.000)
 python gerar_bookdata.py              # regera o bookData.ts do site (contagens reais)
 python auditar_asteriscos.py          # precisa terminar "orfaos: 0"
