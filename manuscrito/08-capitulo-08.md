@@ -70,6 +70,14 @@ O segundo requisito é a auditoria: a tela gerada precisa deixar rastro — font
 
 > Regra de Ouro — a tela efêmera reduz o custo de responder, nunca o custo de responder errado. Se conferir ficou mais caro que gerar, a empresa está comprando velocidade com credibilidade.
 
+```figura
+file: Livro03-cap08.jpeg
+caption: Figura 8.1 — Do painel de inventário ao cockpit enxuto com telas efêmeras
+alt: Ilustração conceitual contrastando um painel corporativo inchado com dezenas de abas esquecidas com um cockpit enxuto de acompanhamento contínuo apoiado por telas efêmeras sob demanda e governança semântica.
+explanation: O acompanhamento recorrente fica no cockpit enxuto; perguntas inéditas ganham telas efêmeras que nascem e morrem com a reunião — desde que ancoradas em camada semântica e linhagem auditável.
+question: Quantas abas do seu painel principal poderiam ser aposentadas hoje porque ninguém as abriu no último mês?
+```
+
 ## Governança e contexto valem mais que gráfico
 
 ### Por que governança e contexto passam a valer mais que o gráfico na era das telas geradas?

@@ -28,6 +28,14 @@ O teste de diagnóstico leva um minuto. Pegue a sua última semana e some o temp
 | Como se mede | Pontualidade e estabilidade | Resultado e adoção |
 | Erro típico | Virar projeto eterno | Nascer pela metade e morrer |
 
+```figura
+file: Livro03-cap10.jpeg
+caption: Figura 10.1 — As duas filas do analista: recorrente previsível e estratégico negociado
+alt: Ilustração conceitual separando a fila recorrente (data fixa, cada vez mais automatizada) da fila estratégica (escopo negociado, foco protegido) e mostrando como automatizar o recorrente libera tempo para gerar impacto.
+explanation: Misturar demanda recorrente com projeto estratégico na mesma régua gera atraso no certo e entrega pela metade no novo. O segredo é tornar o recorrente previsível e automático para proteger o estratégico.
+question: Que percentual da sua última semana foi consumido por trabalho recorrente que já poderia estar automatizado?
+```
+
 ## Negociar escopo sem criar atrito
 
 ### Como negociar escopo sem que a negociação pareça resistência?

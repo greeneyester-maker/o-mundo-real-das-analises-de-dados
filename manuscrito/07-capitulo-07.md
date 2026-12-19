@@ -29,6 +29,14 @@ O formato que a ponte exige tem nome: perfil em T — profundidade real em uma �
 | Supply chain | Fluxo de estoque, risco, prazo de entrega | "A falta de produto tem causa declarada" | "A regra de desconto criou o pico" |
 | TI | Sistema, integração, disponibilidade | "A captura é o gargalo, não o sistema" | "O problema é de dado, não de infra" |
 
+```figura
+file: Livro03-cap07.jpeg
+caption: Figura 7.1 — O BI como ponte e tradutor universal entre departamentos
+alt: Ilustração conceitual mostrando o profissional de BI como uma ponte conectando Vendas, Finanças, Supply Chain, Marketing e TI, traduzindo os idiomas e premissas de cada área.
+explanation: Cada departamento descreve com precisão a parte da empresa que controla. O papel da ponte é traduzir premissas entre essas margens para que todos entendam o mesmo número antes de decidir.
+question: Entre as áreas que você atende hoje, qual idioma você ainda precisa traduzir melhor antes da próxima reunião?
+```
+
 ## A ferramenta não cria cultura
 
 ### Por que a compra da ferramenta mais cara não cria cultura orientada a dados?

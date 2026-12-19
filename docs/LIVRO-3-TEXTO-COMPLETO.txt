@@ -4,13 +4,13 @@ Autor: José Cabral · São Paulo, 2026
 
 Exportado em 19/12/2026 a partir de livro-3/texto/ (fonte do site-livro-3).
 Estrutura: prefácio + 11 capítulos + Capítulo Final (Aprenda Mais) + Glossário (81 termos) + Sobre o Autor.
-Total aproximado: 34881 palavras.
+Total aproximado: 35387 palavras.
 
 Observações para o revisor:
 - Todos os fatos, números e citações têm fonte verificável (dossiê separado).
 - Os 4 casos dos bastidores (telefone sem fio, sell-out no S&OP, Sales Cockpit, microgerenciamento) são relatos composites baseados em experiências reais do autor.
 - Perguntas em itálico ao fim de cada seção fazem parte do método de leitura.
-- Figuras ainda não inseridas (o autor vai enviar as imagens).
+- Inclui as 11 ilustrações conceituais (uma por capítulo, de 1 a 11).
 
 ==============================================================================
 ==============================================================================
@@ -120,6 +120,8 @@ A confusão entre os dois mapas é onde nasce a maior parte do sofrimento desnec
 | Quem sobrevive à reestruturação? | Todos, no papel | Quem tem acesso direto a quem decide |
 Regra de Ouro — antes de entregar qualquer número, pergunte: quem vai usá-lo, com quem essa pessoa fala antes de usá-lo, e o que acontece comigo se o número estiver errado. Três respostas e um parágrafo de conversa valem mais que uma query perfeita entregue à pessoa errada.
 E um aviso aos puros: ler o mapa real não é fazer política. É cartografia. O analista que se recusa a entender o poder da empresa não está sendo ético — está sendo inútil, porque vai continuar entregando o número certo para a cadeia errada, na hora errada, e vai ver o resultado ruim cair no seu colo. A neutralidade política não existe em empresa nenhuma; o que existe é a escolha entre entender o terreno e ser atropelado por ele.
+[Figura 1.1 — O organograma formal e o mapa real da decisão]
+O organograma mostra quem reporta para quem; o mapa real revela quem segura o orçamento, quem a diretoria ouve antes da reunião e onde a decisão de fato nasce.
 Como a decisão realmente acontece
 Se a decisão não nasce na sala de reunião, onde ela nasce?
 Pergunta para você: Segundo a seção, onde nasce a decisão de dados — e o que a reunião oficial representa?
@@ -230,6 +232,8 @@ O bypass hierárquico é o atalho que parece eficiência. O diretor, com a reuni
 O que o bypass destrói não é formalidade: é a rastreabilidade da informação. O gerente descobre, depois, que o número que ele não validou já circulou; o diretor assume um compromisso com base em um dado que ninguém conferiu; e o analista fica sem o escudo do gerente justamente no dia em que o número errado aparece na tela do VP. A cadeia de comando furada deixa cada nível sem a condição de responder pelo que não sabia — e a pessoa visível na sala é sempre a que apertou o enter.
 Há um detalhe que quase nenhuma diretoria percebe: o bypass não nasce da maldade, nasce do pânico de prazo. O diretor não quis desautorizar o gerente; quis resolver antes da reunião. Mas o remédio aplicado no calor do momento cobra juros na semana seguinte — em duplicidade de pedido, em validação refeita, em reunião concedida para consertar o que o atalho criou. A paciência de escrever três linhas antes do atalho custa menos que a diplomacia de consertar depois.
 Armadilha dos Bastidores — aceitar o atalho "só desta vez". A exceção vira precedente, e da próxima vez o diretor cobra o analista direto de novo — mas agora o gerente também não sabe, e os dois números aparecem juntos na reunião.
+[Figura 2.1 — Do telefone sem fio ao bypass na cadeia de comando]
+Quando o pedido desce sem registro escrito — ou quando o atalho pula níveis da cadeia — a demanda chega ao analista sem contexto e a conta do desalinhamento volta para quem entregou.
 O pingue-pongue: BI, negócio e TI empurrando a responsabilidade
 Quando o número sai errado e cada área aponta para a outra, o que o analista deveria fazer para sair do meio do pingue-pongue?
 Pergunta para você: Segundo a seção, qual é a jogada que tira o analista do meio do pingue-pongue?
@@ -332,6 +336,8 @@ O selo bronze é a estimativa manual, a projeção comercial, o número que exis
 | Prata | Fonte confiável com ajuste declarado | Direcionar com ressalva na ata | Entrar como se fosse ouro |
 | Bronze | Estimativa manual, projeção comercial | Dimensionar, dar ordem de grandeza | Fechar número ou culpar alguém |
 A beleza do selo é que ele protege as duas pontas. O comercial ganha o direito de trazer sua estimativa sem ser desqualificado — desde que marcada. O financeiro ganha o direito de exigir o selo antes de discutir o número. E o mensageiro, o analista, ganha o que nunca teve: a condição de dizer, na frente de todos, "este número é bronze, e aqui está o que ele não faz". Não é desculpa: é especificação. E especificação é o que separa o profissional que informa do que é informado.
+[Figura 3.1 — Os Selos de Confiabilidade do Dado: ouro, prata e bronze]
+Com ouro se fecha compromisso, com prata se decide com ressalva na ata e com bronze se dimensiona. O erro nunca é apresentar bronze: é deixá-lo entrar na sala com verniz de ouro.
 O protocolo do mensageiro: como apresentar o que não é ouro
 Quando o dado é bronze e a reunião pede ouro, qual é o protocolo de apresentação do mensageiro?
 Pergunta para você: Segundo a seção, quais são os quatro passos do protocolo de apresentação de um dado bronze?
@@ -408,6 +414,8 @@ Some as três e você tem o cenário clássico: quatro leituras do mesmo negóci
 | Sistema de origem | A transação registrada, no momento em que foi registrada | A correção que veio depois e o acordo que não entra no registro | Mede o fato, não a história |
 | Máquina | O padrão estatístico do período | A exceção que é a notícia | Mede tendência, não exceção |
 A tabela não serve para diminuir nenhuma das quatro. Serve para mostrar que a briga nunca é por mentira: é por recorte. Duas pessoas olhando o mesmo mês com réguas diferentes vão encontrar números diferentes — e vão defender os dois como verdade.
+[Figura 4.1 — As quatro verdades para a mesma meta e a ponte certificada]
+A guerra das múltiplas verdades nasce quando cada área mede o negócio com a própria régua. A saída não é um painel mais bonito, mas uma fonte única sustentada por camada semântica e dono assinado.
 As quatro verdades e a ótica de cada uma
 Por que o número comercial nunca bate com o do planejamento financeiro?
 Pergunta para você: Segundo a seção, por que o número comercial nunca bate com o do planejamento financeiro?
@@ -497,6 +505,8 @@ O segundo é a sobrecarga cognitiva. O analista passa a carregar, além do traba
 O terceiro é a paralisia por decisão. Se cada detalhe precisa de aprovação, o analista aprende a não decidir nada sozinho: espera. E time que espera aprovação para cada célula entrega menos, mais tarde e pior do que time que erra por conta própria e corrige rápido. O controle comprado no detalhe é pago em atraso no todo.
 Some as três peças por meses e você tem o desgaste acumulado: a exaustão que o mercado chama de burnout, e que em time de dados nasce exatamente dessa soma — urgência que não para, interrupção que não respeita e entregável sem dono claro. O burnout não chega de uma demanda difícil; chega do regime permanente de demanda difícil sem intervalo.
 Armadilha dos Bastidores — confundir presença com gestão. Quem aparece a cada dez minutos para perguntar "como está?" não está gerenciando: está interrompendo com perguntinha educada.
+[Figura 5.1 — O pânico que desce, o microgerenciamento e a urgência artificial]
+Quando o prazo aperta sem escopo nem fila única, o pânico multiplica-se na descida: três níveis produzem o mesmo entregável em paralelo, as interrupções quebram o foco e o erro recai sobre quem está com a mão na massa.
 A urgência artificial e a régua de parada
 Como distinguir uma urgência real de uma urgência artificial antes de aceitar o prazo?
 Pergunta para você: Segundo a seção, quais são as três perguntas da régua que distinguem urgência real de artificial?
@@ -608,6 +618,8 @@ O construtor é o time de dados e engenharia: modela, publica, mantém a linhage
 | Guardião do dado | Operação do domínio | Teste, documentação e correção | Aprovar definição ou decidir exceção |
 | Construtor | Dados e engenharia | Modelo, entrega e linhagem | Assinar o que o número significa |
 A beleza da separação é que ela tira o analista do meio de uma cobrança que não é dele. Quando a definição está assinada e a entrega tem linhagem, a pergunta da reunião deixa de ser "esse número está certo?" e passa a ser "aprovamos a definição ou não?" — e aí a resposta tem dono, prazo e ata.
+[Figura 6.1 — Do gargalo central e do caos solto aos três papéis nomeados]
+Nem gargalo central nem planilhas soltas sem regra: a governança que escala separa quem aprova a definição (Dono), quem zela pela qualidade (Guardião) e quem constrói e mantém a linhagem (Construtor).
 O teste do domínio: o que federar e o que manter no centro
 Quais são os três critérios que decidem o que deve ser federado e o que fica no centro?
 Pergunta para você: Segundo a seção, quais são os três critérios que decidem o que federar e o que manter no centro?
@@ -688,6 +700,8 @@ O formato que a ponte exige tem nome: perfil em T — profundidade real em uma �
 | Finanças | Resultado, provisão, competência | "O número do comercial concilia com o seu" | "A regra de reconhecimento muda o mês" |
 | Supply chain | Fluxo de estoque, risco, prazo de entrega | "A falta de produto tem causa declarada" | "A regra de desconto criou o pico" |
 | TI | Sistema, integração, disponibilidade | "A captura é o gargalo, não o sistema" | "O problema é de dado, não de infra" |
+[Figura 7.1 — O BI como ponte e tradutor universal entre departamentos]
+Cada departamento descreve com precisão a parte da empresa que controla. O papel da ponte é traduzir premissas entre essas margens para que todos entendam o mesmo número antes de decidir.
 A ferramenta não cria cultura
 Por que a compra da ferramenta mais cara não cria cultura orientada a dados?
 Pergunta para você: Segundo a seção, por que a compra da ferramenta mais cara não cria cultura orientada a dados?
@@ -805,6 +819,8 @@ A tela efêmera é o dashboard efêmero: a interface que existe por horas, monta
 É por isso que a tela efêmera não dispensa a camada semântica: ela a exige mais. Se cada tela pode ser criada por qualquer pessoa, o dicionário certificado passa de boa prática a infraestrutura de sobrevivência — é ele que garante que duas telas geradas por duas pessoas mostrem o mesmo número para a mesma palavra. Sem ele, a empresa troca quarenta abas por quarenta mil telas, todas diferentes.
 O segundo requisito é a auditoria: a tela gerada precisa deixar rastro — fonte, transformação, premissa — para que alguém possa conferir sem refazer. Tela sem rastro é screenshot com opinião: convence na hora e não sobrevive à pergunta seguinte. O terceiro requisito é a régua de uso: nem toda pergunta merece uma tela, e o time que gera tela para tudo em pouco tempo está gerando ruído para todos.
 Regra de Ouro — a tela efêmera reduz o custo de responder, nunca o custo de responder errado. Se conferir ficou mais caro que gerar, a empresa está comprando velocidade com credibilidade.
+[Figura 8.1 — Do painel de inventário ao cockpit enxuto com telas efêmeras]
+O acompanhamento recorrente fica no cockpit enxuto; perguntas inéditas ganham telas efêmeras que nascem e morrem com a reunião — desde que ancoradas em camada semântica e linhagem auditável.
 Governança e contexto valem mais que gráfico
 Por que governança e contexto passam a valer mais que o gráfico na era das telas geradas?
 Pergunta para você: Segundo a seção, por que governança e contexto passam a valer mais que o gráfico?
@@ -874,6 +890,8 @@ Ela agrava um problema antigo, não cria um novo: o de time que nunca teve contr
 O mecanismo tem nome: alucinação analítica — a resposta que parece número sólido e está errada. E o estrago não é o erro, é o erro verossímil. O absurdo gera discussão, e discussão salva; o plausível gera decisão, e decisão errada em cima de número bonito é o desperdício mais caro de uma área de dados. Não porque o modelo de linguagem mentiu — o LLM não mente, ele completa o padrão mais provável — mas porque ninguém conferiu o que ele completou.
 Some a isso o efeito em escala. Antes, um analista produzia dez números por semana, todos revisáveis. Agora, uma área inteira produz mil, e a revisão não escalou junto. O gargalo mudou de lugar: antes era produzir, agora é conferir. E time que não enxerga a mudança de gargalo continua investindo no que já ficou fácil.
 Armadilha dos Bastidores — usar a IA para tapar buraco de governança. A máquina acelera o que já é confiável; o que não é confiável, ela apenas torna mais rápido de dar errado.
+[Figura 9.1 — A IA como exoesqueleto sob governança vs. o caos acelerado]
+A IA amplia a força de quem já tem esqueleto — varrendo bases, traduzindo formatos e redigindo protocolos —, mas sem régua certificada e conferência humana ela apenas acelera a produção de erros plausíveis.
 A régua do exoesqueleto
 Quais são os três testes que decidem se a IA está ajudando ou atrapalhando na sua operação?
 Pergunta para você: Segundo a seção, quais são os três testes que decidem se a IA está ajudando ou atrapalhando?
@@ -957,6 +975,8 @@ O teste de diagnóstico leva um minuto. Pegue a sua última semana e some o temp
 | O que negocia | Escopo e recorte | Prazo e ambição |
 | Como se mede | Pontualidade e estabilidade | Resultado e adoção |
 | Erro típico | Virar projeto eterno | Nascer pela metade e morrer |
+[Figura 10.1 — As duas filas do analista: recorrente previsível e estratégico negociado]
+Misturar demanda recorrente com projeto estratégico na mesma régua gera atraso no certo e entrega pela metade no novo. O segredo é tornar o recorrente previsível e automático para proteger o estratégico.
 Negociar escopo sem criar atrito
 Como negociar escopo sem que a negociação pareça resistência?
 Pergunta para você: Segundo a seção, como negociar escopo sem que a negociação pareça resistência?
@@ -1061,6 +1081,8 @@ E a delegação começa antes da tarefa: começa no escopo negociado com quem pe
 A diferença entre os dois extremos é medida. O microgerenciamento checa a cada dez minutos sem data; o abandono checa quando já deu erro. A delegação checa numa data combinada, com um output escrito, e o espaço entre as checagens é intocável. Esse espaço é onde a autonomia cresce — e autonomia é o único caminho para um time que entrega quando você não está.
 O teste do gargalo é simples: se toda demanda relevante passa por você, você não é coordenador — é o analista mais caro da empresa. E o sintoma de que está na hora de soltar é você começar a achar que ninguém faz tão bem. Faz, sim: só precisa de régua, de uma checagem e de espaço.
 Regra de Ouro — delegar é combinar o output, a régua e a data; tudo além disso é microgerenciamento com outra roupa.
+[Figura 11.1 — A travessia do analista à coordenação: delegação com output, régua e checagem]
+Na coordenação, seu produto deixa de ser a análise individual e passa a ser a condição para o time entregar bem sem depender da sua senha — com output escrito, régua clara e datas combinadas.
 Desenvolver gente é o único ativo que sobra
 O que um coordenador deve fazer, todo mês, para desenvolver o time?
 Pergunta para você: Segundo a seção, o que um coordenador deve fazer, todo mês, para desenvolver o time?

@@ -72,7 +72,7 @@ export function BookFigure({
                 alt={alt}
                 decoding="async"
                 className="block h-auto w-full object-contain"
-                style={{ aspectRatio: "13 / 6.9" }}
+                style={{ aspectRatio: "16 / 9" }}
               />
             </div>
           </div>

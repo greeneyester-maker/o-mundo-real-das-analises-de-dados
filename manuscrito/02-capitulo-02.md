@@ -41,6 +41,14 @@ Há um detalhe que quase nenhuma diretoria percebe: o bypass não nasce da malda
 
 > Armadilha dos Bastidores — aceitar o atalho "só desta vez". A exceção vira precedente, e da próxima vez o diretor cobra o analista direto de novo — mas agora o gerente também não sabe, e os dois números aparecem juntos na reunião.
 
+```figura
+file: Livro03-cap02.jpeg
+caption: Figura 2.1 — Do telefone sem fio ao bypass na cadeia de comando
+alt: Ilustração conceitual mostrando uma exigência se distorcendo degrau a degrau na hierarquia e o atalho do bypass que fura a cadeia e gera retrabalho.
+explanation: Quando o pedido desce sem registro escrito — ou quando o atalho pula níveis da cadeia — a demanda chega ao analista sem contexto e a conta do desalinhamento volta para quem entregou.
+question: Qual foi a última vez em que um pedido "rápido" fora da cadeia acabou custando duas rodadas de retrabalho?
+```
+
 ## O pingue-pongue: BI, negócio e TI empurrando a responsabilidade
 
 ### Quando o número sai errado e cada área aponta para a outra, o que o analista deveria fazer para sair do meio do pingue-pongue?

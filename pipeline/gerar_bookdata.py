@@ -266,6 +266,26 @@ def parse_markdown(path, cid, kind):
                 if titulo_f:
                     blk["title"] = clean(titulo_f)
                 add(blk)
+            elif info.lower().startswith("figura"):
+                dados_fig = {}
+                for bl in blines:
+                    s = bl.strip()
+                    if not s or ":" not in s:
+                        continue
+                    k, v = s.split(":", 1)
+                    dados_fig[k.strip().lower()] = clean(v.strip())
+                if dados_fig.get("file") and dados_fig.get("caption"):
+                    blk = {
+                        "type": "figure",
+                        "file": dados_fig["file"],
+                        "caption": dados_fig["caption"],
+                        "alt": dados_fig.get("alt") or dados_fig["caption"],
+                    }
+                    if dados_fig.get("explanation"):
+                        blk["explanation"] = dados_fig["explanation"]
+                    if dados_fig.get("question"):
+                        blk["question"] = dados_fig["question"]
+                    add(blk)
             # cercas de outro tipo sao descartadas (reservado para uso futuro)
             continue
         # tabela markdown (linhas consecutivas começando com |)
@@ -613,7 +633,10 @@ def main():
         out.append("      blocks: [")
         for b in c["blocks"]:
             parts = []
-            for k in ("type", "id", "level", "text", "title", "subtitle", "category", "storageKey"):
+            for k in (
+                "type", "id", "level", "text", "title", "subtitle", "category", "storageKey",
+                "file", "caption", "alt", "explanation", "question",
+            ):
                 if k in b:
                     v = b[k]
                     parts.append("%s: %s" % (k, ts(v) if isinstance(v, str) else v))

@@ -39,6 +39,14 @@ Some as três e você tem o cenário clássico: quatro leituras do mesmo negóci
 
 A tabela não serve para diminuir nenhuma das quatro. Serve para mostrar que a briga nunca é por mentira: é por recorte. Duas pessoas olhando o mesmo mês com réguas diferentes vão encontrar números diferentes — e vão defender os dois como verdade.
 
+```figura
+file: Livro03-cap04.jpeg
+caption: Figura 4.1 — As quatro verdades para a mesma meta e a ponte certificada
+alt: Ilustração conceitual mostrando quatro sistemas ou visões diferentes (Comercial, Financeiro, Sistema de Origem e IA) apontando números divergentes para a mesma meta, convergindo através de uma camada semântica certificada.
+explanation: A guerra das múltiplas verdades nasce quando cada área mede o negócio com a própria régua. A saída não é um painel mais bonito, mas uma fonte única sustentada por camada semântica e dono assinado.
+question: Qual métrica da sua empresa ainda gera discussão toda segunda-feira porque duas áreas a medem com réguas diferentes?
+```
+
 ## As quatro verdades e a ótica de cada uma
 
 ### Por que o número comercial nunca bate com o do planejamento financeiro?

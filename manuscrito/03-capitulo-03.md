@@ -62,6 +62,14 @@ O selo bronze é a estimativa manual, a projeção comercial, o número que exis
 
 A beleza do selo é que ele protege as duas pontas. O comercial ganha o direito de trazer sua estimativa sem ser desqualificado — desde que marcada. O financeiro ganha o direito de exigir o selo antes de discutir o número. E o mensageiro, o analista, ganha o que nunca teve: a condição de dizer, na frente de todos, "este número é bronze, e aqui está o que ele não faz". Não é desculpa: é especificação. E especificação é o que separa o profissional que informa do que é informado.
 
+```figura
+file: Livro03-cap03.jpeg
+caption: Figura 3.1 — Os Selos de Confiabilidade do Dado: ouro, prata e bronze
+alt: Ilustração conceitual dos três selos de confiabilidade — ouro para fonte sistêmica certificada, prata para fonte confiável com ajuste declarado e bronze para estimativa manual — e o que cada um autoriza na reunião.
+explanation: Com ouro se fecha compromisso, com prata se decide com ressalva na ata e com bronze se dimensiona. O erro nunca é apresentar bronze: é deixá-lo entrar na sala com verniz de ouro.
+question: Entre os três números que você mais apresenta, algum entra na reunião sem o selo que realmente merece?
+```
+
 ## O protocolo do mensageiro: como apresentar o que não é ouro
 
 ### Quando o dado é bronze e a reunião pede ouro, qual é o protocolo de apresentação do mensageiro?

@@ -36,6 +36,14 @@ Some as três peças por meses e você tem o desgaste acumulado: a exaustão que
 
 > Armadilha dos Bastidores — confundir presença com gestão. Quem aparece a cada dez minutos para perguntar "como está?" não está gerenciando: está interrompendo com perguntinha educada.
 
+```figura
+file: Livro03-cap05.jpeg
+caption: Figura 5.1 — O pânico que desce, o microgerenciamento e a urgência artificial
+alt: Ilustração conceitual mostrando a pressão descendo em cascata, multiplicando interrupções, trabalho duplicado e sobrecarga cognitiva no time de dados.
+explanation: Quando o prazo aperta sem escopo nem fila única, o pânico multiplica-se na descida: três níveis produzem o mesmo entregável em paralelo, as interrupções quebram o foco e o erro recai sobre quem está com a mão na massa.
+question: Quantas vezes nesta semana você interrompeu uma análise importante por uma "urgência" que não mudaria nenhuma decisão se ficasse para amanhã?
+```
+
 ## A urgência artificial e a régua de parada
 
 ### Como distinguir uma urgência real de uma urgência artificial antes de aceitar o prazo?

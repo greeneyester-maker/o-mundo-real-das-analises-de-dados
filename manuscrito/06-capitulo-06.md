@@ -58,6 +58,14 @@ O construtor é o time de dados e engenharia: modela, publica, mantém a linhage
 
 A beleza da separação é que ela tira o analista do meio de uma cobrança que não é dele. Quando a definição está assinada e a entrega tem linhagem, a pergunta da reunião deixa de ser "esse número está certo?" e passa a ser "aprovamos a definição ou não?" — e aí a resposta tem dono, prazo e ata.
 
+```figura
+file: Livro03-cap06.jpeg
+caption: Figura 6.1 — Do gargalo central e do caos solto aos três papéis nomeados
+alt: Ilustração conceitual contrastando o funil engasgado do BI centralizado e a dispersão do Shadow BI com o equilíbrio dos três papéis claros: Dono do Dado, Guardião do Dado e Construtor.
+explanation: Nem gargalo central nem planilhas soltas sem regra: a governança que escala separa quem aprova a definição (Dono), quem zela pela qualidade (Guardião) e quem constrói e mantém a linhagem (Construtor).
+question: Na sua empresa, quem assina a definição de uma métrica crítica hoje — o negócio que decide ou o time de BI que constrói?
+```
+
 ## O teste do domínio: o que federar e o que manter no centro
 
 ### Quais são os três critérios que decidem o que deve ser federado e o que fica no centro?

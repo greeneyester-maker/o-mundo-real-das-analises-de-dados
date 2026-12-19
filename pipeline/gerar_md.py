@@ -43,14 +43,35 @@ Observações para o revisor:
 - Todos os fatos, números e citações têm fonte verificável (dossie-fontes-pesquisa.md).
 - Os 4 casos dos bastidores são relatos composites baseados em experiências reais do autor.
 - Perguntas em itálico ao fim de cada seção fazem parte do método de leitura.
-- Figuras ainda não inseridas (o autor vai enviar as imagens).
+- Inclui as 11 ilustrações conceituais (uma por capítulo, de 1 a 11).
 -->
 
 ---
 """
 
+def _fmt_figura_md(m: re.Match) -> str:
+    dados = {}
+    for ln in m.group(1).splitlines():
+        if ":" in ln:
+            k, v = ln.split(":", 1)
+            dados[k.strip().lower()] = v.strip()
+    cap = dados.get("caption", "")
+    arq = dados.get("file", "")
+    exp = dados.get("explanation", "")
+    linhas = []
+    if arq and cap:
+        linhas.append(f"![{cap}](site-livro-3/public/images/figuras/{arq})")
+    elif cap:
+        linhas.append(f"**{cap}**")
+    if exp:
+        linhas.append(f"*{exp}*")
+    return "\n".join(linhas)
+
+
 def limpar_export(raw: str) -> str:
-    """Remove marcadores '>' (viram box no site; no export ficam como texto puro)."""
+    """Remove marcadores '>' (viram box no site; no export ficam como texto puro)
+    e formata blocos ```figura para leitura limpa em Markdown."""
+    raw = re.sub(r"```figura\s*\n(.*?)\n```", _fmt_figura_md, raw, flags=re.S)
     raw = re.sub(r"^>\s?", "", raw, flags=re.M)
     raw = re.sub(r"\n{3,}", "\n\n", raw)
     return raw

@@ -55,7 +55,7 @@ def sh(cmd, rotulo, critico=True, cwd=None):
 
 
 def py(script, rotulo, critico=True):
-    return sh('python "%s"' % os.path.join(AQUI, script), rotulo, critico)
+    return sh('"%s" "%s"' % (sys.executable, os.path.join(AQUI, script)), rotulo, critico)
 
 
 print("=== 1. regerando conteudo do site ===")

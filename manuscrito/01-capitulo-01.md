@@ -30,6 +30,14 @@ A confusão entre os dois mapas é onde nasce a maior parte do sofrimento desnec
 
 E um aviso aos puros: ler o mapa real não é fazer política. É cartografia. O analista que se recusa a entender o poder da empresa não está sendo ético — está sendo inútil, porque vai continuar entregando o número certo para a cadeia errada, na hora errada, e vai ver o resultado ruim cair no seu colo. A neutralidade política não existe em empresa nenhuma; o que existe é a escolha entre entender o terreno e ser atropelado por ele.
 
+```figura
+file: Livro03-cap01.jpeg
+caption: Figura 1.1 — O organograma formal e o mapa real da decisão
+alt: Ilustração conceitual comparando o organograma formal em caixas alinhadas com o mapa real de influência e decisão nos bastidores de uma empresa.
+explanation: O organograma mostra quem reporta para quem; o mapa real revela quem segura o orçamento, quem a diretoria ouve antes da reunião e onde a decisão de fato nasce.
+question: Na sua área hoje, quem decide o escopo antes de o pedido chegar na reunião oficial?
+```
+
 ## Como a decisão realmente acontece
 
 ### Se a decisão não nasce na sala de reunião, onde ela nasce?

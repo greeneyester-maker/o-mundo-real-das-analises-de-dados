@@ -43,6 +43,14 @@ Some a isso o efeito em escala. Antes, um analista produzia dez números por sem
 
 > Armadilha dos Bastidores — usar a IA para tapar buraco de governança. A máquina acelera o que já é confiável; o que não é confiável, ela apenas torna mais rápido de dar errado.
 
+```figura
+file: Livro03-cap09.jpeg
+caption: Figura 9.1 — A IA como exoesqueleto sob governança vs. o caos acelerado
+alt: Ilustração conceitual comparando a inteligência artificial atuando como exoesqueleto amplificando um analista com régua e conferência contra a IA multiplicando erros verossímeis sem governança.
+explanation: A IA amplia a força de quem já tem esqueleto — varrendo bases, traduzindo formatos e redigindo protocolos —, mas sem régua certificada e conferência humana ela apenas acelera a produção de erros plausíveis.
+question: Na última análise que você acelerou com IA, você conferiu a origem e rodou a amostra manual de três linhas antes de enviar?
+```
+
 ## A régua do exoesqueleto
 
 ### Quais são os três testes que decidem se a IA está ajudando ou atrapalhando na sua operação?

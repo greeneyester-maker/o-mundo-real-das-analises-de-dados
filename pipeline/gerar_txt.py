@@ -61,6 +61,20 @@ for fname, rotulo in ORDEM:
     if not os.path.exists(path):
         continue
     raw = open(path, encoding="utf-8-sig").read()
+    # formata blocos ```figura para leitura limpa em texto puro
+    def _fmt_fig_txt(m):
+        dados = {}
+        for ln in m.group(1).splitlines():
+            if ":" in ln:
+                k, v = ln.split(":", 1)
+                dados[k.strip().lower()] = v.strip()
+        partes_f = []
+        if dados.get("caption"):
+            partes_f.append("[%s]" % dados["caption"])
+        if dados.get("explanation"):
+            partes_f.append(dados["explanation"])
+        return "\n".join(partes_f)
+    raw = re.sub(r"```figura\s*\n(.*?)\n```", _fmt_fig_txt, raw, flags=re.S)
     # itálico do markdown sai ANTES de marcar: senão o removedor de pares **
     # comeria os asteriscos dos marcados quando dois termos caem na mesma linha
     raw = re.sub(r"\*([^*\n]+)\*", r"\1", raw)
@@ -96,7 +110,7 @@ cabecalho = [
     "- Todos os fatos, números e citações têm fonte verificável (dossiê separado).",
     "- Os 4 casos dos bastidores (telefone sem fio, sell-out no S&OP, Sales Cockpit, microgerenciamento) são relatos composites baseados em experiências reais do autor.",
     "- Perguntas em itálico ao fim de cada seção fazem parte do método de leitura.",
-    "- Figuras ainda não inseridas (o autor vai enviar as imagens).",
+    "- Inclui as 11 ilustrações conceituais (uma por capítulo, de 1 a 11).",
     "",
     "=" * 78,
     "",

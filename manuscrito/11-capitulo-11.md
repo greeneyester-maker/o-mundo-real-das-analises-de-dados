@@ -56,6 +56,14 @@ O teste do gargalo é simples: se toda demanda relevante passa por você, você 
 
 > Regra de Ouro — delegar é combinar o output, a régua e a data; tudo além disso é microgerenciamento com outra roupa.
 
+```figura
+file: Livro03-cap11.jpeg
+caption: Figura 11.1 — A travessia do analista à coordenação: delegação com output, régua e checagem
+alt: Ilustração conceitual mostrando a passagem da entrega individual do analista para a liderança do coordenador, sustentada por delegação com output definido, régua de autonomia e pontos combinados de checagem.
+explanation: Na coordenação, seu produto deixa de ser a análise individual e passa a ser a condição para o time entregar bem sem depender da sua senha — com output escrito, régua clara e datas combinadas.
+question: Se você precisasse tirar duas semanas de férias amanhã, qual processo da sua área pararia por falta de régua ou de delegação?
+```
+
 ## Desenvolver gente é o único ativo que sobra
 
 ### O que um coordenador deve fazer, todo mês, para desenvolver o time?
