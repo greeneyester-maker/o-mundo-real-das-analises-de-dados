@@ -51,12 +51,16 @@ function persist(): void {
   }
 }
 
+function fullKey(key: string): string {
+  return key.startsWith(PREFIXO) ? key : PREFIXO + key;
+}
+
 export function getAnswer(key: string): string {
-  return values[PREFIXO + key] ?? "";
+  return values[fullKey(key)] ?? "";
 }
 
 export function setAnswer(key: string, value: string): void {
-  values[PREFIXO + key] = value;
+  values[fullKey(key)] = value;
   persist();
   emit();
 }
@@ -100,7 +104,7 @@ export async function copyAnswers(): Promise<boolean> {
 }
 
 export function useAnswer(key: string): string {
-  const k = PREFIXO + key;
+  const k = fullKey(key);
   return useSyncExternalStore(
     (listener) => {
       listeners.add(listener);

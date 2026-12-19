@@ -1,6 +1,12 @@
 import { BOOK } from "@/data/bookData";
 import type { BookBlock, Chapter } from "@/data/types";
 
+function cleanDisplay(s: string): string {
+  return s
+    .replace(/\[([^\]\n]+)\]\(https?:\/\/[^)\s]+\)/g, "$1")
+    .replace(/[*~]/g, "");
+}
+
 export interface SearchHit {
   chapterId: string;
   chapterLabel: string;
@@ -48,8 +54,8 @@ function blockTexts(bl: BookBlock): string[] {
 }
 
 function blockTitle(ch: Chapter, bl: BookBlock): string {
-  if (bl.type === "heading") return bl.text;
-  if (bl.type === "box") return bl.subtitle ? `${bl.title} — ${bl.subtitle}` : bl.title;
+  if (bl.type === "heading") return cleanDisplay(bl.text);
+  if (bl.type === "box") return cleanDisplay(bl.subtitle ? `${bl.title} — ${bl.subtitle}` : bl.title);
   return ch.title;
 }
 
@@ -65,7 +71,7 @@ export const SEARCH_INDEX: IndexEntry[] = (() => {
       text: `${ch.title} ${ch.tagline ?? ""}`,
     });
     for (const bl of ch.blocks) {
-      const text = blockTexts(bl).join(" \u2014 ");
+      const text = cleanDisplay(blockTexts(bl).join(" \u2014 "));
       if (!text.trim()) continue;
       entries.push({
         chapterId: ch.id,

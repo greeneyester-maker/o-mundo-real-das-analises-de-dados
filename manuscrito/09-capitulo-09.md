@@ -12,7 +12,7 @@
 
 *Pergunta para você: Segundo a seção, em quais três tarefas a IA já é melhor que o analista?*
 
-Existe uma discussão estéril sobre se a IA é boa ou ruim para dados. A resposta honesta é: depende da tarefa, e em três delas a máquina já ganha com folga. A primeira é a exploração de base: varrer uma tabela de milhões de linhas, procurar padrão, quebra e outliers, e devolver a lista do que merece atenção humana. A segunda é a tradução de formato: converter uma planilha bagunçada em texto de premissas, um relatório em duas linhas de chance, uma query em explicação para o comercial.
+Existe uma discussão estéril sobre se a IA é boa ou ruim para dados. A resposta honesta é: depende da tarefa, e em três delas a máquina já ganha com folga. A primeira é a exploração de base: varrer uma tabela de milhões de linhas, procurar padrão, quebra e outliers, e devolver a lista do que merece atenção humana. A segunda é a tradução de formato: converter uma planilha bagunçada em texto de premissas, um relatório em duas linhas de impacto, uma query em explicação para o comercial.
 
 A terceira é a redação do protocolo: dado o problema, escrever o checklist, a matriz, o contrato, a página de abertura. Não é pouco: essas três tarefas consumiam a maior parte do tempo do analista e quase nenhuma da sua inteligência. A máquina assumiu o trabalho pesado, e o analista foi promovido — não de posto, de função: de executor a revisor.
 
@@ -35,7 +35,7 @@ E há uma quarta tarefa, a mais importante, em que a máquina não apenas não a
 
 A IA multiplica o caos exatamente onde a empresa já era fraca. Onde a definição não é certificada, ela inventa uma — com palavras convincentes. Onde a fonte não tem linhagem, ela preenche a lacuna com o plausível. Onde ninguém sabe o que o número mede, ela entrega três números bonitos, nenhum conferível, e a reunião escolhe o que combina com a intuição de quem manda.
 
-Ela agrava um problema antigo, não cria um novo: o de time que nunca teve contrato de dados com quem produz. Sem o acordo escrito entre produtor e consumidor — colunas, formato, frequência, regra de qualidade e o que acontece quando falha — a máquina consulta o que encontra, e o que encontra é justamente o ninguém assinou. A ausência de contrato, que já era problema, passa a ser multiplicada por mil consultas por dia.
+Ela agrava um problema antigo, não cria um novo: o de time que nunca teve contrato de dados com quem produz. Sem o acordo escrito entre produtor e consumidor — colunas, formato, frequência, regra de qualidade e o que acontece quando falha — a máquina consulta o que encontra, e o que encontra é justamente o que ninguém assinou. A ausência de contrato, que já era problema, passa a ser multiplicada por mil consultas por dia.
 
 O mecanismo tem nome: alucinação analítica — a resposta que parece número sólido e está errada. E o estrago não é o erro, é o erro verossímil. O absurdo gera discussão, e discussão salva; o plausível gera decisão, e decisão errada em cima de número bonito é o desperdício mais caro de uma área de dados. Não porque o modelo de linguagem mentiu — o LLM não mente, ele completa o padrão mais provável — mas porque ninguém conferiu o que ele completou.
 
@@ -60,11 +60,11 @@ Há um quarto teste que resume os outros três: quanto tempo levaria para refaze
 ```fluxo: O uso que ajuda e o uso que multiplica o caos
 
 ## Ajuda (exoesqueleto)
-Maquina varre a base e aponta o que importa
-Gente define a regua e o recorte antes
-Resultado conferivel, com linhagem exposta
-Protocolo redigido pela maquina, assinado pela area
-Erro aparece na revisao, antes da reuniao
+Máquina varre a base e aponta o que importa
+Gente define a régua e o recorte antes
+Resultado conferível, com linhagem exposta
+Protocolo redigido pela máquina, assinado pela área
+Erro aparece na revisão, antes da reunião
 
 ## Atrapalha (caos acelerado)
 Máquina inventa a métrica que ninguém definiu
@@ -92,7 +92,7 @@ O caminho técnico para manter a régua una tem nome e padrão: MCP, o protocolo
 
 ## Da Minha Trajetória
 
-**O NUMERO QUE A MAQUINA ME DEU E QUE EU QUASE ASSINEI**
+**O NÚMERO QUE A MÁQUINA ME DEU E QUE EU QUASE ASSINEI**
 
 Em 2023, na Stanley Black & Decker, eu usava uma assistente para montar análises de canal e estava encantado com a velocidade. Numa manhã, pedi o consolidado de recuperação de clientes para uma reunião da tarde. A resposta veio em dois minutos, com tabela, variação e comentário. Levei para a reunião.
 
@@ -143,7 +143,7 @@ O Capítulo 10 troca a régua do trabalho para a régua do tempo: como gerenciar
 
 [2] DAMA-DMBOK. Data Management Body of Knowledge. (Qualidade e linhagem: o teste de conferibilidade que separa o número assistido do número inventado.)
 
-[3] Thomas H. Davenport. Competing on Analytics. 2007. (Cultura analítica: por quem a velocidade da produção nunca foi o gargalo — a confiança sempre foi.)
+[3] Thomas H. Davenport. Competing on Analytics. 2007. (Cultura analítica: por que a velocidade da produção nunca foi o gargalo — a confiança sempre foi.)
 
 [4] Alistair Croll e Benjamin Yoskovitz. Lean Analytics. 2013. (A única métrica que importa por fase: o antídoto para a máquina que responde tudo e decide nada.)
 

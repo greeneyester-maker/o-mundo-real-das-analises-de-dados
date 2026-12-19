@@ -203,7 +203,7 @@ function QuestionNumber({ text }: { text: string }) {
  * paragrafos (formato das materias de estudo). Fica salva no navegador.
  */
 function AnswerBox({ storageKey }: { storageKey: string }) {
-  const chave = "resposta-" + storageKey;
+  const chave = "l3-resposta-" + storageKey;
   const [valor, setValor] = useState<string>(() => {
     try {
       return localStorage.getItem(chave) ?? "";
@@ -704,7 +704,7 @@ function PrevNext({
         >
           <span className="min-w-0 flex-1">
             <span className="block text-xs font-medium text-muted-foreground">
-              {next.label} - próxima
+              {next.label} - próximo
             </span>
             <span className="block line-clamp-2 font-bold leading-snug">
               {next.title}

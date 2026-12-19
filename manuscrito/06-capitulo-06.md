@@ -12,7 +12,7 @@
 
 *Pergunta para você: Segundo a seção, o que o BI centralizado promete e o que ele entrega quando a empresa cresce?*
 
-O BI centralizado nasce com uma promessa justa: um time só, um modelo só, um número só. E cumpre bem essa promessa enquanto a empresa cabe na fila. A partir do momento em que vinte áreas pedem quarenta recortes diferentes, o gargalo aparece — e ele não é técnico, é de capacidade: tudo passa pelo mesmo funil, e o funil tem horário de gente.
+A conversa se repete em toda empresa que cresce. O diretor comercial bate na mesa do BI e pergunta por que uma simples quebra por região leva três semanas de fila; na semana seguinte, o analista dele sobe uma planilha própria, e a empresa descobre na reunião de resultado que existem dois números para o mesmo mês. O BI centralizado nasce com uma promessa justa: um time só, um modelo só, um número só. E cumpre bem essa promessa enquanto a empresa cabe na fila. A partir do momento em que vinte áreas pedem quarenta recortes diferentes, o gargalo aparece — e ele não é técnico, é de capacidade: tudo passa pelo mesmo funil, e o funil tem horário de gente.
 
 Do outro lado, o self-service BI solto cumpre a promessa oposta: ninguém espera ninguém. Cada área monta a sua análise, e a empresa descobre, meses depois, que tem trinta números diferentes para a mesma venda. O sintoma desse estágio tem nome e endereço: Shadow BI — o conjunto de planilhas e bases paralelas que as áreas mantêm silenciosamente porque não confiam no relatório oficial.
 
@@ -68,7 +68,7 @@ Federar tudo é receita de nova bagunça: trinta domínios publicando trinta def
 
 O terceiro é a reutilização: o que todas as áreas leem igual — cliente, produto, período — precisa de uma definição única e soberana, ou a empresa volta a ter trinta números. Os três critérios, juntos, desenham um mapa simples: poucos ativos no centro, muitos ativos nos domínios, e uma lista escrita de quem é dono de cada um.
 
-O que sobra fora do mapa é o que mais atrapalha: o ativo que ninguém federou e ninguém centralizou, porque todo mundo achou que era de outro. Esses orphans de responsabilidade são a versão silenciosa do gargalo — não travam a fila, apenas garantem que ninguém consiga consertar o problema quando ele aparecer.
+O que sobra fora do mapa é o que mais atrapalha: o ativo que ninguém federou e ninguém centralizou, porque todo mundo achou que era de outro. Esses órfãos de responsabilidade são a versão silenciosa do gargalo — não travam a fila, apenas garantem que ninguém consiga consertar o problema quando ele aparecer.
 
 ```fluxo: Antes e depois dos papéis nomeados
 
@@ -89,11 +89,11 @@ Discussão muda de "qual número" para "qual definição"
 
 ## A governança que não engessa
 
-### O que separa a governança que acelera da governança que engesse?
+### O que separa a governança que acelera da governança que engessa?
 
 *Pergunta para você: Segundo a seção, o que separa a governança que acelera da governança que engessa?*
 
-Governança de dados é o conjunto de regras, papéis e rotinas que garante que o dado certo chega à pessoa certa, na hora certa, com qualidade conhecida. Não é burocracia: é o que impede que cada reunião reinvente o número. A versão que engessa tem três marcas — exigência sem dono, aprovação sem praço e regra criada para evitar erro em vez de permitir decisão.
+Governança de dados é o conjunto de regras, papéis e rotinas que garante que o dado certo chega à pessoa certa, na hora certa, com qualidade conhecida. Não é burocracia: é o que impede que cada reunião reinvente o número. A versão que engessa tem três marcas — exigência sem dono, aprovação sem prazo e regra criada para evitar erro em vez de permitir decisão.
 
 A versão que acelera tem três marcas opostas. Toda regra tem um dono nomeado, que responde por ela e pode mudá-la. Toda exigência tem um prazo de resposta, medido como qualquer outro serviço. E toda regra nasce de um problema real ocorrido, não de um risco imaginado — regra sem histórico de incidente é controle de fantasma, e o time aprende a driblá-la em uma semana.
 
@@ -156,4 +156,4 @@ O Capítulo 7 sai do organograma e vai para a tradução. Quando o BI é a ponte
 
 [4] Thomas H. Davenport. Competing on Analytics. 2007. (Estágios de maturidade analítica: por que arquitetura não substitui cultura nem liderança.)
 
-[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo, handoff e fluxo: o retrato do funil central que engasga e do custo de cada passe de mão.)
+[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo, handoff e fluxo: o retrato do funil central que engasga e do custo de cada passe de mão.)

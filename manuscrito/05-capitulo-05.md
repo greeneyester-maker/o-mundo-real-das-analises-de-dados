@@ -12,7 +12,7 @@
 
 *Pergunta para você: Segundo a seção, o que o pânico do diretor provoca nos níveis abaixo antes de qualquer prazo ser perdido?*
 
-O Caso 4 começa com uma frase: "o VP quer isso para sexta". A frase não vem com escopo, não vem com recorte e não vem com dono — vem com pressão. O diretor, que não tem como responder ao VP com um "depende", traduz o aperto em pânico e distribuí o pânico para baixo. E o pânico, ao contrário da demanda, se multiplica na descida.
+O Caso 4 começa com uma frase: "o VP quer isso para sexta". A frase não vem com escopo, não vem com recorte e não vem com dono — vem com pressão. O diretor, que não tem como responder ao VP com um "depende", traduz o aperto em pânico e distribui o pânico para baixo. E o pânico, ao contrário da demanda, se multiplica na descida.
 
 O estrago começa antes de o prazo ser perdido. O gerente cobra o coordenador, o coordenador cobra o analista — e os três, ao mesmo tempo, começam a produzir o mesmo entregável para não chegar de mãos abanando na própria cobrança. Nasce a duplicidade de esforço: três pessoas fazendo a mesma análise em paralelo, nenhuma sabendo da outra, e nenhuma das três versões fechando com as outras duas.
 
@@ -20,7 +20,7 @@ Some a isso a interrupção. Cada nível precisa mostrar serviço, e mostrar ser
 
 O efeito final é o mais cruel: quando o entregável sai com defeito, a cobrança desce como uma pedra e encontra quem estava com a mão na massa. O fluxograma da culpa, mais uma vez, aponta para baixo — e a diretoria que criou a condição do erro sai da sala limpa.
 
-## O microgerenciamento compra controle e paga paralisa
+## O microgerenciamento compra controle e paga paralisia
 
 ### Por que o microgerenciamento produz o efeito oposto ao que promete?
 
@@ -95,7 +95,7 @@ O não puro é lido como desobediência. O não seco — "não dá" — é lido 
 
 A forma mais eficiente de dizer não é negociar escopo, não prazo. "Para sexta entrego o consolidado sem o recorte por representante; com o recorte, terça." A diretoria escolhe — e qualquer escolha que ela fizer foi ela que escolheu. Esse é o ponto: o não bem formulado devolve a decisão a quem tem autoridade para tomá-la, e tira do analista o papel de mártir que aceita tudo e entrega mal.
 
-O aviso que ninguém dá: o sim que destrói a qualidade é o não mais caro de todos. Ele compra uma week de paz e paga com um número furado na frente do conselho — e aí a cobrança não vem pelo escopo que você alertou, vem pelo resultado que você previu. Dizer o não na véspera é barato; consertar o estrago depois é caro.
+O aviso que ninguém dá: o sim que destrói a qualidade é o não mais caro de todos. Ele compra uma semana de paz e paga com um número furado na frente do conselho — e aí a cobrança não vem pelo escopo que você alertou, vem pelo resultado que você previu. Dizer o não na véspera é barato; consertar o estrago depois é caro.
 
 > Regra de Ouro — diga não ao pedido, nunca à pessoa. O pedido tem prazo e alternativa; a pessoa tem chefe, meta e a mesma pressão que você. Separar os dois é o que soa como competência em vez de rebeldia.
 
@@ -105,7 +105,7 @@ O aviso que ninguém dá: o sim que destrói a qualidade é o não mais caro de 
 
 Em 2020, na Stanley Black & Decker, no meio da migração para o S/4HANA, eu era o coordenador do meio da corrente: a diretoria queria um número consolidado até sexta e eu não soube dizer "depende". Em duas horas eu cobrei o gerente, o gerente cobrou dois analistas, e eu cobrei os dois de novo — direto, sem passar pelo gerente, porque "era mais rápido". Não foi.
 
-Na quinta à noite, três versões do mesmo arquivo estavam na minha máquina, nenhuma fechando com a outra, e os dois analistas tinham parado de tomar qualquer decisão sozinha: cada célula virou pergunta. Entregamos na sexta, com erro, e a cobrança caiu nos analistas. Eu assisti calado. Foi a coisa mais covarde que eu já fiz numa reunião.
+Na quinta à noite, três versões do mesmo arquivo estavam na minha máquina, nenhuma fechando com a outra, e os dois analistas tinham parado de tomar qualquer decisão sozinhos: cada célula virou pergunta. Entregamos na sexta, com erro, e a cobrança caiu nos analistas. Eu assisti calado. Foi a coisa mais covarde que eu já fiz numa reunião.
 
 No dia seguinte, abri uma fila única, escrevi o escopo numa página e pedi desculpas aos dois pelo que eu tinha causado. Levei mais tempo para consertar a relação do que para refazer o número. A lição que carrego: microgerenciamento é vício de quem está com medo, e a primeira vítima é sempre a confiança do time.
 
@@ -124,7 +124,7 @@ No dia seguinte, abri uma fila única, escrevi o escopo numa página e pedi desc
 
 Conte quantas demandas chegaram esta semana fora de qualquer fila — e abra a fila única hoje
 
-Marque dois blocos de três horas no calendário como reunião de foco e não remarca por nada
+Marque dois blocos de três horas no calendário como reunião de foco e não remarque por nada
 
 Na próxima demanda, escreva o escopo negociado em cinco linhas antes de começar
 
@@ -136,7 +136,7 @@ Conte os itens em andamento por pessoa e corte até a regra de parada que você 
 
 *Pergunta para você: O que o pânico do diretor provoca nos níveis abaixo antes de qualquer prazo ser perdido? (na seção "O pânico que desce e o estrago que sobe")*
 
-*Pergunta para você: Por que o microgerenciamento produz o efeito oposto ao que promete? (na seção "O microgerenciamento compra controle e paga paralisa")*
+*Pergunta para você: Por que o microgerenciamento produz o efeito oposto ao que promete? (na seção "O microgerenciamento compra controle e paga paralisia")*
 
 *Pergunta para você: Quais são as três perguntas da régua que distinguem urgência real de artificial? (na seção "A urgência artificial e a régua de parada")*
 
@@ -156,6 +156,6 @@ O Capítulo 6 sai da sala e vai para o organograma: com quem fica o dado quando 
 
 [3] Kim Scott. Radical Candor. 2017. (Dizer o que precisa ser dito com cuidado pessoal — inclusive o "não" à diretoria e o pedido de desculpa ao time.)
 
-[4] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo, handoff e incêndio diário: o retrato do ciclo do pânico em qualquer área.)
+[4] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo, handoff e incêndio diário: o retrato do ciclo do pânico em qualquer área.)
 
 [5] Thomas H. Davenport. Competing on Analytics. 2007. (O analista como ativo estratégico: time blindado entrega mais que time vigiado.)

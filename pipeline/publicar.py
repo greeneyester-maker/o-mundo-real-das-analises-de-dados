@@ -71,10 +71,11 @@ if "orfaos: 0" not in saida.replace("\u00f3", "o"):
     print("  ATENCAO: existem asteriscos orfaos! Rode auditar_asteriscos.py e confira.")
 
 print("=== 4. espelhando manuscrito, pipeline e docs no repo ===")
-for d in (MAN, DOCS, PIPE):
+for d in (MAN, PIPE):
     if os.path.isdir(d):
         subprocess.run('rmdir /s /q "%s"' % d, shell=True)
     os.makedirs(d)
+os.makedirs(DOCS, exist_ok=True)
 
 n = 0
 for f in sorted(os.listdir(TX)):
@@ -99,10 +100,16 @@ for origem, destino in DOCS_RAIZ:
         p = os.path.join(BASE, origem)
     if os.path.exists(p):
         shutil.copy2(p, os.path.join(DOCS, destino))
+    elif os.path.exists(os.path.join(DOCS, destino)):
+        print("  ok   %s preservado em docs/" % destino)
     else:
         print("  AVISO: %s nao encontrado (nem em livro-3/ nem na raiz)" % origem)
 # documentacao do pipeline vive no repo
-shutil.copy2(os.path.join(AQUI, "DOCUMENTACAO.md"), os.path.join(DOCS, "DOCUMENTACAO.md"))
+doc_src = os.path.join(AQUI, "DOCUMENTACAO.md")
+if os.path.exists(doc_src):
+    shutil.copy2(doc_src, os.path.join(DOCS, "DOCUMENTACAO.md"))
+elif os.path.exists(os.path.join(DOCS, "DOCUMENTACAO.md")):
+    print("  ok   DOCUMENTACAO.md preservado em docs/")
 print("  docs/: documentacao, exports, RETOMAR-AQUI, ABRIR-O-LIVRO-3-AQUI.html")
 
 print("=== 5. build do site ===")

@@ -86,7 +86,7 @@ Este é o terceiro volume de uma travessia que começou em 2024, e cada um teve 
 
 O segundo, A Revolução dos Dados na Era da IA, é azul cobalto: é o livro da virada. O que a máquina absorve, o que sobra para você, por que a camada semântica virou infraestrutura e não luxo, e como um profissional de dados se reposiciona quando o agente de IA escreve a query em quarenta segundos. Aquele livro foi escrito para o medo — o medo real de quem vê a própria função sendo redefinida em tempo real.
 
-Este terceiro é âmbar — a cor do cristal que só se vê sob pressão. Ele não trata da técnica que falta, nem da máquina que avança. Trata do que acontece quando as duas coisas encontram uma empresa real: gente com poder, prazo, bônus, medo e una régua própria para cada palavra. Se os dois primeiros livros responderam "como analisar" e "como não ser substituído", este responde "como sobreviver — e liderar — quando a análise encontra os bastidores".
+Este terceiro é âmbar — a cor do cristal que só se vê sob pressão. Ele não trata da técnica que falta, nem da máquina que avança. Trata do que acontece quando as duas coisas encontram uma empresa real: gente com poder, prazo, bônus, medo e uma régua própria para cada palavra. Se os dois primeiros livros responderam "como analisar" e "como não ser substituído", este responde "como sobreviver — e liderar — quando a análise encontra os bastidores".
 
 Por que âmbar? Porque âmbar é o tom do resíduo: o que sobra quando a pressão passa. Cristal âmbar se forma devagar, sob condições adversas, e guarda dentro dele o registro do que atravessou. Os bastidores corporativos são a câmara de pressão onde o profissional de dados é forjado ou consumido. Este livro é o registro do que atravessa essa câmara — e o manual de quem decide atravessar de pé.
 
@@ -155,7 +155,7 @@ Quando viver um caso dos bastidores que não está no livro, registre — é mat
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 1 desce o primeiro degrau dos bastidores: como as decisões são realmente tomadas dentro da empresa — não pelo organograma, mas pelo mapa real de influência, acesso e sobrevivência política. Você vai aprender a ler os dois mapas, a identificar quem decide o quê antes de a reunião começar, e a desenhar o fluxo da culpa da sua própria área — o primeiro passo para trocar culpa por processo. Guarde o hasteamento do Capítulo 0: a partir de agora, todo protocolo deste livro nasce de um mapa, não de um achismo.
+O Capítulo 1 desce o primeiro degrau dos bastidores: como as decisões são realmente tomadas dentro da empresa — não pelo organograma, mas pelo mapa real de influência, acesso e sobrevivência política. Você vai aprender a ler os dois mapas, a identificar quem decide o quê antes de a reunião começar, e a desenhar o fluxo da culpa da sua própria área — o primeiro passo para trocar culpa por processo. Guarde o pacto deste Prefácio: a partir de agora, todo protocolo deste livro nasce de um mapa, não de um achismo.
 
 ---
 
@@ -173,7 +173,7 @@ O Capítulo 1 desce o primeiro degrau dos bastidores: como as decisões são rea
 
 *Pergunta para você: Segundo a seção, quais são as cinco perguntas em que o organograma e o mapa real dão respostas diferentes?*
 
-Todo mundo já viu o organograma: caixinhas arrumadas, linhas retas, uma pirâmide limpa que sobe do analista até o presidente. Ele é honesto sobre reporte e dishonest sobre poder. Foi desenhado para o RH, para o relatório anual e para o crachá de visita — não para explicar por que uma demanda morreu numa quinta-feira sem que ninguém a negasse formalmente. Conhecê-lo é necessário; confiar nele é ingênuo.
+Todo mundo já viu o organograma: caixinhas arrumadas, linhas retas, uma pirâmide limpa que sobe do analista até o presidente. Ele é honesto sobre reporte e desonesto sobre poder. Foi desenhado para o RH, para o relatório anual e para o crachá de visita — não para explicar por que uma demanda morreu numa quinta-feira sem que ninguém a negasse formalmente. Conhecê-lo é necessário; confiar nele é ingênuo.
 
 O mapa real tem outras linhas. Ele liga quem segura o orçamento, quem a diretoria consulta antes da reunião, quem sobreviveu à última reestruturação e quem tem o celular do presidente. Nesse mapa, a gerente de projetos pode ter mais peso que o diretor, e o analista que ninguém conhece pode ser a única fonte de verdade de uma métrica — o que, curiosamente, lhe dá uma influência que o organograma nunca registrou. A resposta curta para a pergunta que abre esta seção: quase nunca.
 
@@ -187,7 +187,7 @@ A confusão entre os dois mapas é onde nasce a maior parte do sofrimento desnec
 | Quem responde pelo erro? | O analista que entregou | O mensageiro — sempre o mensageiro |
 | Quem sobrevive à reestruturação? | Todos, no papel | Quem tem acesso direto a quem decide |
 
-Regra de Ouro — antes de entregar qualquer número, pergunte: quem vai usá-lo, com quem essa pessoa fala antes de usá-lo, e o que acontece comigo se o número estiver errado. Três respostas e um parágrafo de conversa valem mais que uma query perfeita entregada à pessoa errada.
+Regra de Ouro — antes de entregar qualquer número, pergunte: quem vai usá-lo, com quem essa pessoa fala antes de usá-lo, e o que acontece comigo se o número estiver errado. Três respostas e um parágrafo de conversa valem mais que uma query perfeita entregue à pessoa errada.
 
 E um aviso aos puros: ler o mapa real não é fazer política. É cartografia. O analista que se recusa a entender o poder da empresa não está sendo ético — está sendo inútil, porque vai continuar entregando o número certo para a cadeia errada, na hora errada, e vai ver o resultado ruim cair no seu colo. A neutralidade política não existe em empresa nenhuma; o que existe é a escolha entre entender o terreno e ser atropelado por ele.
 
@@ -199,7 +199,7 @@ E um aviso aos puros: ler o mapa real não é fazer política. É cartografia. O
 
 A decisão nasce antes. Nasce no corredor entre uma reunião e outra, na conversa de cinco minutos antes do diretor entrar na sala, no e-mail das 23h que só duas pessoas leram, no alinhamento por mensagem que o grupo inteiro finge não existir. A reunião oficial é o batismo: ela celebra uma decisão que já foi tomada em outro lugar. Quem não entende isso chega à reunião preparado para convencer — e chega tarde.
 
-A cadeia de comando, quando respeitada, é o que faz a informação sobreviver à travessia. A demanda desce com o contexto: o VP sabe o que está em jogo, o diretor sabe o que o VP quis dizer, o gerente sabe o que o diretor entendeu e o analista sabe o que o gerente pediu. São quatro leituras da mesma frase — e cada leitura perde uma camada. Quando a cadeia é furada, a demanda chega ao analista sem o contexto que a justifica, e ele devolve um númerotecnicamente correto e politicamente inútil.
+A cadeia de comando, quando respeitada, é o que faz a informação sobreviver à travessia. A demanda desce com o contexto: o VP sabe o que está em jogo, o diretor sabe o que o VP quis dizer, o gerente sabe o que o diretor entendeu e o analista sabe o que o gerente pediu. São quatro leituras da mesma frase — e cada leitura perde uma camada. Quando a cadeia é furada, a demanda chega ao analista sem o contexto que a justifica, e ele devolve um número tecnicamente correto e politicamente inútil.
 
 Há um sintoma que denuncia a cadeia quebrada antes de qualquer falha de número: a duplicidade de pedido. Dois gestores cobram o mesmo entregável, com recortes diferentes e prazos diferentes, e ninguém sabe que o outro também pediu. O analista, pressionado pelos dois, entrega duas versões do mesmo número — e a reunião em que os dois números aparecem juntos é a constrangedora comemoração da desorganização. Preparar-se para isso é simples: perguntar, sempre, quem mais está esperando o mesmo número.
 
@@ -319,7 +319,7 @@ Escolha um ponto do fluxo e proponha uma mudança pequena: uma definição com d
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 2 desce um degrau no mesmo mapa: o que acontece quando a cadeia de comando é furada — o telefone sem fio que distorce a exigência, o diretor que cobra o analista direto, e o pingue-pongue entre BI, negócio e TI que termina no "jogo de empurra". Você vai ver o Caso 1 dissecado em quatro atos e receber as três ferramentas que quebram o ciclo: combinar a régua por escrito, declarar o dono de cada parâmetro e responde pelo canal oficial. Guarde deste capítulo só uma coisa: todo protocolo nasce de um mapa — e mapa a gente desenha antes de andar.
+O Capítulo 2 desce um degrau no mesmo mapa: o que acontece quando a cadeia de comando é furada — o telefone sem fio que distorce a exigência, o diretor que cobra o analista direto, e o pingue-pongue entre BI, negócio e TI que termina no "jogo de empurra". Você vai ver o Caso 1 dissecado em quatro atos e receber as três ferramentas que quebram o ciclo: combinar a régua por escrito, declarar o dono de cada parâmetro e responder pelo canal oficial. Guarde deste capítulo só uma coisa: todo protocolo nasce de um mapa — e mapa a gente desenha antes de andar.
 
 ## Referências
 
@@ -347,11 +347,11 @@ O Capítulo 2 desce um degrau no mesmo mapa: o que acontece quando a cadeia de c
 
 ### Se a mesma frase passa por quatro pessoas antes de virar número, o que chega ao analista ainda é o que o VP pediu?
 
-*Pergunta para você: Segundo a cena que abre o capítulo, o que cada degrau da escada acrescentou ou removeda exigência original?*
+*Pergunta para você: Segundo a cena que abre o capítulo, o que cada degrau da escada acrescentou ou removeu da exigência original?*
 
 A cena é sempre a mesma. O VP pede ao diretor "uma visão consolidada das vendas do trimestre, por região, para a reunião de resultado". O diretor, que precisa parecer no controle, traduz ao gerente: "o VP quer comparar o realizado com o plano por região e por gerente". O gerente, filtrando o que acha exequível, passa ao analista: "monta uma planilha com realizado versus plano por região, gerente e produto, com variação do mês". O analista entrega exatamente isso — tecnicamente impecável. Na reunião, o VP olha a terceira linha e pergunta: "onde está o consolidado do trimestre que eu pedi?" A sala inteira ouve a pergunta errada e ninguém entende por que o analista errou.
 
-O que aconteceu não foi erro do analista: foi falha de elicitação de requisitos. Ninguém escreveu o que a demanda significava, e cada degrau da escada completou os vazios com a própria pressa. O diretor adicionou o recorte que o VP costuma aprovar; o gerente removeda o que não daria tempo; o analista somou o que a planilha permitia. Quando a exigência desce sem escritura, ela desce com quatro autores — e o último autor é quem assina.
+O que aconteceu não foi erro do analista: foi falha de elicitação de requisitos. Ninguém escreveu o que a demanda significava, e cada degrau da escada completou os vazios com a própria pressa. O diretor adicionou o recorte que o VP costuma aprovar; o gerente removeu o que não daria tempo; o analista somou o que a planilha permitia. Quando a exigência desce sem escritura, ela desce com quatro autores — e o último autor é quem assina.
 
 O sintoma mais caro desse mecanismo é o retrabalho em cadeia. O analista refaz, o gerente revisa de novo, o diretor apresenta outra coisa e o VP espera o que pediu originalmente. Cada rodada consome horas que ninguém contabilizou, e a credibilidade do time se esfarela em público. A regra que encerra o ciclo é simples e cruel: exigência sem destinatário escrito é exigência sem dono — e o último a recebê-la paga a conta sozinho.
 
@@ -424,7 +424,7 @@ A terceira é a comunicação blindada: toda exigência relevante passa por um �
 VP cobra o analista direto, pelo corredor
 Analista entrega sem alinhar o gerente
 Gerente descobre pelo PowerPoint, não pelo analista
-Número sai errado — e a culpa pára no mensageiro
+Número sai errado — e a culpa para no mensageiro
 
 ## A defesa blindada (o protocolo)
 Briefing de 3 perguntas escrito antes do pedido
@@ -468,7 +468,7 @@ Se um número errado aparecer em reunião, desloque a conversa de quem errou par
 
 ## Como responderia?
 
-*Pergunta para você: O que cada degrau da escada acrescentou ou removeda exigência original, e qual é a falha técnica por trás disso? (na seção "O telefone sem fio: como uma exigência virou outra na escada")*
+*Pergunta para você: O que cada degrau da escada acrescentou ou removeu da exigência original, e qual é a falha técnica por trás disso? (na seção "O telefone sem fio: como uma exigência virou outra na escada")*
 
 *Pergunta para você: O que o bypass resolve no minuto e o que ele destrói no mês? (na seção "O bypass: quando o diretor fura a cadeia")*
 
@@ -510,7 +510,7 @@ O caso começa com uma ordem impossível de recusar. O VP pede, a três dias da 
 
 O verniz oficial é o que transforma um dado honestamente precário em um dado desonestamente confiante. Ninguém mentiu: as estimativas eram as melhores disponíveis. Mas ninguém avisou que eram estimativas — e a reunião, treinada para ler planilha bonita como sinônimo de verdade, tratou o número como verdade. Quando o número é questionado depois, não há como voltar atrás: o estrago na credibilidade já aconteceu, e ele gruda em quem entregou.
 
-A distinção que este capítulo defende é simples e poderosa: todo dado carrega um selo — ouro quando tem fonte sistêmica e definição certificada, prata quando vem de fonte confiável com ajuste declarado, bronze quando é estimativa manual. O bronze não é proibido: ele é permitido para direcionar, nunca para fechar. O que não pode é bronze entrar na reunião sem o selo, porque aí ele não é dado — é aposta com uniforme de truth.
+A distinção que este capítulo defende é simples e poderosa: todo dado carrega um selo — ouro quando tem fonte sistêmica e definição certificada, prata quando vem de fonte confiável com ajuste declarado, bronze quando é estimativa manual. O bronze não é proibido: ele é permitido para direcionar, nunca para fechar. O que não pode é bronze entrar na reunião sem o selo, porque aí ele não é dado — é aposta com uniforme de verdade.
 
 ## O mito do "e-mail enviado = alinhamento feito"
 
@@ -520,7 +520,7 @@ A distinção que este capítulo defende é simples e poderosa: todo dado carreg
 
 A prévia saiu. O analista consolidou o que conseguiu — incluindo os comentários comerciais, honradamente marcados como tais — e enviou por e-mail ao gerente, ao diretor e ao VP, com dois dias de antecedência. Na cabecinha do mensageiro, o e-mail funcionava como escudo: "está escrito, eu avisei". Falso. Nenhum dos três leu. Estavam na correria da própria preparação, e a prévia caiu numa pilha de mensagens não lidas — do jeito que toda prévia cautelosa cai.
 
-O mito do "e-mail enviado = alinhamento feito" é a versão corporativa do "deixa que eu dou um jeito". O enviou não cria ciência: cria registro. E registro, numa reunião com vinte pessoas, não tem voz — a fala de quem está na sala tem. O VP leu o número pela primeira vez no projetor, com o Presidente da Região ao lado, e reagiu como se a informação fosse inédita: "esse número está equivocado". E estava — como estimativa não declarada. Mas ninguém na sala sabia disso, porque ninguém tinha lido o aviso.
+O mito do "e-mail enviado = alinhamento feito" é a versão corporativa do "deixa que eu dou um jeito". O envio não cria ciência: cria registro. E registro, numa reunião com vinte pessoas, não tem voz — a fala de quem está na sala tem. O VP leu o número pela primeira vez no projetor, com o Presidente da Região ao lado, e reagiu como se a informação fosse inédita: "esse número está equivocado". E estava — como estimativa não declarada. Mas ninguém na sala sabia disso, porque ninguém tinha lido o aviso.
 
 O que protegeria o mensageiro não é o e-mail: é a confirmação. Pedir trinta segundos de cada nível — "consegue dar uma olhada antes da reunião?" — transforma registro em ciência. Sem confirmação de leitura, o cuidado do analista existe apenas no histórico de mensagens, que ninguém abre sob pressão. E a cobrança por não ter avisado vai pesar sobre quem avisou no canal errado, da forma errada, na hora errada.
 
@@ -550,7 +550,7 @@ O selo bronze é a estimativa manual, a projeção comercial, o número que exis
 
 | Selo | O que é | O que autoriza | O que nunca faz |
 |---|---|---|---|
-| Ouro | Fonte sistêmica, definição certificada | Fechar compromisso, assinar meta | Dispensar a licitação de origem |
+| Ouro | Fonte sistêmica, definição certificada | Fechar compromisso, assinar meta | Dispensar a validação de origem |
 | Prata | Fonte confiável com ajuste declarado | Direcionar com ressalva na ata | Entrar como se fosse ouro |
 | Bronze | Estimativa manual, projeção comercial | Dimensionar, dar ordem de grandeza | Fechar número ou culpar alguém |
 
@@ -655,7 +655,7 @@ O Capítulo 4 troca o palco: da reunião de S&OP para a sala de guerra semanal d
 
 *Pergunta para você: Segundo a seção, o que os gestores exigiram no lugar do cockpit e o que essa exigência revela?*
 
-O Caso 3 começa numa sala de reunião semanal, daquelas que todo coordenador de BI conhece. O time tinha acabado de montar o Sales Cockpit: meta versus realizado, abertura, retenção, recuperação de clientes, expansão de mix, contratação de representantes e movimentação de cadeiras, tudo no mesmo lugar. A promessa era linda — um painel que acabaria com a planilha solta. A resposta dos gerentes comerciais foi um pedido seco: "manda em Excel".
+O Caso 3 começa numa sala de reunião semanal, daquelas que todo coordenador de BI conhece. O time tinha acabado de montar o Sales Cockpit: meta versus realizado, abertura, retenção, recuperação de clientes, expansão de mix, contratação de representantes e movimentação de cadeiras — as vagas e territórios comerciais —, tudo no mesmo lugar. A promessa era linda — um painel que acabaria com a planilha solta. A resposta dos gerentes comerciais foi um pedido seco: "manda em Excel".
 
 Ninguém discordou do painel por preguiça. Discordaram porque ele não respondia à pergunta que a reunião fazia: "por que o número do meu território não fecha com o do financeiro?". A ferramenta mostrava um número bonito, sem a trilha que permitisse conferir. E número sem trilha, para quem já foi queimado, é número suspeito.
 
@@ -680,7 +680,7 @@ Some as três e você tem o cenário clássico: quatro leituras do mesmo negóci
 | Sistema de origem | A transação registrada, no momento em que foi registrada | A correção que veio depois e o acordo que não entra no registro | Mede o fato, não a história |
 | Máquina | O padrão estatístico do período | A exceção que é a notícia | Mede tendência, não exceção |
 
-A tabela não serve para diminuir nenhuma das quatro. Serve para mostrar que a briga nunca é por mentira: é por recorte. Duas pessoas olhando o mesmo mês com régias diferentes vão encontrar números diferentes — e vão defender os dois como verdade.
+A tabela não serve para diminuir nenhuma das quatro. Serve para mostrar que a briga nunca é por mentira: é por recorte. Duas pessoas olhando o mesmo mês com réguas diferentes vão encontrar números diferentes — e vão defender os dois como verdade.
 
 ## As quatro verdades e a ótica de cada uma
 
@@ -688,7 +688,7 @@ A tabela não serve para diminuir nenhuma das quatro. Serve para mostrar que a b
 
 *Pergunta para você: Segundo a seção, por que o número comercial nunca bate com o do planejamento financeiro?*
 
-A divergência entre o comercial e o planejamento financeiro tem três causas estrutrais, e nenhuma delas é erro de cálculo. A primeira é a cadeira: abrir, remanejar ou cortar uma cadeira muda a base de vendas sem que uma única venda tenha acontecido, e o comercial sabe disso no dia anterior — o financeiro, não. A segunda é a política comercial: desconto, prazo, bonificação e mix se negociam na rua, longe da tela do financeiro. A terceira é o tempo: o comercial mede o movimento do período, o financeiro mede o resultado reconhecido, e os dois calendários não fecham no mesmo dia.
+A divergência entre o comercial e o planejamento financeiro tem três causas estruturais, e nenhuma delas é erro de cálculo. A primeira é a cadeira: abrir, remanejar ou cortar uma cadeira muda a base de vendas sem que uma única venda tenha acontecido, e o comercial sabe disso no dia anterior — o financeiro, não. A segunda é a política comercial: desconto, prazo, bonificação e mix se negociam na rua, longe da tela do financeiro. A terceira é o tempo: o comercial mede o movimento do período, o financeiro mede o resultado reconhecido, e os dois calendários não fecham no mesmo dia.
 
 Some a isso o fato de que o financeiro é a voz que o conselho aceita como verdade absoluta — e a guerra está montada. Não por má-fé, mas por medida: cada um mede o que controla. O comercial controla a cadeira e a negociação; o financeiro controla o reconhecimento e a provisão. Quem mede o que controla sempre terá razão contra quem mede outra coisa.
 
@@ -708,7 +708,7 @@ Uma fonte única da verdade serve o mesmo número às quatro áreas
 Definição de venda, cadeira e período certificadas na camada semântica
 Cada divergência tem causa declarada e dono responsável
 Reunião discute a decisão com a ressalva já conhecida
-Diferença estrutural sobe para quem podeconsertar — analista segue analista
+Diferença estrutural sobe para quem pode consertar — analista segue analista
 ```
 
 ## A fonte única da verdade não é um sistema, é um acordo
@@ -743,7 +743,7 @@ Vale o aviso: certificar definição não é gatekeeping. O comercial continua a
 
 **O COCKPIT DE QUATROCENTOS REPRESENTANTES**
 
-Em 2018, na Stanley Black & Decker, eu montava o Daily Sales e comecei a juntar as peças do que viraria o Sales Cockpit para mais de 400 representantes. A primeira versão foi um desastre elegante: Painel bonito, números bonitos, e cada gerente chegando na reunião com a sua própria planilha — porque nenhuma batia com a minha.
+Em 2018, na Stanley Black & Decker, eu montava o Daily Sales e comecei a juntar as peças do que viraria o Sales Cockpit para mais de 400 representantes. A primeira versão foi um desastre elegante: painel bonito, números bonitos, e cada gerente chegando na reunião com a sua própria planilha — porque nenhuma batia com a minha.
 
 Passei duas semanas fazendo o trabalho de cola. Exportava quatro visões, cruzava no Excel, somava, ajustava e mandava. Na semana seguinte, tudo diferente de novo. Até que eu parei de reconciliar número e comecei a reconciliar definição: o que conta como venda, quando a cadeira entra na base, como tratar cancelamento e devolução. Escrevi as cinco regras, levei ao gerente regional e ao financeiro na mesma mesa, e os dois assinaram.
 
@@ -814,7 +814,7 @@ O Capítulo 5 troca a régua: da guerra entre números para a guerra contra o te
 
 *Pergunta para você: Segundo a seção, o que o pânico do diretor provoca nos níveis abaixo antes de qualquer prazo ser perdido?*
 
-O Caso 4 começa com uma frase: "o VP quer isso para sexta". A frase não vem com escopo, não vem com recorte e não vem com dono — vem com pressão. O diretor, que não tem como responder ao VP com um "depende", traduz o aperto em pânico e distribuí o pânico para baixo. E o pânico, ao contrário da demanda, se multiplica na descida.
+O Caso 4 começa com uma frase: "o VP quer isso para sexta". A frase não vem com escopo, não vem com recorte e não vem com dono — vem com pressão. O diretor, que não tem como responder ao VP com um "depende", traduz o aperto em pânico e distribui o pânico para baixo. E o pânico, ao contrário da demanda, se multiplica na descida.
 
 O estrago começa antes de o prazo ser perdido. O gerente cobra o coordenador, o coordenador cobra o analista — e os três, ao mesmo tempo, começam a produzir o mesmo entregável para não chegar de mãos abanando na própria cobrança. Nasce a duplicidade de esforço: três pessoas fazendo a mesma análise em paralelo, nenhuma sabendo da outra, e nenhuma das três versões fechando com as outras duas.
 
@@ -822,7 +822,7 @@ Some a isso a interrupção. Cada nível precisa mostrar serviço, e mostrar ser
 
 O efeito final é o mais cruel: quando o entregável sai com defeito, a cobrança desce como uma pedra e encontra quem estava com a mão na massa. O fluxograma da culpa, mais uma vez, aponta para baixo — e a diretoria que criou a condição do erro sai da sala limpa.
 
-## O microgerenciamento compra controle e paga paralisa
+## O microgerenciamento compra controle e paga paralisia
 
 ### Por que o microgerenciamento produz o efeito oposto ao que promete?
 
@@ -897,7 +897,7 @@ O não puro é lido como desobediência. O não seco — "não dá" — é lido 
 
 A forma mais eficiente de dizer não é negociar escopo, não prazo. "Para sexta entrego o consolidado sem o recorte por representante; com o recorte, terça." A diretoria escolhe — e qualquer escolha que ela fizer foi ela que escolheu. Esse é o ponto: o não bem formulado devolve a decisão a quem tem autoridade para tomá-la, e tira do analista o papel de mártir que aceita tudo e entrega mal.
 
-O aviso que ninguém dá: o sim que destrói a qualidade é o não mais caro de todos. Ele compra uma week de paz e paga com um número furado na frente do conselho — e aí a cobrança não vem pelo escopo que você alertou, vem pelo resultado que você previu. Dizer o não na véspera é barato; consertar o estrago depois é caro.
+O aviso que ninguém dá: o sim que destrói a qualidade é o não mais caro de todos. Ele compra uma semana de paz e paga com um número furado na frente do conselho — e aí a cobrança não vem pelo escopo que você alertou, vem pelo resultado que você previu. Dizer o não na véspera é barato; consertar o estrago depois é caro.
 
 Regra de Ouro — diga não ao pedido, nunca à pessoa. O pedido tem prazo e alternativa; a pessoa tem chefe, meta e a mesma pressão que você. Separar os dois é o que soa como competência em vez de rebeldia.
 
@@ -907,7 +907,7 @@ Regra de Ouro — diga não ao pedido, nunca à pessoa. O pedido tem prazo e alt
 
 Em 2020, na Stanley Black & Decker, no meio da migração para o S/4HANA, eu era o coordenador do meio da corrente: a diretoria queria um número consolidado até sexta e eu não soube dizer "depende". Em duas horas eu cobrei o gerente, o gerente cobrou dois analistas, e eu cobrei os dois de novo — direto, sem passar pelo gerente, porque "era mais rápido". Não foi.
 
-Na quinta à noite, três versões do mesmo arquivo estavam na minha máquina, nenhuma fechando com a outra, e os dois analistas tinham parado de tomar qualquer decisão sozinha: cada célula virou pergunta. Entregamos na sexta, com erro, e a cobrança caiu nos analistas. Eu assisti calado. Foi a coisa mais covarde que eu já fiz numa reunião.
+Na quinta à noite, três versões do mesmo arquivo estavam na minha máquina, nenhuma fechando com a outra, e os dois analistas tinham parado de tomar qualquer decisão sozinhos: cada célula virou pergunta. Entregamos na sexta, com erro, e a cobrança caiu nos analistas. Eu assisti calado. Foi a coisa mais covarde que eu já fiz numa reunião.
 
 No dia seguinte, abri uma fila única, escrevi o escopo numa página e pedi desculpas aos dois pelo que eu tinha causado. Levei mais tempo para consertar a relação do que para refazer o número. A lição que carrego: microgerenciamento é vício de quem está com medo, e a primeira vítima é sempre a confiança do time.
 
@@ -926,7 +926,7 @@ No dia seguinte, abri uma fila única, escrevi o escopo numa página e pedi desc
 
 Conte quantas demandas chegaram esta semana fora de qualquer fila — e abra a fila única hoje
 
-Marque dois blocos de três horas no calendário como reunião de foco e não remarca por nada
+Marque dois blocos de três horas no calendário como reunião de foco e não remarque por nada
 
 Na próxima demanda, escreva o escopo negociado em cinco linhas antes de começar
 
@@ -938,7 +938,7 @@ Conte os itens em andamento por pessoa e corte até a regra de parada que você 
 
 *Pergunta para você: O que o pânico do diretor provoca nos níveis abaixo antes de qualquer prazo ser perdido? (na seção "O pânico que desce e o estrago que sobe")*
 
-*Pergunta para você: Por que o microgerenciamento produz o efeito oposto ao que promete? (na seção "O microgerenciamento compra controle e paga paralisa")*
+*Pergunta para você: Por que o microgerenciamento produz o efeito oposto ao que promete? (na seção "O microgerenciamento compra controle e paga paralisia")*
 
 *Pergunta para você: Quais são as três perguntas da régua que distinguem urgência real de artificial? (na seção "A urgência artificial e a régua de parada")*
 
@@ -958,7 +958,7 @@ O Capítulo 6 sai da sala e vai para o organograma: com quem fica o dado quando 
 
 [3] Kim Scott. Radical Candor. 2017. (Dizer o que precisa ser dito com cuidado pessoal — inclusive o "não" à diretoria e o pedido de desculpa ao time.)
 
-[4] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo, handoff e incêndio diário: o retrato do ciclo do pânico em qualquer área.)
+[4] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo, handoff e incêndio diário: o retrato do ciclo do pânico em qualquer área.)
 
 [5] Thomas H. Davenport. Competing on Analytics. 2007. (O analista como ativo estratégico: time blindado entrega mais que time vigiado.)
 
@@ -978,7 +978,7 @@ O Capítulo 6 sai da sala e vai para o organograma: com quem fica o dado quando 
 
 *Pergunta para você: Segundo a seção, o que o BI centralizado promete e o que ele entrega quando a empresa cresce?*
 
-O BI centralizado nasce com uma promessa justa: um time só, um modelo só, um número só. E cumpre bem essa promessa enquanto a empresa cabe na fila. A partir do momento em que vinte áreas pedem quarenta recortes diferentes, o gargalo aparece — e ele não é técnico, é de capacidade: tudo passa pelo mesmo funil, e o funil tem horário de gente.
+A conversa se repete em toda empresa que cresce. O diretor comercial bate na mesa do BI e pergunta por que uma simples quebra por região leva três semanas de fila; na semana seguinte, o analista dele sobe uma planilha própria, e a empresa descobre na reunião de resultado que existem dois números para o mesmo mês. O BI centralizado nasce com uma promessa justa: um time só, um modelo só, um número só. E cumpre bem essa promessa enquanto a empresa cabe na fila. A partir do momento em que vinte áreas pedem quarenta recortes diferentes, o gargalo aparece — e ele não é técnico, é de capacidade: tudo passa pelo mesmo funil, e o funil tem horário de gente.
 
 Do outro lado, o self-service BI solto cumpre a promessa oposta: ninguém espera ninguém. Cada área monta a sua análise, e a empresa descobre, meses depois, que tem trinta números diferentes para a mesma venda. O sintoma desse estágio tem nome e endereço: Shadow BI — o conjunto de planilhas e bases paralelas que as áreas mantêm silenciosamente porque não confiam no relatório oficial.
 
@@ -1034,7 +1034,7 @@ Federar tudo é receita de nova bagunça: trinta domínios publicando trinta def
 
 O terceiro é a reutilização: o que todas as áreas leem igual — cliente, produto, período — precisa de uma definição única e soberana, ou a empresa volta a ter trinta números. Os três critérios, juntos, desenham um mapa simples: poucos ativos no centro, muitos ativos nos domínios, e uma lista escrita de quem é dono de cada um.
 
-O que sobra fora do mapa é o que mais atrapalha: o ativo que ninguém federou e ninguém centralizou, porque todo mundo achou que era de outro. Esses orphans de responsabilidade são a versão silenciosa do gargalo — não travam a fila, apenas garantem que ninguém consiga consertar o problema quando ele aparecer.
+O que sobra fora do mapa é o que mais atrapalha: o ativo que ninguém federou e ninguém centralizou, porque todo mundo achou que era de outro. Esses órfãos de responsabilidade são a versão silenciosa do gargalo — não travam a fila, apenas garantem que ninguém consiga consertar o problema quando ele aparecer.
 
 ```fluxo: Antes e depois dos papéis nomeados
 
@@ -1055,11 +1055,11 @@ Discussão muda de "qual número" para "qual definição"
 
 ## A governança que não engessa
 
-### O que separa a governança que acelera da governança que engesse?
+### O que separa a governança que acelera da governança que engessa?
 
 *Pergunta para você: Segundo a seção, o que separa a governança que acelera da governança que engessa?*
 
-Governança de dados é o conjunto de regras, papéis e rotinas que garante que o dado certo chega à pessoa certa, na hora certa, com qualidade conhecida. Não é burocracia: é o que impede que cada reunião reinvente o número. A versão que engessa tem três marcas — exigência sem dono, aprovação sem praço e regra criada para evitar erro em vez de permitir decisão.
+Governança de dados é o conjunto de regras, papéis e rotinas que garante que o dado certo chega à pessoa certa, na hora certa, com qualidade conhecida. Não é burocracia: é o que impede que cada reunião reinvente o número. A versão que engessa tem três marcas — exigência sem dono, aprovação sem prazo e regra criada para evitar erro em vez de permitir decisão.
 
 A versão que acelera tem três marcas opostas. Toda regra tem um dono nomeado, que responde por ela e pode mudá-la. Toda exigência tem um prazo de resposta, medido como qualquer outro serviço. E toda regra nasce de um problema real ocorrido, não de um risco imaginado — regra sem histórico de incidente é controle de fantasma, e o time aprende a driblá-la em uma semana.
 
@@ -1122,7 +1122,7 @@ O Capítulo 7 sai do organograma e vai para a tradução. Quando o BI é a ponte
 
 [4] Thomas H. Davenport. Competing on Analytics. 2007. (Estágios de maturidade analítica: por que arquitetura não substitui cultura nem liderança.)
 
-[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo, handoff e fluxo: o retrato do funil central que engasga e do custo de cada passe de mão.)
+[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo, handoff e fluxo: o retrato do funil central que engasga e do custo de cada passe de mão.)
 
 ---
 
@@ -1169,7 +1169,7 @@ O nome desse fenômeno é teatro de métricas: dezenas de indicadores na tela, n
 
 Ser orientada a dados é muito menos glamouroso do que parece. É uma organização que mantém três ou quatro decisões por semana sustentadas por um número, com definição certificada e ressalva declarada. Não é quarenta painéis: é uma régua que ninguém abre mão. E essa régua não se compra — se combina, com gente, em reunião que dá vergonha de marcar.
 
-O que sustenta o combinado no dia a dia é comunicação blindada: toda exigência relevante passa por um único canal oficial, com cópia para todos os envolvidos e confirmação de recebimento. Blindada não é burocrática — é à prova de "eu não sabia". Sem ela, cada área combina um número com a ponte e outro com a diretoria, e a tradução morre na terceira versão.
+O que sustenta o combinado no dia a dia é a comunicação blindada que vimos no Capítulo 2: um canal único, cópia para os envolvidos e confirmação de leitura — à prova de "eu não sabia". Sem ela, cada área combina um número com a ponte e outro com a diretoria, e a tradução morre na terceira versão.
 
 Regra de Ouro — compre a ferramenta quando a decisão já precisa dela; nunca espere que a ferramenta crie a decisão. Licença não vira cultura: gente com poder de decidir usando número é que vira.
 
@@ -1195,7 +1195,7 @@ Traduzir não é convencer. É garantir que a decisão, seja qual for, foi tomad
 
 *Pergunta para você: Segundo a seção, quais são os quatro elementos de uma má notícia bem dada?*
 
-Má notícia mal dada vira caça ao responsável. E em time de dados, a caça tem endereço certo: o mensageiro, que vira bode expiatório de um problema que não criou. Dar más notícias bem é, portanto, habilidade de sobrevivência — e tem quatro elementos. O primeiro é a chance: o que está em jogo, em uma frase, antes de qualquer número. Essa frase é a Grande Ideia da análise — ponto de vista, o que está em jogo e chamada à ação, destilados numa linha. O segundo é a causa com dono: o problema é estrutural, e aqui está quem pode consertá-lo.
+Má notícia mal dada vira caça ao responsável. E em time de dados, a caça tem endereço certo: o mensageiro, que vira bode expiatório de um problema que não criou. Dar más notícias bem é, portanto, habilidade de sobrevivência — e tem quatro elementos. O primeiro é o impacto: o que está em jogo, em uma frase, antes de qualquer número. Essa frase é a Grande Ideia da análise — ponto de vista, o que está em jogo e chamada à ação, destilados numa linha. O segundo é a causa com dono: o problema é estrutural, e aqui está quem pode consertá-lo.
 
 O terceiro é a alternativa: o que fazer agora, com o que existe, apesar do problema. O quarto é o pedido: a decisão que você precisa da sala — com prazo. Notícia sem pedido é lamento, e lamento em reunião executiva é convite para procurarem culpado.
 
@@ -1211,7 +1211,7 @@ Diretoria sai sem decisão e com um bode
 Próxima notícia ruim chega atrasada e editada
 
 ## Bem dada (vira decisão)
-Uma frase de chance antes do número
+Uma frase de impacto antes do número
 Causa estrutural com dono nomeado
 Alternativa viável com o que existe hoje
 Pedido de decisão com prazo na ata
@@ -1235,9 +1235,9 @@ A lição que levo: traduzir não é ensinar o idioma do outro — é escrever, 
 ## IA em Ação — como a máquina acelera esta etapa
 
 - **Tradutora de régua:** cole duas versões do mesmo número, de áreas diferentes; ela devolve a lista de premissas que divergem, uma a uma, em linguagem das duas áreas.
-- **Redatora da chance:** dite o problema; ela devolve a frase de abertura — o que está em jogo — e as três ressalvas que a diretoria precisa ouvir. Você revisa e cola na abertura.
+- **Redatora do impacto:** dite o problema; ela devolve a frase de abertura — o que está em jogo — e as três ressalvas que a diretoria precisa ouvir. Você revisa e cola na abertura.
 - **Simuladora da sala:** descreva a notícia e os presentes; ela devolve as cinco perguntas mais prováveis e a resposta de cada uma. É ensaio de reunião sem plateia.
-- **Limite crítico:** a chance é ato de coragem, não de texto. A máquina escreve; quem assume o risco de dizer na sala é você.
+- **Limite crítico:** declarar o impacto é ato de coragem, não de texto. A máquina escreve; quem assume o risco de dizer na sala é você.
 
 ## Na prática — o que fazer na segunda-feira
 
@@ -1249,7 +1249,7 @@ Liste as três decisões recorrentes da sua área que ainda não usam número ne
 
 Na próxima reunião, pergunte "o que mudaria na sua decisão se o número mostrasse o contrário?"
 
-Monte a frase de chance e a causa com dono antes da próxima má notícia que você tiver que dar
+Monte a frase de impacto e a causa com dono antes da próxima má notícia que você tiver que dar
 
 Mapeie os stakeholders de um entregável: quem pede, quem usa, quem aprova e quem é impactado
 
@@ -1295,7 +1295,7 @@ O Capítulo 8 troca a ponte pela estrada: o que morre e o que sobrevive entre as
 
 *Pergunta para você: Segundo a seção, por que a planilha continua vencendo qualquer ferramenta corporativa?*
 
-A toda década alguém decreta o fim da planilha. E a toda década a planilha está lá, viva, no anexo de um e-mail, decidindo o orçamento de uma empresa. A razão não é saudosismo: é que a planilha resolve três problemas que nenhuma ferramenta resolve tão bem. Ela é imediata — abre em um clique, sem licença, sem servidor, sem time de TI. Ela é maleável — aceita o ajuste que a realidade exige, na hora em que a realidade exige. E ela é portátil — viaja por e-mail, chega na reunião e sobrevive ao projector.
+A empresa acabou de renovar uma licença de seis dígitos na ferramenta de BI, o painel está no ar em tempo real — e, às 9h de segunda, o diretor financeiro abre um anexo em Excel no projetor para decidir o orçamento do trimestre. A toda década alguém decreta o fim da planilha. E a toda década ela está lá, viva, decidindo o destino da empresa. A razão não é saudosismo: é que a planilha resolve três problemas que nenhuma ferramenta resolve tão bem. Ela é imediata — abre em um clique, sem licença, sem servidor, sem time de TI. Ela é maleável — aceita o ajuste que a realidade exige, na hora em que a realidade exige. E ela é portátil — viaja por e-mail, chega na reunião e sobrevive ao projetor.
 
 O que muda com a IA não é a morte da planilha: é o endereço dela. A planilha que um analista levava duas horas para montar agora é gerada em minutos, por descrição em linguagem natural — e a pessoa que a usa nem sabe que houve uma planilha. O artefato some; a necessidade que ele atendia continua inteira. Essa é a regra do capítulo: ferramenta não desaparece, ela se incorpora a outra que resolve o mesmo problema com menos atrito.
 
@@ -1334,7 +1334,7 @@ Consulta vira ticket e o ticket vira fila
 ## Cockpit com telas sob demanda (o que fica)
 Acompanhamento contínuo no painel enxuto
 Pergunta inédita ganha tela em minutos
-Linha de dados de cada número na tela
+Linhagem de dados de cada número na tela
 Regra nova entra na camada semântica, não no widget
 Analista revisa a tela em vez de construir a aba
 ```
@@ -1367,7 +1367,7 @@ A inversão tem um teste de bolso. Some o que a sua empresa gastou, nos últimos
 
 O paralelo com as outras áreas ajuda. Nenhum banco troca o auditor por uma planilha mais rápida; nenhuma fábrica troca o controle de qualidade por uma máquina mais produtiva. Em dados, a velocidade da produção sempre existiu em abundância — o que falta, e sempre faltou, é a condição de confiar no que foi produzido. A IA não criou essa falta: ela a expôs, em escala.
 
-O contexto é o outro bem que a máquina não tem. A regra de desconto da semana, o território que mudou de mão, a negociação que não entrou no sistema: isso vive na conversa, e a conversa continua sendo trabalho de gente. Tela que ignora o contexto entrega o número certo da pergunta errada — e o número certo da pergunta errada é o erro mais caro de todos.
+Esse contexto não mora em nenhuma tabela: ele vive na conversa de corredor, na ligação da sexta à tarde, no acordo verbal que só vai entrar no ERP na semana seguinte. E conversa continua sendo trabalho de gente. Tela que ignora o contexto entrega o número certo da pergunta errada — e o número certo da pergunta errada é o erro mais caro de todos.
 
 ## Da Minha Trajetória
 
@@ -1444,7 +1444,7 @@ O Capítulo 9 encara a IA sem hype e sem negação: onde ela acelera de verdade 
 
 *Pergunta para você: Segundo a seção, em quais três tarefas a IA já é melhor que o analista?*
 
-Existe uma discussão estéril sobre se a IA é boa ou ruim para dados. A resposta honesta é: depende da tarefa, e em três delas a máquina já ganha com folga. A primeira é a exploração de base: varrer uma tabela de milhões de linhas, procurar padrão, quebra e outliers, e devolver a lista do que merece atenção humana. A segunda é a tradução de formato: converter uma planilha bagunçada em texto de premissas, um relatório em duas linhas de chance, uma query em explicação para o comercial.
+Existe uma discussão estéril sobre se a IA é boa ou ruim para dados. A resposta honesta é: depende da tarefa, e em três delas a máquina já ganha com folga. A primeira é a exploração de base: varrer uma tabela de milhões de linhas, procurar padrão, quebra e outliers, e devolver a lista do que merece atenção humana. A segunda é a tradução de formato: converter uma planilha bagunçada em texto de premissas, um relatório em duas linhas de impacto, uma query em explicação para o comercial.
 
 A terceira é a redação do protocolo: dado o problema, escrever o checklist, a matriz, o contrato, a página de abertura. Não é pouco: essas três tarefas consumiam a maior parte do tempo do analista e quase nenhuma da sua inteligência. A máquina assumiu o trabalho pesado, e o analista foi promovido — não de posto, de função: de executor a revisor.
 
@@ -1467,7 +1467,7 @@ E há uma quarta tarefa, a mais importante, em que a máquina não apenas não a
 
 A IA multiplica o caos exatamente onde a empresa já era fraca. Onde a definição não é certificada, ela inventa uma — com palavras convincentes. Onde a fonte não tem linhagem, ela preenche a lacuna com o plausível. Onde ninguém sabe o que o número mede, ela entrega três números bonitos, nenhum conferível, e a reunião escolhe o que combina com a intuição de quem manda.
 
-Ela agrava um problema antigo, não cria um novo: o de time que nunca teve contrato de dados com quem produz. Sem o acordo escrito entre produtor e consumidor — colunas, formato, frequência, regra de qualidade e o que acontece quando falha — a máquina consulta o que encontra, e o que encontra é justamente o ninguém assinou. A ausência de contrato, que já era problema, passa a ser multiplicada por mil consultas por dia.
+Ela agrava um problema antigo, não cria um novo: o de time que nunca teve contrato de dados com quem produz. Sem o acordo escrito entre produtor e consumidor — colunas, formato, frequência, regra de qualidade e o que acontece quando falha — a máquina consulta o que encontra, e o que encontra é justamente o que ninguém assinou. A ausência de contrato, que já era problema, passa a ser multiplicada por mil consultas por dia.
 
 O mecanismo tem nome: alucinação analítica — a resposta que parece número sólido e está errada. E o estrago não é o erro, é o erro verossímil. O absurdo gera discussão, e discussão salva; o plausível gera decisão, e decisão errada em cima de número bonito é o desperdício mais caro de uma área de dados. Não porque o modelo de linguagem mentiu — o LLM não mente, ele completa o padrão mais provável — mas porque ninguém conferiu o que ele completou.
 
@@ -1492,11 +1492,11 @@ Há um quarto teste que resume os outros três: quanto tempo levaria para refaze
 ```fluxo: O uso que ajuda e o uso que multiplica o caos
 
 ## Ajuda (exoesqueleto)
-Maquina varre a base e aponta o que importa
-Gente define a regua e o recorte antes
-Resultado conferivel, com linhagem exposta
-Protocolo redigido pela maquina, assinado pela area
-Erro aparece na revisao, antes da reuniao
+Máquina varre a base e aponta o que importa
+Gente define a régua e o recorte antes
+Resultado conferível, com linhagem exposta
+Protocolo redigido pela máquina, assinado pela área
+Erro aparece na revisão, antes da reunião
 
 ## Atrapalha (caos acelerado)
 Máquina inventa a métrica que ninguém definiu
@@ -1524,7 +1524,7 @@ O caminho técnico para manter a régua una tem nome e padrão: MCP, o protocolo
 
 ## Da Minha Trajetória
 
-**O NUMERO QUE A MAQUINA ME DEU E QUE EU QUASE ASSINEI**
+**O NÚMERO QUE A MÁQUINA ME DEU E QUE EU QUASE ASSINEI**
 
 Em 2023, na Stanley Black & Decker, eu usava uma assistente para montar análises de canal e estava encantado com a velocidade. Numa manhã, pedi o consolidado de recuperação de clientes para uma reunião da tarde. A resposta veio em dois minutos, com tabela, variação e comentário. Levei para a reunião.
 
@@ -1575,7 +1575,7 @@ O Capítulo 10 troca a régua do trabalho para a régua do tempo: como gerenciar
 
 [2] DAMA-DMBOK. Data Management Body of Knowledge. (Qualidade e linhagem: o teste de conferibilidade que separa o número assistido do número inventado.)
 
-[3] Thomas H. Davenport. Competing on Analytics. 2007. (Cultura analítica: por quem a velocidade da produção nunca foi o gargalo — a confiança sempre foi.)
+[3] Thomas H. Davenport. Competing on Analytics. 2007. (Cultura analítica: por que a velocidade da produção nunca foi o gargalo — a confiança sempre foi.)
 
 [4] Alistair Croll e Benjamin Yoskovitz. Lean Analytics. 2013. (A única métrica que importa por fase: o antídoto para a máquina que responde tudo e decide nada.)
 
@@ -1597,11 +1597,11 @@ O Capítulo 10 troca a régua do trabalho para a régua do tempo: como gerenciar
 
 *Pergunta para você: Segundo a seção, o que distingue a demanda recorrente do projeto estratégico e por que misturá-los é o erro mais comum?*
 
-Toda área de dados tem dois tipos de trabalho, e confundi-los é a origem de boa parte do sofrimento do time. O recorrente é o que mantém a operação viva: fechamento, consolidado semanal, painel de acompanhamento, relatório para a diretoria. Ele tem data fixa, formato conhecido e público cativo. O estratégico é o que muda a operação: novo modelo, nova fonte, automação de um processo manual, camada semântica. Ele tem escopo variável, prazo negociável e resultado incerto.
+Sexta-feira, 17h30. O analista passou a semana inteira fechando relatórios semanais, respondendo ajustes urgentes e salvando três apresentações da diretoria. Quando finalmente fecha o último arquivo, chega a pergunta do gestor: "e aquele projeto de automação do trimestre, andou?". Toda área de dados tem dois tipos de trabalho, e confundi-los é a origem de boa parte do sofrimento do time. O recorrente é o que mantém a operação viva: fechamento, consolidado semanal, painel de acompanhamento, relatório para a diretoria. Ele tem data fixa, formato conhecido e público cativo. O estratégico é o que muda a operação: novo modelo, nova fonte, automação de um processo manual, camada semântica. Ele tem escopo variável, prazo negociável e resultado incerto.
 
 O erro mais comum é tratar os dois na mesma régua. O recorrente cobrado como estratégico vira projeto: o time passa duas semanas estudando o que deveria entregar em duas horas. O estratégico tratado como recorrente vira entrega pela metade: a automação nasce torta porque tinha que sair "para ontem", e alguém a desfaz no trimestre seguinte.
 
-A régua correta é simples. O recorrente tem hora marcada e não negocia data: negocia escopo, e o escopo negociado diz exatamente o que entra e o que fica de fora. O estratégico tem escopo negociado e não negocia prazo: negocia ambição, e a ambição cabe no tempo que a organização garante. Quem inverte essas duas alavancadas troca o que é fixo pelo que é variável — e produz o pior dos mundos: atraso no certo e insatisfação no novo.
+A régua correta é simples. O recorrente tem hora marcada e não negocia data: negocia escopo, e o escopo negociado diz exatamente o que entra e o que fica de fora. O estratégico tem escopo negociado e não negocia prazo: negocia ambição, e a ambição cabe no tempo que a organização garante. Quem inverte essas duas alavancas troca o que é fixo pelo que é variável — e produz o pior dos mundos: atraso no certo e insatisfação no novo.
 
 O teste de diagnóstico leva um minuto. Pegue a sua última semana e some o tempo por tipo de trabalho. Se o recorrente passa de setenta por cento, você não tem um problema de produtividade: tem um problema de automação. Se o estratégico passa de cinquenta por cento, você não tem um problema de prioridade: tem um problema de operação, e a operação vai cobrar a conta no próximo fechamento. O equilíbrio saudável não é cinquenta e cinquenta — é o recorrente pequeno, previsível e cada vez mais automático, para que o estratégico tenha gente e cabeça.
 
@@ -1619,7 +1619,7 @@ O teste de diagnóstico leva um minuto. Pegue a sua última semana e some o temp
 
 *Pergunta para você: Segundo a seção, como negociar escopo sem que a negociação pareça resistência?*
 
-Negociar escopo tem má fama porque muita gente negocia atrasando em vez de negociar troca. Anegotiação que funciona começa pelo briefing de 3 perguntas — qual decisão o número apoia, com que recorte, até quando — e termina com uma proposta de troca, não com um não.
+Negociar escopo tem má fama porque muita gente negocia atrasando em vez de negociar troca. A negociação que funciona começa pelo briefing de 3 perguntas — qual decisão o número apoia, com que recorte, até quando — e termina com uma proposta de troca, não com um não.
 
 A forma da proposta é sempre a mesma: "consigo X até a data que você precisa; consigo X e Y se a data mudar para tal". Duas opções, ambas viáveis, ambas com data. Quem pede escolhe — e qualquer escolha foi dele. É o oposto do "não dá tempo", que não oferece nada e deixa quem pede com a sensação de ter esbarrado em preguiça.
 
@@ -1637,11 +1637,11 @@ Regra de Ouro — negociar escopo é oferecer opções com data, não recusar co
 
 Os quatro comportamentos não aparecem em nenhum manual de ferramenta. O primeiro é a validação antes do envio: o analista que se destaca confere o número antes de todo mundo, com amostra manual e origem declarada — não porque desconfia da própria competência, mas porque sabe que ninguém lhe dará tempo de consertar depois.
 
-O segundo é a visão de negócio: ele pergunta o que a decisão vai fazer com o número antes de calcular o número. O terceiro é a comunicação executiva: ele abre com a conclusão, declara a ressalva e só depois mostra o caminho. O quarto é a postura de dono: quando o problema é estrutural, ele escalа com nome e prazo em vez de absorver e reclamar no corredor.
+O segundo é a visão de negócio: ele pergunta o que a decisão vai fazer com o número antes de calcular o número. O terceiro é a comunicação executiva: ele abre com a conclusão, declara a ressalva e só depois mostra o caminho. O quarto é a postura de dono: quando o problema é estrutural, ele escala com nome e prazo em vez de absorver e reclamar no corredor.
 
 O que une os quatro é uma mesma escolha: assumir o custo agora para não cobrar depois. Analista que não valida transfere o custo para a reunião; analista sem visão de negócio entrega a resposta certa da pergunta errada; analista que não comunica em formato executivo é ignorado apesar de estar certo; analista sem postura de dono vira cola humana para sempre.
 
-Uma nota sobre o perfil que o mercado procura: o formato mais disputado em dados é o perfil em T — profundidade real em uma área e amplitude suficiente para conversar com todas as outras. A profundidade traz a credibilidade técnica; a amplitude traz a política de saber traduzir. Quem tem só o vertical é respeitado e consultado; quem tem só o horizontal é convidado e ignorado.
+Uma nota sobre o perfil que o mercado procura: é o mesmo perfil em T que vimos no Capítulo 7 — profundidade técnica para sustentar credibilidade e amplitude de negócio para traduzir entre áreas. Quem tem só o vertical é respeitado e consultado; quem tem só o horizontal é convidado e ignorado.
 
 Há um quinto comportamento, menos romântico e mais decisivo: o analista destacado protege a própria atenção. Ele sabe que o valor dele não está no volume de entregas, e sim na qualidade das três que importam — e por isso recusa, com educação e com data, o trabalho que não sustenta decisão nenhuma. Recusar não é falta de iniciativa: é a manutenção do único ativo que nenhuma ferramenta delega, que é a cabeça dele.
 
@@ -1657,21 +1657,21 @@ A ordem importa mais que o texto. Quem abre com método abre com processo, e pro
 
 O efeito colateral é profissional: quem escreve em três linhas é chamado para a reunião em que a decisão acontece, em vez de receber a decisão por e-mail. É a diferença entre participar do jogo e ouvir o placar. E o hábito se treina: toda análise que você fizer esta semana, escreva a Grande Ideia primeiro — se não couber numa frase, a análise ainda não está pronta.
 
-```fluxo: A analise que nao e lida e a analise que decide
+```fluxo: A análise que não é lida e a análise que decide
 
-## Nao e lida (formato de processo)
+## Não é lida (formato de processo)
 Abre com metodologia e origem dos dados
-Onze minutos de contexto antes do numero
-Diretoria para na segunda frase e pensa no proximo compromisso
-Ressalva vem depois do grafico, quando ninguem olha
-Pedido de decisao nao existe — a apresentacao acaba sem dono
+Onze minutos de contexto antes do número
+Diretoria para na segunda frase e pensa no próximo compromisso
+Ressalva vem depois do gráfico, quando ninguém olha
+Pedido de decisão não existe — a apresentação acaba sem dono
 
-## E lida (formato executivo)
+## É lida (formato executivo)
 Abre com a Grande Ideia em uma frase
-Ressalva declarada antes do numero
-Grafico como prova, nao como espetaculo
-Pedido de decisao com prazo e alternativa
-Reuniao termina com proximo passo assinado
+Ressalva declarada antes do número
+Gráfico como prova, não como espetáculo
+Pedido de decisão com prazo e alternativa
+Reunião termina com próximo passo assinado
 ```
 
 ## Da Minha Trajetória
@@ -1680,7 +1680,7 @@ Reuniao termina com proximo passo assinado
 
 Em 2019, na Stanley Black & Decker, eu era coordenador de uma equipe de três analistas e o time estava afogado em recorrente: todo dia um consolidado, toda semana um fechamento, todo mês uma maratona. Ninguém tocava em projeto estratégico nenhum, e todos reclamavam que não havia tempo.
 
-Separei as duas filas num quadro. O recorrente era oitenta por cento do tempo e respondia por vinte por cento do valor. Automatizamos três consolidados — o de vendas, o de canal e o de recuperação — e o tempo recorrente caiu pela metade. As cinquenta horas semanais que voltaram não viraram folga: viraram oDaily Sales, a camada de definições e o Sales Cockpit que os outros capítulos deste livro contam.
+Separei as duas filas num quadro. O recorrente era oitenta por cento do tempo e respondia por vinte por cento do valor. Automatizamos três consolidados — o de vendas, o de canal e o de recuperação — e o tempo recorrente caiu pela metade. As cinquenta horas semanais que voltaram não viraram folga: viraram o Daily Sales, a camada de definições e o Sales Cockpit que os outros capítulos deste livro contam.
 
 A lição que carrego: gestão de prazo não é fazer mais rápido — é parar de fazer o que pode ser feito sem gente. O analista que só corre recorrente nunca vira estrategista; vira exausto. E time exausto não inova, apenas sobrevive com qualidade decrescente.
 
@@ -1689,7 +1689,7 @@ A lição que carrego: gestão de prazo não é fazer mais rápido — é parar 
 ## IA em Ação — como a máquina acelera esta etapa
 
 - **Separadora de filas:** cole a lista das suas tarefas do mês; ela devolve a divisão entre recorrente e estratégico, com o custo de cada uma. Você só corrige a classificação.
-- **Redatora de escopo:** ditão o pedido; ela devolve o escopo negociado em cinco linhas e as duas opções de troca com data. Você escolhe quais oferecer.
+- **Redatora de escopo:** dite o pedido; ela devolve o escopo negociado em cinco linhas e as duas opções de troca com data. Você escolhe quais oferecer.
 - **Destiladora da Grande Ideia:** alimente a análise pronta; ela devolve a frase de abertura e as três ressalvas. Você aprova ou reescreve — e reescrever é quase sempre melhor.
 - **Limite crítico:** decidir o que não entregar é ato de gestão, não de texto. A máquina oferece opções; quem escolhe a troca é você.
 
@@ -1731,7 +1731,7 @@ O Capítulo 11 fecha a travessia: da função técnica para a coordenação. Os 
 
 [4] Thomas H. Davenport. Competing on Analytics. 2007. (O analista como ativo estratégico: os comportamentos que fazem a área ser consultada em vez de acionada.)
 
-[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo e trabalho planejado versus incêndio diário: o retrato do time que só corre recorrente.)
+[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo e trabalho planejado versus incêndio diário: o retrato do time que só corre recorrente.)
 
 ---
 
@@ -1787,7 +1787,7 @@ Delegação de verdade tem três partes, e abandonar tem zero. A primeira é o o
 
 E a delegação começa antes da tarefa: começa no escopo negociado com quem pediu. Não se delega o que não foi combinado — delega-se o que já tem data, limite e dono, senão o analista herda uma ambiguidade que você criou e a cobrança chega duas vezes, nele e em você.
 
-A diferença entre os dois extremos é medida. O microgerenciamento checa a cada dez minutos sem data; o abandono checa quando já deu erro. A delegação checa numa data combinada, com um output escrito, e o espaço entre as checagens é intocável. Esse espaço é onde a autonomia cresce — e autonomidade é o único caminho para um time que entrega quando você não está.
+A diferença entre os dois extremos é medida. O microgerenciamento checa a cada dez minutos sem data; o abandono checa quando já deu erro. A delegação checa numa data combinada, com um output escrito, e o espaço entre as checagens é intocável. Esse espaço é onde a autonomia cresce — e autonomia é o único caminho para um time que entrega quando você não está.
 
 O teste do gargalo é simples: se toda demanda relevante passa por você, você não é coordenador — é o analista mais caro da empresa. E o sintoma de que está na hora de soltar é você começar a achar que ninguém faz tão bem. Faz, sim: só precisa de régua, de uma checagem e de espaço.
 
@@ -1799,15 +1799,15 @@ Regra de Ouro — delegar é combinar o output, a régua e a data; tudo além di
 
 *Pergunta para você: Segundo a seção, o que um coordenador deve fazer, todo mês, para desenvolver o time?*
 
-Desenvolver gente cabe em quatro compromissos mensais, e nenhum deles é caro. O primeiro é a conversa de carreira: meia hora por pessoa, sobre o que ela quer aprender e o que está travada — não sobre tarefa, sobre trajetória. O segundo é o feedback difícil dado na semana em que o fato aconteceu, não no mês da avaliação: falha recente se corrige; falha antiga só se lamenta.
+Desenvolver gente cabe em quatro compromissos mensais, e nenhum deles é caro. O primeiro é a conversa de carreira: meia hora por pessoa, sobre o que ela quer aprender e onde está travada — não sobre tarefa, sobre trajetória. O segundo é o feedback difícil dado na semana em que o fato aconteceu, não no mês da avaliação: falha recente se corrige; falha antiga só se lamenta.
 
-O terceiro é a exposição: deixar o analista apresentar o próprio número para a diretoria, com você na sala e calado. Expor é a promoção mais real que existe — e a mais adiada, porque dá vontade de assumir o microfone. O quarto é a blindagem: usar a sua autoridade para proteger o tempo e a fila do time, com comunicação blindada — toda exigência passando por um canal único, com cópia para todos e confirmação de recebimento.
+O terceiro é a exposição: deixar o analista apresentar o próprio número para a diretoria, com você na sala e calado. Expor é a promoção mais real que existe — e a mais adiada, porque dá vontade de assumir o microfone. O quarto é a blindagem: usar a sua autoridade para proteger o tempo e a fila do time, com a comunicação blindada do Capítulo 2 — canal único, cópia para todos e confirmação de leitura.
 
-O efeito acumulado desses quatro compromissos é uma área que resolve sozinha. E área que resolve sozinha é o único jeito de um coordenador um dia voltar a pensar em estratégia — que, ironicamente, é o trabalho para o qual ele foi promovido e que quase nunca 
+O efeito acumulado desses quatro compromissos é uma área que resolve sozinha. E área que resolve sozinha é o único jeito de um coordenador um dia voltar a pensar em estratégia — que, ironicamente, é o trabalho para o qual ele foi promovido e que quase nunca consegue fazer.
 
 O objetivo do desenvolvimento não é fazer cópias suas — é construir perfis em T que te cubram onde você é raso. Gente que sabe o que você não sabe, e que fala com quem você não fala bem, é o time que faz a área respeitada. Coordenador que só rodeia de parecidos consigo mesmo cria um espelho competente e cego.
 
-Há um último compromisso, o mais difícil: cuidar da própria sobrecarga cognitiva. Coordenador que carrega vinte contextos abertos ao mesmo tempo decide pior, esquece combinações e confunde o que combinou com uma pessoa e com outra. Fechar contexto é habilidade de liderança, não preciosidade: o time não precisa de você em tudo — precisa de você nos poucos lugares em que só você decide.consegue fazer.
+Há um último compromisso, o mais difícil: cuidar da própria sobrecarga cognitiva. Coordenador que carrega vinte contextos abertos ao mesmo tempo decide pior, esquece combinações e confunde o que combinou com uma pessoa e com outra. Fechar contexto é habilidade de liderança, não preciosidade: o time não precisa de você em tudo — precisa de você nos poucos lugares em que só você decide.
 
 ## Dizer não à diretoria com argumento de negócio
 
@@ -1817,32 +1817,32 @@ Há um último compromisso, o mais difícil: cuidar da própria sobrecarga cogni
 
 O não do coordenador é diferente do não do analista: ele protege um time inteiro, e por isso precisa de mais cuidado. A estrutura é a mesma das outras seções do livro, com um agravante — quem ouve tem poder de mudar a sua vida, e a tentação de dizer sim é enorme. A única defesa é o conteúdo.
 
-O não precisa de quatro partes. A chance: o que está em jogo para o negócio, dito antes de qualquer restrição. A evidência: o dado que mostra por que aquele prazo, aquele escopo ou aquele recurso não sustenta a decisão. A alternativa: o que dá para fazer, com data, dentro do que existe. E o pedido: a decisão que você precisa, nomeada, para ontem.
+O não precisa de quatro partes. O impacto: o que está em jogo para o negócio, dito antes de qualquer restrição. A evidência: o dado que mostra por que aquele prazo, aquele escopo ou aquele recurso não sustenta a decisão. A alternativa: o que dá para fazer, com data, dentro do que existe. E o pedido: a decisão que você precisa, nomeada, para ontem.
 
-O que separa o coordenador respeitado do coordenador tolerado é a constância desse movimento. Quem nega com chance, evidência, alternativa e pedido ganha a reputação de sócio — e passa a ser consultado antes, não contestado depois. Quem nega por reflexo, ou aceita por medo, perde as duas coisas: a credibilidade e o time.
+O que separa o coordenador respeitado do coordenador tolerado é a constância desse movimento. Quem nega com impacto, evidência, alternativa e pedido ganha a reputação de sócio — e passa a ser consultado antes, não contestado depois. Quem nega por reflexo, ou aceita por medo, perde as duas coisas: a credibilidade e o time.
 
-```fluxo: A area temida e a area respeitada
+```fluxo: A área temida e a área respeitada
 
-## Area temida (o que nao construir)
-Coordenador resolve tudo — time nao aprende
-Mas noticias chegam por atalho e versao paralela
-Diretoria chama o coordenador para apagar incendio
+## Área temida (o que não construir)
+Coordenador resolve tudo — time não aprende
+Más notícias chegam por atalho e versão paralela
+Diretoria chama o coordenador para apagar incêndio
 Analista bom pede para sair no primeiro ano
-Numero e entrega, mas ninguem confia no processo
+Número é entregue, mas ninguém confia no processo
 
-## Area respeitada (o que construir)
-Output, regua e data combinados em cada delegacao
-Canal unico, com copia, para toda exigencia relevante
-Time apresenta o proprio numero para a diretoria
+## Área respeitada (o que construir)
+Output, régua e data combinados em cada delegação
+Canal único, com cópia, para toda exigência relevante
+Time apresenta o próprio número para a diretoria
 Conversa de carreira e feedback na semana do fato
-Area resolve sozinho — coordenador volta a pensar
+Área resolve sozinha — coordenador volta a pensar
 ```
 
 ## Da Minha Trajetória
 
 **A VEZ EM QUE EU QUASE VIREI O GARGALO**
 
-Em 2021, na Stanley Black & Decker, eu tinha acabado de ser coordenador e estava cometendo o erro zero com convicção. Achava que entregar eu mesmo era compromisso. Em três meses, eu era o gargalo de tudo: toda consulta passava por mim, todo painel tinha a minha caneta, e os meus dois analistas estavam parados — esperando a minha aprovação para decidir qual Era a melhor forma de somar uma coluna.
+Em 2021, na Stanley Black & Decker, eu tinha acabado de ser coordenador e estava cometendo o erro zero com convicção. Achava que entregar eu mesmo era compromisso. Em três meses, eu era o gargalo de tudo: toda consulta passava por mim, todo painel tinha a minha caneta, e os meus dois analistas estavam parados — esperando a minha aprovação para decidir qual era a melhor forma de somar uma coluna.
 
 A virada veio de uma pergunta do meu diretor: "se você sair de férias por duas semanas, o que para?". A resposta era: tudo. Naquele dia eu escrevi, numa página, o output de cada entrega recorrente, a régua do que cada analista podia decidir sozinho e a data da nossa checagem semanal. Levei um mês para os dois começarem a andar sozinhos, e dois meses para eu voltar a ter tempo de pensar em estratégia.
 
@@ -1852,7 +1852,7 @@ A lição que carrego: coordenação não é fazer bem o que você fazia — é 
 
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Redatora de output:** ditão o entregável; ela devolve a descrição do output, a régua de decisão e a data de checagem. Você ajusta os limites.
+- **Redatora de output:** dite o entregável; ela devolve a descrição do output, a régua de decisão e a data de checagem. Você ajusta os limites.
 - **Preparadora de exposição:** descreva o número e a diretoria; ela devolve as cinco perguntas prováveis e a resposta de cada uma, para o analista ensaiar sozinho.
 - **Organizadora de carreira:** cole o histórico de cada pessoa; ela devolve um rascunho da conversa de carreira com dois gaps de skill e uma sugestão de aprendizado. Você conduz a conversa.
 - **Limite crítico:** desenvolver gente é ato de presença, não de prompt. A máquina prepara; a conversa, o feedback difícil e o silêncio na hora de expor são seus.
@@ -1869,7 +1869,7 @@ Agende meia hora de conversa de carreira com cada pessoa do time neste mês
 
 Deixe um analista apresentar o próprio número na próxima reunião — e fique calado
 
-Monte o seu não à diretoria com chance, evidência, alternativa e pedido antes da próxima exigição
+Monte o seu não à diretoria com impacto, evidência, alternativa e pedido antes da próxima exigência
 
 ## Como responderia?
 
@@ -1895,7 +1895,7 @@ O Aprenda Mais fecha a obra com a curadoria comentada das nove fontes que aparec
 
 [4] Matthew Skelton e Manuel Pais. Team Topologies. 2019. (Sobrecarga cognitiva e fronteiras de time: o custo de acumular o que poderia ser delegado.)
 
-[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo e incêndio diário: o retrato do coordenador que absorve tudo e do time que não aprende.)
+[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo e incêndio diário: o retrato do coordenador que absorve tudo e do time que não aprende.)
 
 ---
 
@@ -1934,7 +1934,7 @@ O limite é honesto: em time pequeno, aplicá-la na letra vira burocracia. Em ti
 ```fluxo: Os quatro passos da leitura à prática
 
 ## Passo 1 — nomear
-Escolha um numero que a sua empresa discute toda semana
+Escolha um número que a sua empresa discute toda semana
 Escreva quem responde por ele hoje — e descubra que é ninguém
 
 ## Passo 2 — certificar
@@ -1946,7 +1946,7 @@ Escreva o acordo em uma página: canal, frequência e o que não faz
 Combine output, régua e data de checagem
 
 ## Passo 4 — medir
-Conte quantas decisoes da semana usaram o numero
+Conte quantas decisões da semana usaram o número
 Conte quantas vieram do achismo com a tela aberta
 ```
 
@@ -1954,7 +1954,7 @@ Conte quantas vieram do achismo com a tela aberta
 
 A abordagem de domínios é a fonte mais citada deste livro porque responde à pergunta que organiza o Capítulo 6: com quem fica o dado quando a empresa cresce. A tese — cada área dona do seu domínio, servindo dados como produto, conectados por um padrão comum — é a saída elegante para o dilema entre o gargalo central e o caos solto.
 
-O limite é igualmente claro: ela pressupõe liderança que patrocina, gente suficiente para formar domínios e uma plataforma que sustente o padrão. Sem os três, a arquitetura vira ilha com nome bonito. Leia por ela pela tese e pelos critérios de federação — não pela receita de implantação, que pressupõe uma empresa que a sua ainda não é.
+O limite é igualmente claro: ela pressupõe liderança que patrocina, gente suficiente para formar domínios e uma plataforma que sustente o padrão. Sem os três, a arquitetura vira ilha com nome bonito. Leia-a pela tese e pelos critérios de federação — não pela receita de implantação, que pressupõe uma empresa que a sua ainda não é.
 
 ## Planejamento e resultado: S&OP e FP&A
 
@@ -2002,7 +2002,7 @@ Este livro fecha uma trilogia escrita para quem está na trincheira. Se ele te s
 
 [4] Alistair Croll e Benjamin Yoskovitz. Lean Analytics. 2013. (A única métrica que importa por fase: o antídoto para o teatro de métricas.)
 
-[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo, handoff e incêndio diário: o retrato do fluxo que atravessa times.)
+[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo, handoff e incêndio diário: o retrato do fluxo que atravessa times.)
 
 [6] Matthew Skelton e Manuel Pais. Team Topologies. 2019. (Sobrecarga cognitiva, times de fluxo e fronteiras: a base do protocolo de blindagem.)
 
@@ -2044,7 +2044,7 @@ Termos marcados com asterisco (*) ao longo do livro, explicados em português cl
 
 **Cobertura de estoque** — por quantos dias de venda o estoque atual dá conta. Métrica clássica de supply chain.
 
-**Competing on Analytics** — livro de Thomas Davenport sobre empresas que competem por analítica, não só por produto. A tese: vence quem transforma dado em decisão recurrente, não quem tem mais relatório.
+**Competing on Analytics** — livro de Thomas Davenport sobre empresas que competem por analítica, não só por produto. A tese: vence quem transforma dado em decisão recorrente, não quem tem mais relatório.
 
 **Contrato de dados** — o acordo escrito entre quem produz e quem consome um dado: colunas, formato, frequência de atualização, regra de qualidade e o que acontece quando falha. Transforma "confia em mim" em compromisso verificável.
 
@@ -2087,8 +2087,6 @@ Termos marcados com asterisco (*) ao longo do livro, explicados em português cl
 **FP&A** — Financial Planning & Analysis: a área que planeja e analisa o resultado financeiro (P&L, orçamento, forecast). É a "voz da verdade" do resultado — e, sem ponte com o comercial, a dona de um número que ninguém reconhece na rua.
 
 **Fonte única da verdade** — a prática de fazer todo mundo ler o mesmo número, do mesmo lugar, com a mesma regra. Não é um sistema: é um acordo que um sistema operacionaliza.
-
-**Single Source of Truth** — mesma coisa que Fonte Única da Verdade: um número, um lugar, uma regra, para todo mundo.
 
 **Fundamentals of Data Engineering** — livro de Joe Reis e Matt Housley sobre os fundamentos da engenharia de dados. A referência que sustenta o discurso de contratos de dados e camada semântica deste livro.
 
@@ -2179,8 +2177,6 @@ Termos marcados com asterisco (*) ao longo do livro, explicados em português cl
 **Travessia** — a passagem de uma cadeira para outra (do analista para o coordenador, do coordenador para a gestão). Este livro é sobre a travessia que ninguém te treina para fazer.
 
 **Urgência artificial** — o prazo que nasce do pânico de alguém, não da realidade do trabalho. Urgência artificial tratada como urgência real destrói prioridade, qualidade e saúde do time.
-
-**Escopo negociado** — o combinado explícito do que será entregue, até quando, e o que fica de fora. Escopo negociado protege as duas pontas: quem recebe e quem entrega.
 
 **Verdade absoluta** — o rótulo que cada área cola no próprio número quando não consegue justificá-lo. O sintoma mais caro dos bastidores.
 

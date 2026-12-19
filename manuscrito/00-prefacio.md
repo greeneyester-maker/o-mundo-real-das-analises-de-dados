@@ -69,7 +69,7 @@ Este é o terceiro volume de uma travessia que começou em 2024, e cada um teve 
 
 O segundo, A Revolução dos Dados na Era da IA, é azul cobalto: é o livro da virada. O que a máquina absorve, o que sobra para você, por que a camada semântica virou infraestrutura e não luxo, e como um profissional de dados se reposiciona quando o agente de IA escreve a query em quarenta segundos. Aquele livro foi escrito para o medo — o medo real de quem vê a própria função sendo redefinida em tempo real.
 
-Este terceiro é âmbar — a cor do cristal que só se vê sob pressão. Ele não trata da técnica que falta, nem da máquina que avança. Trata do que acontece quando as duas coisas encontram uma empresa real: gente com poder, prazo, bônus, medo e una régua própria para cada palavra. Se os dois primeiros livros responderam "como analisar" e "como não ser substituído", este responde "como sobreviver — e liderar — quando a análise encontra os bastidores".
+Este terceiro é âmbar — a cor do cristal que só se vê sob pressão. Ele não trata da técnica que falta, nem da máquina que avança. Trata do que acontece quando as duas coisas encontram uma empresa real: gente com poder, prazo, bônus, medo e uma régua própria para cada palavra. Se os dois primeiros livros responderam "como analisar" e "como não ser substituído", este responde "como sobreviver — e liderar — quando a análise encontra os bastidores".
 
 Por que âmbar? Porque âmbar é o tom do resíduo: o que sobra quando a pressão passa. Cristal âmbar se forma devagar, sob condições adversas, e guarda dentro dele o registro do que atravessou. Os bastidores corporativos são a câmara de pressão onde o profissional de dados é forjado ou consumido. Este livro é o registro do que atravessa essa câmara — e o manual de quem decide atravessar de pé.
 
@@ -138,4 +138,4 @@ Quando viver um caso dos bastidores que não está no livro, registre — é mat
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 1 desce o primeiro degrau dos bastidores: como as decisões são realmente tomadas dentro da empresa — não pelo organograma, mas pelo mapa real de influência, acesso e sobrevivência política. Você vai aprender a ler os dois mapas, a identificar quem decide o quê antes de a reunião começar, e a desenhar o fluxo da culpa da sua própria área — o primeiro passo para trocar culpa por processo. Guarde o hasteamento do Capítulo 0: a partir de agora, todo protocolo deste livro nasce de um mapa, não de um achismo.
+O Capítulo 1 desce o primeiro degrau dos bastidores: como as decisões são realmente tomadas dentro da empresa — não pelo organograma, mas pelo mapa real de influência, acesso e sobrevivência política. Você vai aprender a ler os dois mapas, a identificar quem decide o quê antes de a reunião começar, e a desenhar o fluxo da culpa da sua própria área — o primeiro passo para trocar culpa por processo. Guarde o pacto deste Prefácio: a partir de agora, todo protocolo deste livro nasce de um mapa, não de um achismo.

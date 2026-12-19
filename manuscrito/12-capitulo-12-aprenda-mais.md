@@ -33,7 +33,7 @@ O limite é honesto: em time pequeno, aplicá-la na letra vira burocracia. Em ti
 ```fluxo: Os quatro passos da leitura à prática
 
 ## Passo 1 — nomear
-Escolha um numero que a sua empresa discute toda semana
+Escolha um número que a sua empresa discute toda semana
 Escreva quem responde por ele hoje — e descubra que é ninguém
 
 ## Passo 2 — certificar
@@ -45,7 +45,7 @@ Escreva o acordo em uma página: canal, frequência e o que não faz
 Combine output, régua e data de checagem
 
 ## Passo 4 — medir
-Conte quantas decisoes da semana usaram o numero
+Conte quantas decisões da semana usaram o número
 Conte quantas vieram do achismo com a tela aberta
 ```
 
@@ -53,7 +53,7 @@ Conte quantas vieram do achismo com a tela aberta
 
 A abordagem de domínios é a fonte mais citada deste livro porque responde à pergunta que organiza o Capítulo 6: com quem fica o dado quando a empresa cresce. A tese — cada área dona do seu domínio, servindo dados como produto, conectados por um padrão comum — é a saída elegante para o dilema entre o gargalo central e o caos solto.
 
-O limite é igualmente claro: ela pressupõe liderança que patrocina, gente suficiente para formar domínios e uma plataforma que sustente o padrão. Sem os três, a arquitetura vira ilha com nome bonito. Leia por ela pela tese e pelos critérios de federação — não pela receita de implantação, que pressupõe uma empresa que a sua ainda não é.
+O limite é igualmente claro: ela pressupõe liderança que patrocina, gente suficiente para formar domínios e uma plataforma que sustente o padrão. Sem os três, a arquitetura vira ilha com nome bonito. Leia-a pela tese e pelos critérios de federação — não pela receita de implantação, que pressupõe uma empresa que a sua ainda não é.
 
 ## Planejamento e resultado: S&OP e FP&A
 
@@ -101,7 +101,7 @@ Este livro fecha uma trilogia escrita para quem está na trincheira. Se ele te s
 
 [4] Alistair Croll e Benjamin Yoskovitz. Lean Analytics. 2013. (A única métrica que importa por fase: o antídoto para o teatro de métricas.)
 
-[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo, handoff e incêndio diário: o retrato do fluxo que atravessa times.)
+[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo, handoff e incêndio diário: o retrato do fluxo que atravessa times.)
 
 [6] Matthew Skelton e Manuel Pais. Team Topologies. 2019. (Sobrecarga cognitiva, times de fluxo e fronteiras: a base do protocolo de blindagem.)
 

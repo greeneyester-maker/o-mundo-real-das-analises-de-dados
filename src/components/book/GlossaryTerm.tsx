@@ -186,6 +186,17 @@ export function CompanyLabelTerm({ display, label }: { display: string; label: s
     closeTimer.current = window.setTimeout(() => setOpen(false), CLOSE_DELAY);
   }, []);
 
+  useEffect(() => {
+    if (!open) return;
+    const onScroll = () => {
+      if (openTimer.current) window.clearTimeout(openTimer.current);
+      if (closeTimer.current) window.clearTimeout(closeTimer.current);
+      setOpen(false);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [open]);
+
   useEffect(
     () => () => {
       if (openTimer.current) window.clearTimeout(openTimer.current);

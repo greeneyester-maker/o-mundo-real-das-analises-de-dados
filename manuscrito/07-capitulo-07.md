@@ -41,7 +41,7 @@ O nome desse fenômeno é teatro de métricas: dezenas de indicadores na tela, n
 
 Ser orientada a dados é muito menos glamouroso do que parece. É uma organização que mantém três ou quatro decisões por semana sustentadas por um número, com definição certificada e ressalva declarada. Não é quarenta painéis: é uma régua que ninguém abre mão. E essa régua não se compra — se combina, com gente, em reunião que dá vergonha de marcar.
 
-O que sustenta o combinado no dia a dia é comunicação blindada: toda exigência relevante passa por um único canal oficial, com cópia para todos os envolvidos e confirmação de recebimento. Blindada não é burocrática — é à prova de "eu não sabia". Sem ela, cada área combina um número com a ponte e outro com a diretoria, e a tradução morre na terceira versão.
+O que sustenta o combinado no dia a dia é a comunicação blindada que vimos no Capítulo 2: um canal único, cópia para os envolvidos e confirmação de leitura — à prova de "eu não sabia". Sem ela, cada área combina um número com a ponte e outro com a diretoria, e a tradução morre na terceira versão.
 
 > Regra de Ouro — compre a ferramenta quando a decisão já precisa dela; nunca espere que a ferramenta crie a decisão. Licença não vira cultura: gente com poder de decidir usando número é que vira.
 
@@ -67,7 +67,7 @@ Traduzir não é convencer. É garantir que a decisão, seja qual for, foi tomad
 
 *Pergunta para você: Segundo a seção, quais são os quatro elementos de uma má notícia bem dada?*
 
-Má notícia mal dada vira caça ao responsável. E em time de dados, a caça tem endereço certo: o mensageiro, que vira bode expiatório de um problema que não criou. Dar más notícias bem é, portanto, habilidade de sobrevivência — e tem quatro elementos. O primeiro é a chance: o que está em jogo, em uma frase, antes de qualquer número. Essa frase é a Grande Ideia da análise — ponto de vista, o que está em jogo e chamada à ação, destilados numa linha. O segundo é a causa com dono: o problema é estrutural, e aqui está quem pode consertá-lo.
+Má notícia mal dada vira caça ao responsável. E em time de dados, a caça tem endereço certo: o mensageiro, que vira bode expiatório de um problema que não criou. Dar más notícias bem é, portanto, habilidade de sobrevivência — e tem quatro elementos. O primeiro é o impacto: o que está em jogo, em uma frase, antes de qualquer número. Essa frase é a Grande Ideia da análise — ponto de vista, o que está em jogo e chamada à ação, destilados numa linha. O segundo é a causa com dono: o problema é estrutural, e aqui está quem pode consertá-lo.
 
 O terceiro é a alternativa: o que fazer agora, com o que existe, apesar do problema. O quarto é o pedido: a decisão que você precisa da sala — com prazo. Notícia sem pedido é lamento, e lamento em reunião executiva é convite para procurarem culpado.
 
@@ -83,7 +83,7 @@ Diretoria sai sem decisão e com um bode
 Próxima notícia ruim chega atrasada e editada
 
 ## Bem dada (vira decisão)
-Uma frase de chance antes do número
+Uma frase de impacto antes do número
 Causa estrutural com dono nomeado
 Alternativa viável com o que existe hoje
 Pedido de decisão com prazo na ata
@@ -107,9 +107,9 @@ A lição que levo: traduzir não é ensinar o idioma do outro — é escrever, 
 ## IA em Ação — como a máquina acelera esta etapa
 
 - **Tradutora de régua:** cole duas versões do mesmo número, de áreas diferentes; ela devolve a lista de premissas que divergem, uma a uma, em linguagem das duas áreas.
-- **Redatora da chance:** dite o problema; ela devolve a frase de abertura — o que está em jogo — e as três ressalvas que a diretoria precisa ouvir. Você revisa e cola na abertura.
+- **Redatora do impacto:** dite o problema; ela devolve a frase de abertura — o que está em jogo — e as três ressalvas que a diretoria precisa ouvir. Você revisa e cola na abertura.
 - **Simuladora da sala:** descreva a notícia e os presentes; ela devolve as cinco perguntas mais prováveis e a resposta de cada uma. É ensaio de reunião sem plateia.
-- **Limite crítico:** a chance é ato de coragem, não de texto. A máquina escreve; quem assume o risco de dizer na sala é você.
+- **Limite crítico:** declarar o impacto é ato de coragem, não de texto. A máquina escreve; quem assume o risco de dizer na sala é você.
 
 ## Na prática — o que fazer na segunda-feira
 
@@ -121,7 +121,7 @@ Liste as três decisões recorrentes da sua área que ainda não usam número ne
 
 Na próxima reunião, pergunte "o que mudaria na sua decisão se o número mostrasse o contrário?"
 
-Monte a frase de chance e a causa com dono antes da próxima má notícia que você tiver que dar
+Monte a frase de impacto e a causa com dono antes da próxima má notícia que você tiver que dar
 
 Mapeie os stakeholders de um entregável: quem pede, quem usa, quem aprova e quem é impactado
 

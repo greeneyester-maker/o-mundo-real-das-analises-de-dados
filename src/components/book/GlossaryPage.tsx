@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import type { GlossaryEntry } from "@/data/types";
 import { Input } from "@/components/ui/input";
@@ -48,6 +48,22 @@ export function GlossaryPage({ glossary, focusTerm }: GlossaryPageProps) {
       return matchQ && matchL;
     });
   }, [sorted, query, letter]);
+
+  useEffect(() => {
+    if (!focusTerm) return;
+    const match = sorted.find(
+      (g) =>
+        g.term.toLowerCase() === focusTerm.toLowerCase() ||
+        g.alias.toLowerCase() === focusTerm.toLowerCase(),
+    );
+    if (!match) return;
+    const raf = requestAnimationFrame(() => {
+      document
+        .getElementById(`glossario-${match.term}`)
+        ?.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+    return () => cancelAnimationFrame(raf);
+  }, [focusTerm, sorted]);
 
   return (
     <article className="pb-10">

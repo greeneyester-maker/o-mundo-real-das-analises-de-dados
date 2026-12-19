@@ -10,11 +10,11 @@
 
 ### Se a mesma frase passa por quatro pessoas antes de virar número, o que chega ao analista ainda é o que o VP pediu?
 
-*Pergunta para você: Segundo a cena que abre o capítulo, o que cada degrau da escada acrescentou ou removeda exigência original?*
+*Pergunta para você: Segundo a cena que abre o capítulo, o que cada degrau da escada acrescentou ou removeu da exigência original?*
 
 A cena é sempre a mesma. O VP pede ao diretor "uma visão consolidada das vendas do trimestre, por região, para a reunião de resultado". O diretor, que precisa parecer no controle, traduz ao gerente: "o VP quer comparar o realizado com o plano por região e por gerente". O gerente, filtrando o que acha exequível, passa ao analista: "monta uma planilha com realizado versus plano por região, gerente e produto, com variação do mês". O analista entrega exatamente isso — tecnicamente impecável. Na reunião, o VP olha a terceira linha e pergunta: "onde está o consolidado do trimestre que eu pedi?" A sala inteira ouve a pergunta errada e ninguém entende por que o analista errou.
 
-O que aconteceu não foi erro do analista: foi falha de elicitação de requisitos. Ninguém escreveu o que a demanda significava, e cada degrau da escada completou os vazios com a própria pressa. O diretor adicionou o recorte que o VP costuma aprovar; o gerente removeda o que não daria tempo; o analista somou o que a planilha permitia. Quando a exigência desce sem escritura, ela desce com quatro autores — e o último autor é quem assina.
+O que aconteceu não foi erro do analista: foi falha de elicitação de requisitos. Ninguém escreveu o que a demanda significava, e cada degrau da escada completou os vazios com a própria pressa. O diretor adicionou o recorte que o VP costuma aprovar; o gerente removeu o que não daria tempo; o analista somou o que a planilha permitia. Quando a exigência desce sem escritura, ela desce com quatro autores — e o último autor é quem assina.
 
 O sintoma mais caro desse mecanismo é o retrabalho em cadeia. O analista refaz, o gerente revisa de novo, o diretor apresenta outra coisa e o VP espera o que pediu originalmente. Cada rodada consome horas que ninguém contabilizou, e a credibilidade do time se esfarela em público. A regra que encerra o ciclo é simples e cruel: exigência sem destinatário escrito é exigência sem dono — e o último a recebê-la paga a conta sozinho.
 
@@ -87,7 +87,7 @@ A terceira é a comunicação blindada: toda exigência relevante passa por um �
 VP cobra o analista direto, pelo corredor
 Analista entrega sem alinhar o gerente
 Gerente descobre pelo PowerPoint, não pelo analista
-Número sai errado — e a culpa pára no mensageiro
+Número sai errado — e a culpa para no mensageiro
 
 ## A defesa blindada (o protocolo)
 Briefing de 3 perguntas escrito antes do pedido
@@ -131,7 +131,7 @@ Se um número errado aparecer em reunião, desloque a conversa de quem errou par
 
 ## Como responderia?
 
-*Pergunta para você: O que cada degrau da escada acrescentou ou removeda exigência original, e qual é a falha técnica por trás disso? (na seção "O telefone sem fio: como uma exigência virou outra na escada")*
+*Pergunta para você: O que cada degrau da escada acrescentou ou removeu da exigência original, e qual é a falha técnica por trás disso? (na seção "O telefone sem fio: como uma exigência virou outra na escada")*
 
 *Pergunta para você: O que o bypass resolve no minuto e o que ele destrói no mês? (na seção "O bypass: quando o diretor fura a cadeia")*
 

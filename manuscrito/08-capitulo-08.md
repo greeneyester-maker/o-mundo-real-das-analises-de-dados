@@ -12,7 +12,7 @@
 
 *Pergunta para você: Segundo a seção, por que a planilha continua vencendo qualquer ferramenta corporativa?*
 
-A toda década alguém decreta o fim da planilha. E a toda década a planilha está lá, viva, no anexo de um e-mail, decidindo o orçamento de uma empresa. A razão não é saudosismo: é que a planilha resolve três problemas que nenhuma ferramenta resolve tão bem. Ela é imediata — abre em um clique, sem licença, sem servidor, sem time de TI. Ela é maleável — aceita o ajuste que a realidade exige, na hora em que a realidade exige. E ela é portátil — viaja por e-mail, chega na reunião e sobrevive ao projector.
+A empresa acabou de renovar uma licença de seis dígitos na ferramenta de BI, o painel está no ar em tempo real — e, às 9h de segunda, o diretor financeiro abre um anexo em Excel no projetor para decidir o orçamento do trimestre. A toda década alguém decreta o fim da planilha. E a toda década ela está lá, viva, decidindo o destino da empresa. A razão não é saudosismo: é que a planilha resolve três problemas que nenhuma ferramenta resolve tão bem. Ela é imediata — abre em um clique, sem licença, sem servidor, sem time de TI. Ela é maleável — aceita o ajuste que a realidade exige, na hora em que a realidade exige. E ela é portátil — viaja por e-mail, chega na reunião e sobrevive ao projetor.
 
 O que muda com a IA não é a morte da planilha: é o endereço dela. A planilha que um analista levava duas horas para montar agora é gerada em minutos, por descrição em linguagem natural — e a pessoa que a usa nem sabe que houve uma planilha. O artefato some; a necessidade que ele atendia continua inteira. Essa é a regra do capítulo: ferramenta não desaparece, ela se incorpora a outra que resolve o mesmo problema com menos atrito.
 
@@ -51,7 +51,7 @@ Consulta vira ticket e o ticket vira fila
 ## Cockpit com telas sob demanda (o que fica)
 Acompanhamento contínuo no painel enxuto
 Pergunta inédita ganha tela em minutos
-Linha de dados de cada número na tela
+Linhagem de dados de cada número na tela
 Regra nova entra na camada semântica, não no widget
 Analista revisa a tela em vez de construir a aba
 ```
@@ -84,7 +84,7 @@ A inversão tem um teste de bolso. Some o que a sua empresa gastou, nos últimos
 
 O paralelo com as outras áreas ajuda. Nenhum banco troca o auditor por uma planilha mais rápida; nenhuma fábrica troca o controle de qualidade por uma máquina mais produtiva. Em dados, a velocidade da produção sempre existiu em abundância — o que falta, e sempre faltou, é a condição de confiar no que foi produzido. A IA não criou essa falta: ela a expôs, em escala.
 
-O contexto é o outro bem que a máquina não tem. A regra de desconto da semana, o território que mudou de mão, a negociação que não entrou no sistema: isso vive na conversa, e a conversa continua sendo trabalho de gente. Tela que ignora o contexto entrega o número certo da pergunta errada — e o número certo da pergunta errada é o erro mais caro de todos.
+Esse contexto não mora em nenhuma tabela: ele vive na conversa de corredor, na ligação da sexta à tarde, no acordo verbal que só vai entrar no ERP na semana seguinte. E conversa continua sendo trabalho de gente. Tela que ignora o contexto entrega o número certo da pergunta errada — e o número certo da pergunta errada é o erro mais caro de todos.
 
 ## Da Minha Trajetória
 

@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from marcar import marcar, ler_glossario
 from numerar import numerar_texto
 
-BASE = r"C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEXTO = os.path.join(BASE, "livro-3", "texto")
 OUT = os.path.join(BASE, "LIVRO-3-TEXTO-COMPLETO.txt")
 HOJE = __import__("datetime").date.today().strftime("%d/%m/%Y")

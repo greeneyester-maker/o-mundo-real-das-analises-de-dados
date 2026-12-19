@@ -4,7 +4,7 @@
 import os
 import re
 
-BASE = r"C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BD = os.path.join(BASE, "site-livro-3", "src", "data", "bookData.ts")
 
 src = open(BD, encoding="utf-8").read()

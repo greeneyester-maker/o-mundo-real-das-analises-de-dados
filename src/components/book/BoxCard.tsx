@@ -200,7 +200,7 @@ export function BoxCard({ block, glossary, checked, onToggleCheck, onOpenGlossar
         </header>
       <div
           className={cn(
-            "grid transition-all duration-300 ease-out",
+            "grid px-5 py-4 transition-all duration-300 ease-out",
             isRefs && !refsAberto && "hidden",
             isCompact ? "space-y-1.5" : "space-y-3",
           )}

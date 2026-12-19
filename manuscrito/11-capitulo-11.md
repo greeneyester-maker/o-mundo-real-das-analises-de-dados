@@ -50,7 +50,7 @@ Delegação de verdade tem três partes, e abandonar tem zero. A primeira é o o
 
 E a delegação começa antes da tarefa: começa no escopo negociado com quem pediu. Não se delega o que não foi combinado — delega-se o que já tem data, limite e dono, senão o analista herda uma ambiguidade que você criou e a cobrança chega duas vezes, nele e em você.
 
-A diferença entre os dois extremos é medida. O microgerenciamento checa a cada dez minutos sem data; o abandono checa quando já deu erro. A delegação checa numa data combinada, com um output escrito, e o espaço entre as checagens é intocável. Esse espaço é onde a autonomia cresce — e autonomidade é o único caminho para um time que entrega quando você não está.
+A diferença entre os dois extremos é medida. O microgerenciamento checa a cada dez minutos sem data; o abandono checa quando já deu erro. A delegação checa numa data combinada, com um output escrito, e o espaço entre as checagens é intocável. Esse espaço é onde a autonomia cresce — e autonomia é o único caminho para um time que entrega quando você não está.
 
 O teste do gargalo é simples: se toda demanda relevante passa por você, você não é coordenador — é o analista mais caro da empresa. E o sintoma de que está na hora de soltar é você começar a achar que ninguém faz tão bem. Faz, sim: só precisa de régua, de uma checagem e de espaço.
 
@@ -62,15 +62,15 @@ O teste do gargalo é simples: se toda demanda relevante passa por você, você 
 
 *Pergunta para você: Segundo a seção, o que um coordenador deve fazer, todo mês, para desenvolver o time?*
 
-Desenvolver gente cabe em quatro compromissos mensais, e nenhum deles é caro. O primeiro é a conversa de carreira: meia hora por pessoa, sobre o que ela quer aprender e o que está travada — não sobre tarefa, sobre trajetória. O segundo é o feedback difícil dado na semana em que o fato aconteceu, não no mês da avaliação: falha recente se corrige; falha antiga só se lamenta.
+Desenvolver gente cabe em quatro compromissos mensais, e nenhum deles é caro. O primeiro é a conversa de carreira: meia hora por pessoa, sobre o que ela quer aprender e onde está travada — não sobre tarefa, sobre trajetória. O segundo é o feedback difícil dado na semana em que o fato aconteceu, não no mês da avaliação: falha recente se corrige; falha antiga só se lamenta.
 
-O terceiro é a exposição: deixar o analista apresentar o próprio número para a diretoria, com você na sala e calado. Expor é a promoção mais real que existe — e a mais adiada, porque dá vontade de assumir o microfone. O quarto é a blindagem: usar a sua autoridade para proteger o tempo e a fila do time, com comunicação blindada — toda exigência passando por um canal único, com cópia para todos e confirmação de recebimento.
+O terceiro é a exposição: deixar o analista apresentar o próprio número para a diretoria, com você na sala e calado. Expor é a promoção mais real que existe — e a mais adiada, porque dá vontade de assumir o microfone. O quarto é a blindagem: usar a sua autoridade para proteger o tempo e a fila do time, com a comunicação blindada do Capítulo 2 — canal único, cópia para todos e confirmação de leitura.
 
-O efeito acumulado desses quatro compromissos é uma área que resolve sozinha. E área que resolve sozinha é o único jeito de um coordenador um dia voltar a pensar em estratégia — que, ironicamente, é o trabalho para o qual ele foi promovido e que quase nunca 
+O efeito acumulado desses quatro compromissos é uma área que resolve sozinha. E área que resolve sozinha é o único jeito de um coordenador um dia voltar a pensar em estratégia — que, ironicamente, é o trabalho para o qual ele foi promovido e que quase nunca consegue fazer.
 
 O objetivo do desenvolvimento não é fazer cópias suas — é construir perfis em T que te cubram onde você é raso. Gente que sabe o que você não sabe, e que fala com quem você não fala bem, é o time que faz a área respeitada. Coordenador que só rodeia de parecidos consigo mesmo cria um espelho competente e cego.
 
-Há um último compromisso, o mais difícil: cuidar da própria sobrecarga cognitiva. Coordenador que carrega vinte contextos abertos ao mesmo tempo decide pior, esquece combinações e confunde o que combinou com uma pessoa e com outra. Fechar contexto é habilidade de liderança, não preciosidade: o time não precisa de você em tudo — precisa de você nos poucos lugares em que só você decide.consegue fazer.
+Há um último compromisso, o mais difícil: cuidar da própria sobrecarga cognitiva. Coordenador que carrega vinte contextos abertos ao mesmo tempo decide pior, esquece combinações e confunde o que combinou com uma pessoa e com outra. Fechar contexto é habilidade de liderança, não preciosidade: o time não precisa de você em tudo — precisa de você nos poucos lugares em que só você decide.
 
 ## Dizer não à diretoria com argumento de negócio
 
@@ -80,32 +80,32 @@ Há um último compromisso, o mais difícil: cuidar da própria sobrecarga cogni
 
 O não do coordenador é diferente do não do analista: ele protege um time inteiro, e por isso precisa de mais cuidado. A estrutura é a mesma das outras seções do livro, com um agravante — quem ouve tem poder de mudar a sua vida, e a tentação de dizer sim é enorme. A única defesa é o conteúdo.
 
-O não precisa de quatro partes. A chance: o que está em jogo para o negócio, dito antes de qualquer restrição. A evidência: o dado que mostra por que aquele prazo, aquele escopo ou aquele recurso não sustenta a decisão. A alternativa: o que dá para fazer, com data, dentro do que existe. E o pedido: a decisão que você precisa, nomeada, para ontem.
+O não precisa de quatro partes. O impacto: o que está em jogo para o negócio, dito antes de qualquer restrição. A evidência: o dado que mostra por que aquele prazo, aquele escopo ou aquele recurso não sustenta a decisão. A alternativa: o que dá para fazer, com data, dentro do que existe. E o pedido: a decisão que você precisa, nomeada, para ontem.
 
-O que separa o coordenador respeitado do coordenador tolerado é a constância desse movimento. Quem nega com chance, evidência, alternativa e pedido ganha a reputação de sócio — e passa a ser consultado antes, não contestado depois. Quem nega por reflexo, ou aceita por medo, perde as duas coisas: a credibilidade e o time.
+O que separa o coordenador respeitado do coordenador tolerado é a constância desse movimento. Quem nega com impacto, evidência, alternativa e pedido ganha a reputação de sócio — e passa a ser consultado antes, não contestado depois. Quem nega por reflexo, ou aceita por medo, perde as duas coisas: a credibilidade e o time.
 
-```fluxo: A area temida e a area respeitada
+```fluxo: A área temida e a área respeitada
 
-## Area temida (o que nao construir)
-Coordenador resolve tudo — time nao aprende
-Mas noticias chegam por atalho e versao paralela
-Diretoria chama o coordenador para apagar incendio
+## Área temida (o que não construir)
+Coordenador resolve tudo — time não aprende
+Más notícias chegam por atalho e versão paralela
+Diretoria chama o coordenador para apagar incêndio
 Analista bom pede para sair no primeiro ano
-Numero e entrega, mas ninguem confia no processo
+Número é entregue, mas ninguém confia no processo
 
-## Area respeitada (o que construir)
-Output, regua e data combinados em cada delegacao
-Canal unico, com copia, para toda exigencia relevante
-Time apresenta o proprio numero para a diretoria
+## Área respeitada (o que construir)
+Output, régua e data combinados em cada delegação
+Canal único, com cópia, para toda exigência relevante
+Time apresenta o próprio número para a diretoria
 Conversa de carreira e feedback na semana do fato
-Area resolve sozinho — coordenador volta a pensar
+Área resolve sozinha — coordenador volta a pensar
 ```
 
 ## Da Minha Trajetória
 
 **A VEZ EM QUE EU QUASE VIREI O GARGALO**
 
-Em 2021, na Stanley Black & Decker, eu tinha acabado de ser coordenador e estava cometendo o erro zero com convicção. Achava que entregar eu mesmo era compromisso. Em três meses, eu era o gargalo de tudo: toda consulta passava por mim, todo painel tinha a minha caneta, e os meus dois analistas estavam parados — esperando a minha aprovação para decidir qual Era a melhor forma de somar uma coluna.
+Em 2021, na Stanley Black & Decker, eu tinha acabado de ser coordenador e estava cometendo o erro zero com convicção. Achava que entregar eu mesmo era compromisso. Em três meses, eu era o gargalo de tudo: toda consulta passava por mim, todo painel tinha a minha caneta, e os meus dois analistas estavam parados — esperando a minha aprovação para decidir qual era a melhor forma de somar uma coluna.
 
 A virada veio de uma pergunta do meu diretor: "se você sair de férias por duas semanas, o que para?". A resposta era: tudo. Naquele dia eu escrevi, numa página, o output de cada entrega recorrente, a régua do que cada analista podia decidir sozinho e a data da nossa checagem semanal. Levei um mês para os dois começarem a andar sozinhos, e dois meses para eu voltar a ter tempo de pensar em estratégia.
 
@@ -115,7 +115,7 @@ A lição que carrego: coordenação não é fazer bem o que você fazia — é 
 
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Redatora de output:** ditão o entregável; ela devolve a descrição do output, a régua de decisão e a data de checagem. Você ajusta os limites.
+- **Redatora de output:** dite o entregável; ela devolve a descrição do output, a régua de decisão e a data de checagem. Você ajusta os limites.
 - **Preparadora de exposição:** descreva o número e a diretoria; ela devolve as cinco perguntas prováveis e a resposta de cada uma, para o analista ensaiar sozinho.
 - **Organizadora de carreira:** cole o histórico de cada pessoa; ela devolve um rascunho da conversa de carreira com dois gaps de skill e uma sugestão de aprendizado. Você conduz a conversa.
 - **Limite crítico:** desenvolver gente é ato de presença, não de prompt. A máquina prepara; a conversa, o feedback difícil e o silêncio na hora de expor são seus.
@@ -132,7 +132,7 @@ Agende meia hora de conversa de carreira com cada pessoa do time neste mês
 
 Deixe um analista apresentar o próprio número na próxima reunião — e fique calado
 
-Monte o seu não à diretoria com chance, evidência, alternativa e pedido antes da próxima exigição
+Monte o seu não à diretoria com impacto, evidência, alternativa e pedido antes da próxima exigência
 
 ## Como responderia?
 
@@ -158,4 +158,4 @@ O Aprenda Mais fecha a obra com a curadoria comentada das nove fontes que aparec
 
 [4] Matthew Skelton e Manuel Pais. Team Topologies. 2019. (Sobrecarga cognitiva e fronteiras de time: o custo de acumular o que poderia ser delegado.)
 
-[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2014. (Gargalo e incêndio diário: o retrato do coordenador que absorve tudo e do time que não aprende.)
+[5] Gene Kim, Kevin Behr e George Spafford. The Phoenix Project. 2013. (Gargalo e incêndio diário: o retrato do coordenador que absorve tudo e do time que não aprende.)

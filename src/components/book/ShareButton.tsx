@@ -4,7 +4,7 @@ import { Check, Copy, Linkedin, Mail, MessageCircle, QrCode, Share2, X } from "l
 import { QRCodeSVG } from "qrcode.react";
 import { Button } from "@/components/ui/button";
 
-const SITE = "https://greeneyester-maker.github.io/revolucao-dos-dados/";
+const SITE = "https://greeneyester-maker.github.io/o-mundo-real-das-analises-de-dados/";
 const LIVRO = "O Mundo Real das Análises de Dados";
 
 interface ShareButtonProps {

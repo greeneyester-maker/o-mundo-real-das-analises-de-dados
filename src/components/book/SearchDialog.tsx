@@ -19,6 +19,11 @@ const KIND_LABEL: Record<string, string> = {
   list: "Lista",
   quote: "Citação",
   glossary: "Glossário",
+  table: "Tabela",
+  fluxo: "Fluxo",
+  recap: "Recapitulação",
+  figure: "Figura",
+  question: "Pergunta",
 };
 
 export function SearchDialog({ open, onClose, onSelect }: SearchDialogProps) {

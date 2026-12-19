@@ -8,7 +8,7 @@ import json
 import os
 import re
 
-BASE = r"C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEXTO = os.path.join(BASE, "livro-3", "texto")
 OUT = os.path.join(BASE, "site-livro-3", "src", "data", "bookData.ts")
 
@@ -36,7 +36,7 @@ AUTOR_TEXT = (
 
 AGRADECIMENTO_TEXT = (
     "Este livro fecha uma trilogia escrita para quem está na trincheira: o analista que recebe a demanda "
-    "aperrada, o coordenador que protege o time da pressão e o gestor que aprendeu a decidir com dados sem "
+    "apertada, o coordenador que protege o time da pressão e o gestor que aprendeu a decidir com dados sem "
     "esquecer que decisão é coisa de gente. Se você chegou até aqui, obrigado - de verdade. A obra é 100% "
     "independente e gratuita, e continuará assim. Se ela te servir, compartilhe com quem está começando: o "
     "maior retorno que um livro como este pode dar é virar conversa de corredor, checklist de segunda-feira "

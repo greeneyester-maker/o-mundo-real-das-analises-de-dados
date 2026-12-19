@@ -12,7 +12,7 @@
 
 *Pergunta para você: Segundo a seção, quais são as cinco perguntas em que o organograma e o mapa real dão respostas diferentes?*
 
-Todo mundo já viu o organograma: caixinhas arrumadas, linhas retas, uma pirâmide limpa que sobe do analista até o presidente. Ele é honesto sobre reporte e dishonest sobre poder. Foi desenhado para o RH, para o relatório anual e para o crachá de visita — não para explicar por que uma demanda morreu numa quinta-feira sem que ninguém a negasse formalmente. Conhecê-lo é necessário; confiar nele é ingênuo.
+Todo mundo já viu o organograma: caixinhas arrumadas, linhas retas, uma pirâmide limpa que sobe do analista até o presidente. Ele é honesto sobre reporte e desonesto sobre poder. Foi desenhado para o RH, para o relatório anual e para o crachá de visita — não para explicar por que uma demanda morreu numa quinta-feira sem que ninguém a negasse formalmente. Conhecê-lo é necessário; confiar nele é ingênuo.
 
 O mapa real tem outras linhas. Ele liga quem segura o orçamento, quem a diretoria consulta antes da reunião, quem sobreviveu à última reestruturação e quem tem o celular do presidente. Nesse mapa, a gerente de projetos pode ter mais peso que o diretor, e o analista que ninguém conhece pode ser a única fonte de verdade de uma métrica — o que, curiosamente, lhe dá uma influência que o organograma nunca registrou. A resposta curta para a pergunta que abre esta seção: quase nunca.
 
@@ -26,7 +26,7 @@ A confusão entre os dois mapas é onde nasce a maior parte do sofrimento desnec
 | Quem responde pelo erro? | O analista que entregou | O mensageiro — sempre o mensageiro |
 | Quem sobrevive à reestruturação? | Todos, no papel | Quem tem acesso direto a quem decide |
 
-> Regra de Ouro — antes de entregar qualquer número, pergunte: quem vai usá-lo, com quem essa pessoa fala antes de usá-lo, e o que acontece comigo se o número estiver errado. Três respostas e um parágrafo de conversa valem mais que uma query perfeita entregada à pessoa errada.
+> Regra de Ouro — antes de entregar qualquer número, pergunte: quem vai usá-lo, com quem essa pessoa fala antes de usá-lo, e o que acontece comigo se o número estiver errado. Três respostas e um parágrafo de conversa valem mais que uma query perfeita entregue à pessoa errada.
 
 E um aviso aos puros: ler o mapa real não é fazer política. É cartografia. O analista que se recusa a entender o poder da empresa não está sendo ético — está sendo inútil, porque vai continuar entregando o número certo para a cadeia errada, na hora errada, e vai ver o resultado ruim cair no seu colo. A neutralidade política não existe em empresa nenhuma; o que existe é a escolha entre entender o terreno e ser atropelado por ele.
 
@@ -38,7 +38,7 @@ E um aviso aos puros: ler o mapa real não é fazer política. É cartografia. O
 
 A decisão nasce antes. Nasce no corredor entre uma reunião e outra, na conversa de cinco minutos antes do diretor entrar na sala, no e-mail das 23h que só duas pessoas leram, no alinhamento por mensagem que o grupo inteiro finge não existir. A reunião oficial é o batismo: ela celebra uma decisão que já foi tomada em outro lugar. Quem não entende isso chega à reunião preparado para convencer — e chega tarde.
 
-A cadeia de comando, quando respeitada, é o que faz a informação sobreviver à travessia. A demanda desce com o contexto: o VP sabe o que está em jogo, o diretor sabe o que o VP quis dizer, o gerente sabe o que o diretor entendeu e o analista sabe o que o gerente pediu. São quatro leituras da mesma frase — e cada leitura perde uma camada. Quando a cadeia é furada, a demanda chega ao analista sem o contexto que a justifica, e ele devolve um númerotecnicamente correto e politicamente inútil.
+A cadeia de comando, quando respeitada, é o que faz a informação sobreviver à travessia. A demanda desce com o contexto: o VP sabe o que está em jogo, o diretor sabe o que o VP quis dizer, o gerente sabe o que o diretor entendeu e o analista sabe o que o gerente pediu. São quatro leituras da mesma frase — e cada leitura perde uma camada. Quando a cadeia é furada, a demanda chega ao analista sem o contexto que a justifica, e ele devolve um número tecnicamente correto e politicamente inútil.
 
 Há um sintoma que denuncia a cadeia quebrada antes de qualquer falha de número: a duplicidade de pedido. Dois gestores cobram o mesmo entregável, com recortes diferentes e prazos diferentes, e ninguém sabe que o outro também pediu. O analista, pressionado pelos dois, entrega duas versões do mesmo número — e a reunião em que os dois números aparecem juntos é a constrangedora comemoração da desorganização. Preparar-se para isso é simples: perguntar, sempre, quem mais está esperando o mesmo número.
 
@@ -158,7 +158,7 @@ Escolha um ponto do fluxo e proponha uma mudança pequena: uma definição com d
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 2 desce um degrau no mesmo mapa: o que acontece quando a cadeia de comando é furada — o telefone sem fio que distorce a exigência, o diretor que cobra o analista direto, e o pingue-pongue entre BI, negócio e TI que termina no "jogo de empurra". Você vai ver o Caso 1 dissecado em quatro atos e receber as três ferramentas que quebram o ciclo: combinar a régua por escrito, declarar o dono de cada parâmetro e responde pelo canal oficial. Guarde deste capítulo só uma coisa: todo protocolo nasce de um mapa — e mapa a gente desenha antes de andar.
+O Capítulo 2 desce um degrau no mesmo mapa: o que acontece quando a cadeia de comando é furada — o telefone sem fio que distorce a exigência, o diretor que cobra o analista direto, e o pingue-pongue entre BI, negócio e TI que termina no "jogo de empurra". Você vai ver o Caso 1 dissecado em quatro atos e receber as três ferramentas que quebram o ciclo: combinar a régua por escrito, declarar o dono de cada parâmetro e responder pelo canal oficial. Guarde deste capítulo só uma coisa: todo protocolo nasce de um mapa — e mapa a gente desenha antes de andar.
 
 ## Referências
 

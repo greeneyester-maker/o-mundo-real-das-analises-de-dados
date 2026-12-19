@@ -2,7 +2,7 @@ import io
 import re
 import os
 
-TX = r"C:\Users\Note HP\OneDrive\Documents\Livros\03-O Mundo Real das Análises de Dados\livro-3\texto"
+TX = os.path.join(os.path.dirname(os.path.abspath(__file__)), "texto")
 ordem = ["00-prefacio.md", "01-capitulo-01.md", "02-capitulo-02.md", "03-capitulo-03.md",
          "04-capitulo-04.md", "05-capitulo-05.md", "06-capitulo-06.md", "07-capitulo-07.md",
          "08-capitulo-08.md", "09-capitulo-09.md", "10-capitulo-10.md", "11-capitulo-11.md",

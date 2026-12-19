@@ -28,7 +28,7 @@
 
 **Cobertura de estoque** — por quantos dias de venda o estoque atual dá conta. Métrica clássica de supply chain.
 
-**Competing on Analytics** — livro de Thomas Davenport sobre empresas que competem por analítica, não só por produto. A tese: vence quem transforma dado em decisão recurrente, não quem tem mais relatório.
+**Competing on Analytics** — livro de Thomas Davenport sobre empresas que competem por analítica, não só por produto. A tese: vence quem transforma dado em decisão recorrente, não quem tem mais relatório.
 
 **Contrato de dados** — o acordo escrito entre quem produz e quem consome um dado: colunas, formato, frequência de atualização, regra de qualidade e o que acontece quando falha. Transforma "confia em mim" em compromisso verificável.
 
@@ -72,7 +72,6 @@
 
 **Fonte única da verdade** — a prática de fazer todo mundo ler o mesmo número, do mesmo lugar, com a mesma regra. Não é um sistema: é um acordo que um sistema operacionaliza.
 
-**Single Source of Truth** — mesma coisa que Fonte Única da Verdade: um número, um lugar, uma regra, para todo mundo.
 
 **Fundamentals of Data Engineering** — livro de Joe Reis e Matt Housley sobre os fundamentos da engenharia de dados. A referência que sustenta o discurso de contratos de dados e camada semântica deste livro.
 
@@ -164,6 +163,5 @@
 
 **Urgência artificial** — o prazo que nasce do pânico de alguém, não da realidade do trabalho. Urgência artificial tratada como urgência real destrói prioridade, qualidade e saúde do time.
 
-**Escopo negociado** — o combinado explícito do que será entregue, até quando, e o que fica de fora. Escopo negociado protege as duas pontas: quem recebe e quem entrega.
 
 **Verdade absoluta** — o rótulo que cada área cola no próprio número quando não consegue justificá-lo. O sintoma mais caro dos bastidores.

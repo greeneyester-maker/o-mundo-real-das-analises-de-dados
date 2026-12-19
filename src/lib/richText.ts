@@ -146,8 +146,8 @@ export function parseRichText(
       parts.push({ kind: "text", value: text.slice(consumido, g.index) });
     }
     const display = g[0].replace(/\*$/, "");
-    const lookup = normalizeKey(display.replace(/\)$/, "")).replace(/s$/, "");
-    const entry = map.get(lookup) ?? map.get(normalizeKey(display)) ?? null;
+    const base = normalizeKey(display.replace(/\)$/, ""));
+    const entry = map.get(base) ?? map.get(base.replace(/s$/, "")) ?? null;
     parts.push({ kind: "term", value: display, entry });
     consumido = g.index + g[0].length;
   }

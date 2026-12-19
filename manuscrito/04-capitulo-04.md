@@ -12,7 +12,7 @@
 
 *Pergunta para você: Segundo a seção, o que os gestores exigiram no lugar do cockpit e o que essa exigência revela?*
 
-O Caso 3 começa numa sala de reunião semanal, daquelas que todo coordenador de BI conhece. O time tinha acabado de montar o Sales Cockpit: meta versus realizado, abertura, retenção, recuperação de clientes, expansão de mix, contratação de representantes e movimentação de cadeiras, tudo no mesmo lugar. A promessa era linda — um painel que acabaria com a planilha solta. A resposta dos gerentes comerciais foi um pedido seco: "manda em Excel".
+O Caso 3 começa numa sala de reunião semanal, daquelas que todo coordenador de BI conhece. O time tinha acabado de montar o Sales Cockpit: meta versus realizado, abertura, retenção, recuperação de clientes, expansão de mix, contratação de representantes e movimentação de cadeiras — as vagas e territórios comerciais —, tudo no mesmo lugar. A promessa era linda — um painel que acabaria com a planilha solta. A resposta dos gerentes comerciais foi um pedido seco: "manda em Excel".
 
 Ninguém discordou do painel por preguiça. Discordaram porque ele não respondia à pergunta que a reunião fazia: "por que o número do meu território não fecha com o do financeiro?". A ferramenta mostrava um número bonito, sem a trilha que permitisse conferir. E número sem trilha, para quem já foi queimado, é número suspeito.
 
@@ -37,7 +37,7 @@ Some as três e você tem o cenário clássico: quatro leituras do mesmo negóci
 | Sistema de origem | A transação registrada, no momento em que foi registrada | A correção que veio depois e o acordo que não entra no registro | Mede o fato, não a história |
 | Máquina | O padrão estatístico do período | A exceção que é a notícia | Mede tendência, não exceção |
 
-A tabela não serve para diminuir nenhuma das quatro. Serve para mostrar que a briga nunca é por mentira: é por recorte. Duas pessoas olhando o mesmo mês com régias diferentes vão encontrar números diferentes — e vão defender os dois como verdade.
+A tabela não serve para diminuir nenhuma das quatro. Serve para mostrar que a briga nunca é por mentira: é por recorte. Duas pessoas olhando o mesmo mês com réguas diferentes vão encontrar números diferentes — e vão defender os dois como verdade.
 
 ## As quatro verdades e a ótica de cada uma
 
@@ -45,7 +45,7 @@ A tabela não serve para diminuir nenhuma das quatro. Serve para mostrar que a b
 
 *Pergunta para você: Segundo a seção, por que o número comercial nunca bate com o do planejamento financeiro?*
 
-A divergência entre o comercial e o planejamento financeiro tem três causas estrutrais, e nenhuma delas é erro de cálculo. A primeira é a cadeira: abrir, remanejar ou cortar uma cadeira muda a base de vendas sem que uma única venda tenha acontecido, e o comercial sabe disso no dia anterior — o financeiro, não. A segunda é a política comercial: desconto, prazo, bonificação e mix se negociam na rua, longe da tela do financeiro. A terceira é o tempo: o comercial mede o movimento do período, o financeiro mede o resultado reconhecido, e os dois calendários não fecham no mesmo dia.
+A divergência entre o comercial e o planejamento financeiro tem três causas estruturais, e nenhuma delas é erro de cálculo. A primeira é a cadeira: abrir, remanejar ou cortar uma cadeira muda a base de vendas sem que uma única venda tenha acontecido, e o comercial sabe disso no dia anterior — o financeiro, não. A segunda é a política comercial: desconto, prazo, bonificação e mix se negociam na rua, longe da tela do financeiro. A terceira é o tempo: o comercial mede o movimento do período, o financeiro mede o resultado reconhecido, e os dois calendários não fecham no mesmo dia.
 
 Some a isso o fato de que o financeiro é a voz que o conselho aceita como verdade absoluta — e a guerra está montada. Não por má-fé, mas por medida: cada um mede o que controla. O comercial controla a cadeira e a negociação; o financeiro controla o reconhecimento e a provisão. Quem mede o que controla sempre terá razão contra quem mede outra coisa.
 
@@ -65,7 +65,7 @@ Uma fonte única da verdade serve o mesmo número às quatro áreas
 Definição de venda, cadeira e período certificadas na camada semântica
 Cada divergência tem causa declarada e dono responsável
 Reunião discute a decisão com a ressalva já conhecida
-Diferença estrutural sobe para quem podeconsertar — analista segue analista
+Diferença estrutural sobe para quem pode consertar — analista segue analista
 ```
 
 ## A fonte única da verdade não é um sistema, é um acordo
@@ -100,7 +100,7 @@ Vale o aviso: certificar definição não é gatekeeping. O comercial continua a
 
 **O COCKPIT DE QUATROCENTOS REPRESENTANTES**
 
-Em 2018, na Stanley Black & Decker, eu montava o Daily Sales e comecei a juntar as peças do que viraria o Sales Cockpit para mais de 400 representantes. A primeira versão foi um desastre elegante: Painel bonito, números bonitos, e cada gerente chegando na reunião com a sua própria planilha — porque nenhuma batia com a minha.
+Em 2018, na Stanley Black & Decker, eu montava o Daily Sales e comecei a juntar as peças do que viraria o Sales Cockpit para mais de 400 representantes. A primeira versão foi um desastre elegante: painel bonito, números bonitos, e cada gerente chegando na reunião com a sua própria planilha — porque nenhuma batia com a minha.
 
 Passei duas semanas fazendo o trabalho de cola. Exportava quatro visões, cruzava no Excel, somava, ajustava e mandava. Na semana seguinte, tudo diferente de novo. Até que eu parei de reconciliar número e comecei a reconciliar definição: o que conta como venda, quando a cadeira entra na base, como tratar cancelamento e devolução. Escrevi as cinco regras, levei ao gerente regional e ao financeiro na mesma mesa, e os dois assinaram.
 

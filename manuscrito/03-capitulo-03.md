@@ -16,7 +16,7 @@ O caso começa com uma ordem impossível de recusar. O VP pede, a três dias da 
 
 O verniz oficial é o que transforma um dado honestamente precário em um dado desonestamente confiante. Ninguém mentiu: as estimativas eram as melhores disponíveis. Mas ninguém avisou que eram estimativas — e a reunião, treinada para ler planilha bonita como sinônimo de verdade, tratou o número como verdade. Quando o número é questionado depois, não há como voltar atrás: o estrago na credibilidade já aconteceu, e ele gruda em quem entregou.
 
-A distinção que este capítulo defende é simples e poderosa: todo dado carrega um selo — ouro quando tem fonte sistêmica e definição certificada, prata quando vem de fonte confiável com ajuste declarado, bronze quando é estimativa manual. O bronze não é proibido: ele é permitido para direcionar, nunca para fechar. O que não pode é bronze entrar na reunião sem o selo, porque aí ele não é dado — é aposta com uniforme de truth.
+A distinção que este capítulo defende é simples e poderosa: todo dado carrega um selo — ouro quando tem fonte sistêmica e definição certificada, prata quando vem de fonte confiável com ajuste declarado, bronze quando é estimativa manual. O bronze não é proibido: ele é permitido para direcionar, nunca para fechar. O que não pode é bronze entrar na reunião sem o selo, porque aí ele não é dado — é aposta com uniforme de verdade.
 
 ## O mito do "e-mail enviado = alinhamento feito"
 
@@ -26,7 +26,7 @@ A distinção que este capítulo defende é simples e poderosa: todo dado carreg
 
 A prévia saiu. O analista consolidou o que conseguiu — incluindo os comentários comerciais, honradamente marcados como tais — e enviou por e-mail ao gerente, ao diretor e ao VP, com dois dias de antecedência. Na cabecinha do mensageiro, o e-mail funcionava como escudo: "está escrito, eu avisei". Falso. Nenhum dos três leu. Estavam na correria da própria preparação, e a prévia caiu numa pilha de mensagens não lidas — do jeito que toda prévia cautelosa cai.
 
-O mito do "e-mail enviado = alinhamento feito" é a versão corporativa do "deixa que eu dou um jeito". O enviou não cria ciência: cria registro. E registro, numa reunião com vinte pessoas, não tem voz — a fala de quem está na sala tem. O VP leu o número pela primeira vez no projetor, com o Presidente da Região ao lado, e reagiu como se a informação fosse inédita: "esse número está equivocado". E estava — como estimativa não declarada. Mas ninguém na sala sabia disso, porque ninguém tinha lido o aviso.
+O mito do "e-mail enviado = alinhamento feito" é a versão corporativa do "deixa que eu dou um jeito". O envio não cria ciência: cria registro. E registro, numa reunião com vinte pessoas, não tem voz — a fala de quem está na sala tem. O VP leu o número pela primeira vez no projetor, com o Presidente da Região ao lado, e reagiu como se a informação fosse inédita: "esse número está equivocado". E estava — como estimativa não declarada. Mas ninguém na sala sabia disso, porque ninguém tinha lido o aviso.
 
 O que protegeria o mensageiro não é o e-mail: é a confirmação. Pedir trinta segundos de cada nível — "consegue dar uma olhada antes da reunião?" — transforma registro em ciência. Sem confirmação de leitura, o cuidado do analista existe apenas no histórico de mensagens, que ninguém abre sob pressão. E a cobrança por não ter avisado vai pesar sobre quem avisou no canal errado, da forma errada, na hora errada.
 
@@ -56,7 +56,7 @@ O selo bronze é a estimativa manual, a projeção comercial, o número que exis
 
 | Selo | O que é | O que autoriza | O que nunca faz |
 |---|---|---|---|
-| Ouro | Fonte sistêmica, definição certificada | Fechar compromisso, assinar meta | Dispensar a licitação de origem |
+| Ouro | Fonte sistêmica, definição certificada | Fechar compromisso, assinar meta | Dispensar a validação de origem |
 | Prata | Fonte confiável com ajuste declarado | Direcionar com ressalva na ata | Entrar como se fosse ouro |
 | Bronze | Estimativa manual, projeção comercial | Dimensionar, dar ordem de grandeza | Fechar número ou culpar alguém |
 
