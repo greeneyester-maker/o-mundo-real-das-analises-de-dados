@@ -22,8 +22,8 @@ interface ChapterAudioEntry {
 
 const BASE = import.meta.env.BASE_URL;
 
-/** Enquanto os podcasts dos demais capítulos não ficam prontos, mantém o botão Podcast desativado. */
-const PODCAST_HABILITADO = false;
+/** Habilita a faixa Podcast nos capítulos que já possuem arquivo mapeado. */
+const PODCAST_HABILITADO = true;
 
 /**
  * Áudios de faixa única, fora dos capítulos: a capa (boas-vindas) e o
@@ -40,16 +40,46 @@ export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
     resumo: `${BASE}audios/livro03-resumo-prefacio.m4a`,
     podcast: `${BASE}audios/livro03-podcast-prefacio.m4a`,
   },
-  "capitulo-1": { resumo: `${BASE}audios/livro03-resumo-cap01.m4a` },
-  "capitulo-2": { resumo: `${BASE}audios/livro03-resumo-cap02.m4a` },
-  "capitulo-3": { resumo: `${BASE}audios/livro03-resumo-cap03.m4a` },
-  "capitulo-4": { resumo: `${BASE}audios/livro03-resumo-cap04.m4a` },
-  "capitulo-5": { resumo: `${BASE}audios/livro03-resumo-cap05.m4a` },
-  "capitulo-6": { resumo: `${BASE}audios/livro03-resumo-cap06.m4a` },
-  "capitulo-7": { resumo: `${BASE}audios/livro03-resumo-cap07.m4a` },
-  "capitulo-8": { resumo: `${BASE}audios/livro03-resumo-cap08.m4a` },
-  "capitulo-9": { resumo: `${BASE}audios/livro03-resumo-cap09.m4a` },
-  "capitulo-10": { resumo: `${BASE}audios/livro03-resumo-cap10.m4a` },
+  "capitulo-1": {
+    resumo: `${BASE}audios/livro03-resumo-cap01.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap01.m4a`,
+  },
+  "capitulo-2": {
+    resumo: `${BASE}audios/livro03-resumo-cap02.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap02.m4a`,
+  },
+  "capitulo-3": {
+    resumo: `${BASE}audios/livro03-resumo-cap03.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap03.m4a`,
+  },
+  "capitulo-4": {
+    resumo: `${BASE}audios/livro03-resumo-cap04.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap04.m4a`,
+  },
+  "capitulo-5": {
+    resumo: `${BASE}audios/livro03-resumo-cap05.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap05.m4a`,
+  },
+  "capitulo-6": {
+    resumo: `${BASE}audios/livro03-resumo-cap06.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap06.m4a`,
+  },
+  "capitulo-7": {
+    resumo: `${BASE}audios/livro03-resumo-cap07.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap07.m4a`,
+  },
+  "capitulo-8": {
+    resumo: `${BASE}audios/livro03-resumo-cap08.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap08.m4a`,
+  },
+  "capitulo-9": {
+    resumo: `${BASE}audios/livro03-resumo-cap09.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap09.m4a`,
+  },
+  "capitulo-10": {
+    resumo: `${BASE}audios/livro03-resumo-cap10.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-cap10.m4a`,
+  },
   "capitulo-11": { resumo: `${BASE}audios/livro03-resumo-cap11.m4a` },
 };
 
