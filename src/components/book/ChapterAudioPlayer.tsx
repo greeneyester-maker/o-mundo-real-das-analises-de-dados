@@ -20,26 +20,37 @@ interface ChapterAudioEntry {
  * Sem arquivo (ou falha de carregamento): aviso discreto no lugar dos controles.
  */
 
-const BASE = import.meta.env.BASE_URL; // reservado: caminhos dos áudios quando existirem (public/audios)
-void BASE;
+const BASE = import.meta.env.BASE_URL;
 
-// Livro 3: áudios ainda não produzidos. Sem entrada, a pílula do capítulo fica
-// desabilitada sozinha ("Áudio resumo em breve"). Quando o autor gravar, bastam
-// dois caminhos por capítulo, no padrão:
-//   prefacio:     audios/resumo_mundo_real_cap00_prefacio.m4a  + podcast_..._cap00_prefacio.m4a
-//   "capitulo-1": audios/resumo_mundo_real_cap01.m4a           + podcast_mundo_real_cap01.m4a
-//   ... ("capitulo-2".."capitulo-11" na mesma linha)
+/** Enquanto os podcasts dos demais capítulos não ficam prontos, mantém o botão Podcast desativado. */
+const PODCAST_HABILITADO = false;
+
 /**
  * Áudios de faixa única, fora dos capítulos: a capa (boas-vindas) e o
  * encerramento (seção "Aprenda Mais"). Usados pelo SimpleAudioPlayer.
  * String vazia = "Áudio em breve" (o componente já cuida do fallback).
  */
 export const EXTRA_AUDIO: Record<"capa" | "encerramento", string> = {
-  capa: "",
-  encerramento: "",
+  capa: `${BASE}audios/capa_boas_vindas.m4a`,
+  encerramento: `${BASE}audios/encerramento.m4a`,
 };
 
-export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {};
+export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
+  prefacio: {
+    resumo: `${BASE}audios/livro03-resumo-prefacio.m4a`,
+    podcast: `${BASE}audios/livro03-podcast-prefacio.m4a`,
+  },
+  "capitulo-1": { resumo: `${BASE}audios/livro03-resumo-cap01.m4a` },
+  "capitulo-2": { resumo: `${BASE}audios/livro03-resumo-cap02.m4a` },
+  "capitulo-3": { resumo: `${BASE}audios/livro03-resumo-cap03.m4a` },
+  "capitulo-4": { resumo: `${BASE}audios/livro03-resumo-cap04.m4a` },
+  "capitulo-5": { resumo: `${BASE}audios/livro03-resumo-cap05.m4a` },
+  "capitulo-6": { resumo: `${BASE}audios/livro03-resumo-cap06.m4a` },
+  "capitulo-7": { resumo: `${BASE}audios/livro03-resumo-cap07.m4a` },
+  "capitulo-8": { resumo: `${BASE}audios/livro03-resumo-cap08.m4a` },
+  "capitulo-9": { resumo: `${BASE}audios/livro03-resumo-cap09.m4a` },
+  "capitulo-10": { resumo: `${BASE}audios/livro03-resumo-cap10.m4a` },
+};
 
 /** Legenda de apoio exibida abaixo do seletor de faixas. */
 const SUBTITULO: Record<Faixa, string> = {
@@ -123,7 +134,7 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
     setFalhaEm(queFalhou);
     if (queFalhou === "podcast" && entry?.resumo) {
       setFaixa("resumo");
-    } else if (queFalhou === "resumo" && entry?.podcast) {
+    } else if (queFalhou === "resumo" && PODCAST_HABILITADO && entry?.podcast) {
       setFaixa("podcast");
     }
   }, [entry?.resumo, entry?.podcast]);
@@ -162,7 +173,7 @@ export function ChapterAudioPlayer({ chapterId }: ChapterAudioPlayerProps) {
     [duration],
   );
 
-  const podcastIndisponivel = !entry?.podcast || falhaEm === "podcast";
+  const podcastIndisponivel = !PODCAST_HABILITADO || !entry?.podcast || falhaEm === "podcast";
   const resumoIndisponivel = !entry?.resumo || falhaEm === "resumo";
 
   // só esconde o player quando NENHUMA das duas faixas está disponível.
