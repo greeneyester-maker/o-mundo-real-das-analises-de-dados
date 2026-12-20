@@ -50,6 +50,7 @@ export const CHAPTER_AUDIO: Record<string, ChapterAudioEntry> = {
   "capitulo-8": { resumo: `${BASE}audios/livro03-resumo-cap08.m4a` },
   "capitulo-9": { resumo: `${BASE}audios/livro03-resumo-cap09.m4a` },
   "capitulo-10": { resumo: `${BASE}audios/livro03-resumo-cap10.m4a` },
+  "capitulo-11": { resumo: `${BASE}audios/livro03-resumo-cap11.m4a` },
 };
 
 /** Legenda de apoio exibida abaixo do seletor de faixas. */
