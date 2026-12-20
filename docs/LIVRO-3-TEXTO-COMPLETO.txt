@@ -2,7 +2,7 @@ LIVRO 3 — O MUNDO REAL DAS ANÁLISES DE DADOS
 Desmistificando o que acontece nos bastidores das empresas
 Autor: José Cabral · São Paulo, 2026
 
-Exportado em 19/12/2026 a partir de livro-3/texto/ (fonte do site-livro-3).
+Exportado em 20/12/2026 a partir de livro-3/texto/ (fonte do site-livro-3).
 Estrutura: prefácio + 11 capítulos + Capítulo Final (Aprenda Mais) + Glossário (81 termos) + Sobre o Autor.
 Total aproximado: 35387 palavras.
 
