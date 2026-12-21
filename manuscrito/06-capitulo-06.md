@@ -1,8 +1,8 @@
 # Capítulo 6 — Com Quem Fica o Dado?
 
-**Centralização engasga no gargalo; descentralização solta multiplica o caos. A saída não é escolher um lado: é nomear quem responde por cada número.**
+**Centralizar tudo cria fila e gargalo; liberar tudo sem regra multiplica planilhas paralelas. A saída está em nomear quem responde por cada número.**
 
-**OBJETIVO:** dissecar o dilema entre BI centralizado e self-service sem regra, mostrar o que a abordagem de domínios (Data Mesh) resolve de verdade — e o que ela não resolve — e separar, sem briga, os três papéis que faltavam: quem aprova a definição, quem zela pela qualidade e quem constrói a entrega.
+**OBJETIVO:** destrinchar o impasse entre BI centralizado e self-service sem regra, mostrar o que a abordagem de domínios (Data Mesh) resolve na prática — e o que ela não resolve — e separar com clareza três papéis essenciais: quem aprova a definição, quem cuida da qualidade e quem constrói a entrega.
 
 ---
 
@@ -10,13 +10,13 @@
 
 ### O que o time de BI centralizado promete e o que ele entrega quando a empresa cresce?
 
-*Pergunta para você: Segundo a seção, o que o BI centralizado promete e o que ele entrega quando a empresa cresce?*
+*Pergunta para você: Segundo a seção, o que o BI centralizado promete e o que acontece com ele quando a empresa cresce?*
 
-A conversa se repete em toda empresa que cresce. O diretor comercial bate na mesa do BI e pergunta por que uma simples quebra por região leva três semanas de fila; na semana seguinte, o analista dele sobe uma planilha própria, e a empresa descobre na reunião de resultado que existem dois números para o mesmo mês. O BI centralizado nasce com uma promessa justa: um time só, um modelo só, um número só. E cumpre bem essa promessa enquanto a empresa cabe na fila. A partir do momento em que vinte áreas pedem quarenta recortes diferentes, o gargalo aparece — e ele não é técnico, é de capacidade: tudo passa pelo mesmo funil, e o funil tem horário de gente.
+Essa cena se repete em quase toda empresa que cresce rápido. O diretor comercial entra na sala do BI irritado porque uma simples abertura por região está parada há três semanas na fila. Na semana seguinte, cansado de esperar, o analista dele monta uma planilha por conta própria — e na reunião de resultado a diretoria descobre que existem dois faturamentos diferentes para o mesmo mês. O BI centralizado nasce com uma ótima intenção: um único time, um único modelo e um único número oficial. Isso funciona muito bem enquanto a empresa é pequena e cabe na fila. Quando vinte áreas começam a pedir quarenta recortes ao mesmo tempo, o gargalo estoura — não por falta de competência técnica, mas porque o funil tem limite humano.
 
-Do outro lado, o self-service BI solto cumpre a promessa oposta: ninguém espera ninguém. Cada área monta a sua análise, e a empresa descobre, meses depois, que tem trinta números diferentes para a mesma venda. O sintoma desse estágio tem nome e endereço: Shadow BI — o conjunto de planilhas e bases paralelas que as áreas mantêm silenciosamente porque não confiam no relatório oficial.
+Quando o cansaço da fila bate, a empresa costuma pular para o outro extremo: o self-service BI completamente solto. A promessa agora é velocidade total — ninguém mais espera ninguém. Cada área constrói suas próprias visões e, poucos meses depois, a empresa descobre que circulam trinta números diferentes para a mesma venda. Esse fenômeno tem nome conhecido nos bastidores: Shadow BI, o conjunto de planilhas e bases paralelas que as equipes mantêm por fora porque o relatório oficial demora demais ou não inspira confiança.
 
-O que pouca gente enxerga é que os dois extremos são o mesmo problema com sinal trocado. O centralizado concentra a confiança em um time que não escala; o solto distribui a confiança em quinhentas planilhas que não conversam. Em nenhum dos dois existe alguém nomeado para responder pelo número — e é exatamente essa ausência, não a ferramenta, que produz a guerra.
+Olhando de perto, os dois extremos sofrem da mesma doença. No modelo centralizado demais, um único time tenta responder por tudo e não dá conta de escalar. No modelo solto demais, a responsabilidade se dilui em centenas de arquivos que não conversam entre si. Nos dois casos, falta alguém claramente nomeado no negócio para responder por cada indicador — e é essa lacuna, muito mais do que a ferramenta escolhida, que alimenta a confusão.
 
 | Estágio | O que promete | O que entrega | Quem responde pelo número |
 |---|---|---|---|
@@ -24,31 +24,33 @@ O que pouca gente enxerga é que os dois extremos são o mesmo problema com sina
 | Self-service solto | Velocidade para cada área | Trinta números da mesma venda | Ninguém |
 | Domínios federados | Velocidade com definição comum | Dono por domínio, padrão comum | O dono do domínio, por área |
 
-A tabela ajuda a enterrar uma discussão estéril: a escolha nunca é entre centralizar e federar. É entre ter alguém respondendo pelo número ou continuar discutindo qual dos vários é o certo.
+Essa comparação ajuda a encerrar um debate que consome meses em muitas empresas: o foco real nunca foi escolher entre centralizar ou descentralizar, mas garantir que exista uma pessoa responsável por cada número importante.
 
 ## O que a abordagem de domínios resolve — e o que não resolve
 
 ### O que a abordagem de domínios resolve, e qual problema ela deixa de fora?
 
-*Pergunta para você: Segundo a seção, o que a abordagem de domínios resolve e o que ela deixa de fora?*
+*Pergunta para você: Segundo a seção, quais são os três avanços reais da abordagem de domínios e os três problemas que ela não resolve sozinha?*
 
-A abordagem de domínios trata cada área como dona do seu pedaço de dado, servindo esse dado como produto para o resto da empresa, conectados por um padrão comum. Resolve três coisas de verdade. A primeira é a escala: quem conhece a venda define a venda, sem esperar o funil. A segunda é a responsabilidade: cada domínio tem um dono que responde pela qualidade do que publica. A terceira é a interoperabilidade: o padrão comum permite que os domínios se encaixem sem que ninguém vire cola humana entre eles.
+A ideia por trás da abordagem de domínios (popularizada como Data Mesh) é direta: cada área passa a cuidar do seu próprio pedaço de informação e a entregá-lo como um produto confiável para o restante da empresa, seguindo um padrão comum. Quando bem aplicada, ela resolve três dores reais. Primeiro, destrava a **escala**: quem vive vendas no dia a dia ajuda a definir as regras de vendas sem ficar preso meses no funil central. Segundo, traz **responsabilidade**: cada domínio tem um dono claro que responde pela qualidade do que publica. Terceiro, facilita a **integração**: com regras padronizadas, os dados de áreas diferentes se encaixam sem exigir um analista remendando planilhas toda semana.
 
-O que ela não resolve é mais importante de saber. Não resolve a falta de liderança: domínio sem patrocínio da diretoria vira silo com nome bonito. Não resolve a qualidade por decreto: publicar não é certificar, e o primeiro mês de qualquer domínio é uma fila de número questionado. E não resolve a cultura: time que decide no achismo continua decidindo no achismo, agora com dashboard novo.
+Tão importante quanto saber o que ela resolve é entender o que ela não conserta sozinha. Ela não substitui patrocínio da liderança — sem apoio real de cima, cada domínio vira só um silo antigo com nome moderno. Também não garante qualidade da noite para o dia: publicar uma tabela é rápido, mas validar e ganhar confiança leva tempo. E muito menos muda a cultura sozinha: uma diretoria acostumada a decidir no achismo continua decidindo no achismo, só que agora olhando para um painel mais bonito.
 
-> Armadilha dos Bastidores — comprar a arquitetura antes de nomear os donos. Domínio sem dono nomeado é apenas uma nova forma de planilha paralela, com reunião semanal e nome em inglês.
+> Armadilha dos Bastidores — comprar arquitetura cara antes de nomear os donos. Domínio sem responsável declarado vira só planilha paralela com nome em inglês.
 
-A lição prática é de sequência: primeiro os papéis, depois o padrão, por último a plataforma. Empresa que inverte essa ordem ganha uma arquitetura bonita alimentando números de ninguém — e o desperdício mais caro de todos, que é o de governar o caos com elegância.
+A ordem de implantação faz toda a diferença: primeiro defina os papéis, depois combine os padrões e só por último escolha a plataforma. Quem inverte essa sequência acaba pagando caro por uma estrutura sofisticada que continua entregando números sem dono.
 
 ## Os três papéis: quem aprova, quem zela e quem constrói
 
 ### Qual é a diferença entre quem aprova a definição, quem zela pela qualidade e quem constrói a entrega?
 
-*Pergunta para você: Segundo a seção, qual é a diferença entre os três papéis do dado e o que cada um responde?*
+*Pergunta para você: Segundo a seção, qual é a responsabilidade de cada um dos três papéis — Dono do dado, Guardião do dado e Construtor?*
 
-A confusão de papéis é a raiz de boa parte do "jogo de empurra" dos capítulos anteriores. O dono do dado é a pessoa do negócio: aprova a definição, responde pela qualidade e decide a exceção. Não é o BI, não é a TI — é quem usa o número no dia a dia e assina o que ele significa. O guardião do dado zela pela qualidade no operacional: testa, documenta, corrige e devolve o dado quebrado para o dono decidir.
+Grande parte do jogo de empurra que vimos nos capítulos anteriores nasce de misturar três funções que têm naturezas completamente diferentes.
 
-O construtor é o time de dados e engenharia: modela, publica, mantém a linhagem e garante que o acordo escrito vire entrega. São três naturezas diferentes de trabalho, e confundi-las tem consequência medível: quando o BI aprova definição, ele aprova o que é fácil de construir; quando o negócio constrói, ele constrói o que já acreditava.
+O **Dono do dado** sempre mora na área de negócio. É quem usa o indicador no dia a dia, aprova a definição oficial, responde pela qualidade final e decide o que fazer diante de uma exceção. Esse papel não pertence ao BI nem à TI. O **Guardião do dado** cuida da rotina operacional daquela informação: testa as cargas, documenta mudanças, corrige desvios do dia a dia e aciona o dono sempre que uma regra precisa ser revista. Já o **Construtor** é o time de dados e engenharia: modela as tabelas, garante a publicação, mantém a linhagem de dados e transforma o combinado de negócio em entrega confiável.
+
+Misturar esses papéis sempre dá ruim. Quando o time de BI assume o papel de aprovar regras de negócio, tende a escolher o que é mais fácil de programar. Quando o negócio tenta construir a arquitetura sozinho, tende a montar algo que apenas confirma o que já acreditava.
 
 | Papel | De onde vem | O que responde | O que não faz |
 |---|---|---|---|
@@ -56,7 +58,7 @@ O construtor é o time de dados e engenharia: modela, publica, mantém a linhage
 | Guardião do dado | Operação do domínio | Teste, documentação e correção | Aprovar definição ou decidir exceção |
 | Construtor | Dados e engenharia | Modelo, entrega e linhagem | Assinar o que o número significa |
 
-A beleza da separação é que ela tira o analista do meio de uma cobrança que não é dele. Quando a definição está assinada e a entrega tem linhagem, a pergunta da reunião deixa de ser "esse número está certo?" e passa a ser "aprovamos a definição ou não?" — e aí a resposta tem dono, prazo e ata.
+Quando essa divisão fica clara, o peso indevido sai das costas do analista. Se surgir dúvida na reunião, a discussão deixa de ser "por que o seu painel está errado?" e passa a ser "essa definição aprovada ainda reflete o negócio?" — uma conversa com dono, registro e encaminhamento claro.
 
 ```figura
 file: Livro03-cap06.jpeg
@@ -70,13 +72,13 @@ question: Na sua empresa, quem assina a definição de uma métrica crítica hoj
 
 ### Quais são os três critérios que decidem o que deve ser federado e o que fica no centro?
 
-*Pergunta para você: Segundo a seção, quais são os três critérios que decidem o que federar e o que manter no centro?*
+*Pergunta para você: Segundo a seção, quais são os três critérios práticos para decidir o que fica no centro e o que vai para os domínios?*
 
-Federar tudo é receita de nova bagunça: trinta domínios publicando trinta definições da mesma venda. O teste tem três critérios. O primeiro é a cadência de mudança: o que muda toda semana, por decisão da área, pertence ao domínio; o que muda uma vez por ano, por política corporativa, pertence ao centro. O segundo é a criticalidade: o que alimenta decisão de conselho e fechamento de resultado pede centro, com auditoria; o que alimenta a operação do dia pede domínio, com velocidade.
+Descentralizar tudo de uma vez só cria uma bagunça nova, com dezenas de áreas publicando visões conflitantes da mesma venda. Para acertar o equilíbrio, vale passar cada base por três critérios simples. O primeiro é a **frequência de mudança**: o que muda toda semana por ajuste da operação funciona melhor perto do domínio; o que muda uma vez por ano por regra corporativa deve ficar no centro. O segundo é a **criticidade**: números que vão para o conselho, fechamento contábil ou auditoria pedem controle central; acompanhamentos táticos do dia a dia ganham agilidade no domínio.
 
-O terceiro é a reutilização: o que todas as áreas leem igual — cliente, produto, período — precisa de uma definição única e soberana, ou a empresa volta a ter trinta números. Os três critérios, juntos, desenham um mapa simples: poucos ativos no centro, muitos ativos nos domínios, e uma lista escrita de quem é dono de cada um.
+O terceiro critério é a **reutilização**: cadastros que a empresa inteira precisa ler igual — como cliente, produto e calendário fiscal — exigem uma definição única no centro, senão nenhuma área consegue cruzar informações depois. Juntando os três filtros, o desenho fica limpo: poucos ativos críticos sob controle central, vários ativos ágeis nos domínios e uma lista clara dizendo quem responde por cada um.
 
-O que sobra fora do mapa é o que mais atrapalha: o ativo que ninguém federou e ninguém centralizou, porque todo mundo achou que era de outro. Esses órfãos de responsabilidade são a versão silenciosa do gargalo — não travam a fila, apenas garantem que ninguém consiga consertar o problema quando ele aparecer.
+Fique atento também ao que costuma sobrar fora desse mapa: os dados "órfãos", que ninguém centralizou nem assumiu no domínio porque cada área achava que era responsabilidade da outra. Eles passam despercebidos na rotina normal, mas viram dor de cabeça garantida no primeiro fechamento em que quebram.
 
 ```fluxo: Antes e depois dos papéis nomeados
 
@@ -99,60 +101,58 @@ Discussão muda de "qual número" para "qual definição"
 
 ### O que separa a governança que acelera da governança que engessa?
 
-*Pergunta para você: Segundo a seção, o que separa a governança que acelera da governança que engessa?*
+*Pergunta para você: Segundo a seção, quais são as três marcas da governança que trava a empresa em contraste com a governança que acelera?*
 
-Governança de dados é o conjunto de regras, papéis e rotinas que garante que o dado certo chega à pessoa certa, na hora certa, com qualidade conhecida. Não é burocracia: é o que impede que cada reunião reinvente o número. A versão que engessa tem três marcas — exigência sem dono, aprovação sem prazo e regra criada para evitar erro em vez de permitir decisão.
+Muita gente ouve falar em governança de dados e já imagina formulários intermináveis e comitês lentos. Na verdade, governança é simplesmente o conjunto de regras, papéis e rotinas que garante que a informação certa chegue a quem precisa, na hora certa e com qualidade conhecida. O modelo que trava a operação tem sempre três defeitos: exigência sem dono claro, fila de aprovação sem prazo de resposta e regra inventada para evitar riscos imaginários em vez de facilitar decisões reais.
 
-A versão que acelera tem três marcas opostas. Toda regra tem um dono nomeado, que responde por ela e pode mudá-la. Toda exigência tem um prazo de resposta, medido como qualquer outro serviço. E toda regra nasce de um problema real ocorrido, não de um risco imaginado — regra sem histórico de incidente é controle de fantasma, e o time aprende a driblá-la em uma semana.
+A governança que destrava o negócio faz exatamente o contrário. Toda regra tem um responsável nomeado que responde por ela e pode ajustá-la quando necessário. Todo pedido de validação tem prazo combinado, tratado como um acordo de serviço real. E cada controle nasce de um problema concreto que já aconteceu — porque burocracia criada para combater fantasmas faz o time procurar atalhos na primeira semana.
 
-O teste final é a linhagem de dados: qualquer número da tela, em poucos cliques, precisa responder de onde veio e quais transformações ele sofreu. Sistema que não sustenta esse teste empurra o custo de volta para o analista, que volta a ser cola humana — agora com uma arquitetura inteira para justificar a cola.
+O teste prático de que a governança funciona está na linhagem de dados: diante de qualquer indicador na tela, você deveria conseguir rastrear em poucos cliques de onde ele veio e por quais cálculos passou. Se ninguém consegue fazer esse caminho rápido, o custo volta direto para o colo do analista — que acaba remendando planilhas de novo, agora no meio de uma arquitetura cheia de nomes bonitos.
 
 ## Da Minha Trajetória
 
 **O DIA EM QUE EU ASSINEI A DEFINIÇÃO DE VENDA**
 
-Em 2019, na Stanley Black & Decker, eu era o coordenador que segurava o funil. Todo painel, todo recorte, toda área passava por mim e por dois analistas — e a fila só crescia. Quando o time comercial criou a própria base paralela para não esperar, meu primeiro instinto foi proibir. Meu gerente fez a pergunta que mudou o jogo: "você quer que eles esperem três semanas, ou quer que a definição seja sua?".
+Em 2019, na Stanley Black & Decker, eu era o coordenador que segurava o funil central. Todo painel e todo recorte passavam por mim e por dois analistas, e a fila só crescia. Quando o time comercial montou uma base paralela para não esperar, meu primeiro impulso foi tentar barrar. Meu gerente fez a pergunta que virou a chave: "você prefere que eles esperem três semanas na fila ou prefere que eles publiquem usando a definição que você validou?".
 
-Montamos então o acordo: o comercial publicaria o movimento de carteira com a definição que eu assinava, e eu manteria a linhagem até o número do centro. O guardião do lado deles testava antes de publicar. Em seis meses, a base paralela tinha sido absorvida — não por obrigação, mas porque o número deles passou a responder igual ao do centro.
+Montamos um combinado simples: o comercial passaria a atualizar a visão de carteira usando a regra que validamos juntos, com um guardião do lado deles conferindo antes de publicar, enquanto meu time garantia a linhagem até o fechamento oficial. Em seis meses, a planilha paralela sumiu sozinha porque o número deles finalmente fechava com o do centro. Governança de verdade não é um muro em volta da fila — é o acordo que permite à empresa andar mais rápido sem perder o rumo.
 
-A lição que carrego: governança não é muro ao redor do funil — é a assinatura que permite ao outro publicar sem esperar por mim. Quem segura a caneta da definição escolhe se é gargalo ou é ponte.
-
-**Conexão com o capítulo:** com quem fica o dado não se decide por arquitetura — decide-se por nome, e o nome é sempre pessoa do negócio.
+**Conexão com o capítulo:** a resposta para "com quem fica o dado" nunca é um software; é o nome de quem assina a definição no negócio.
 
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Inventariadora de ativos:** cole a lista de relatórios e planilhas que circulam; ela devolve o mapa de ativos com candidatos a centro, candidatos a domínio e os órfãos de responsabilidade.
-- **Redatora de papel:** descreva a área e o dado; ela devolve a minuta do que o dono aprova, o que o guardião testa e o que o construtor entrega. Você só ajusta os nomes.
-- **Testadora de regra:** submeta uma regra de governança; ela aponta onde há exigência sem dono, aprovação sem prazo e regra sem incidente que a justifique.
-- **Limite crítico:** nomear dono é ato de autoridade, não de texto. A máquina organiza o mapa; quem assina é quem responde pelo número no negócio.
+- **Mapa de ativos:** cole a lista de relatórios e planilhas da empresa para sugerir o que deve ficar no centro, o que vai para os domínios e o que está sem dono.
+- **Minuta de papéis:** descreva uma área e seus dados principais para gerar o rascunho de responsabilidades de Dono, Guardião e Construtor.
+- **Auditoria de regras:** submeta normas internas de governança para identificar exigências sem dono ou aprovações sem prazo definido.
+- **Limite crítico:** a IA organiza o inventário, mas nomear quem responde por cada número é decisão política e de liderança.
 
 ## Na prática — o que fazer na segunda-feira
 
 **Checklist de ação:**
 
-Liste os cinco ativos de dado mais discutidos na sua empresa e marque quem responde por cada um
+Liste os cinco indicadores mais discutidos na empresa e anote quem realmente responde por cada um
 
-Identifique o ativo que ninguém federou e ninguém centralizou — provavelmente é o que mais quebra
+Identifique uma base "órfã" que ninguém assumiu — quase sempre é ali que nascem as surpresas
 
-Escreva em três linhas a diferença entre quem aprova, quem zela e quem constrói na sua área
+Resuma em três linhas quem aprova, quem zela e quem constrói os dados da sua área
 
-Escolha uma regra de governança e verifique se ela tem dono, prazo e incidente que a justifique
+Revise uma regra de governança atual para checar se ela tem dono, prazo e motivo real
 
-Pegue um número qualquer da tela e tente chegar na origem em três cliques — se não conseguir, temos trabalho
+Escolha um número da tela principal e veja quantos cliques leva para chegar à origem dele
 
 ## Como responderia?
 
-*Pergunta para você: O que o BI centralizado promete e o que ele entrega quando a empresa cresce? (na seção "O gargalo central e o caos solto")*
+*Pergunta para você: O que o BI centralizado promete e o que acontece com ele quando a empresa cresce? (na seção "O gargalo central e o caos solto")*
 
-*Pergunta para você: O que a abordagem de domínios resolve e o que ela deixa de fora? (na seção "O que a abordagem de domínios resolve — e o que não resolve")*
+*Pergunta para você: Quais são os três avanços reais da abordagem de domínios e os três problemas que ela não resolve sozinha? (na seção "O que a abordagem de domínios resolve — e o que não resolve")*
 
-*Pergunta para você: Qual é a diferença entre os três papéis do dado e o que cada um responde? (na seção "Os três papéis: quem aprova, quem zela e quem constrói")*
+*Pergunta para você: Qual é a responsabilidade de cada um dos três papéis — Dono do dado, Guardião do dado e Construtor? (na seção "Os três papéis: quem aprova, quem zela e quem constrói")*
 
-*Pergunta para você: Quais são os três critérios que decidem o que federar e o que manter no centro? (na seção "O teste do domínio: o que federar e o que manter no centro")*
+*Pergunta para você: Quais são os três critérios práticos para decidir o que fica no centro e o que vai para os domínios? (na seção "O teste do domínio: o que federar e o que manter no centro")*
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 7 sai do organograma e vai para a tradução. Quando o BI é a ponte entre Vendas, Finanças, Supply Chain, Marketing e TI, o que está em jogo não é ferramenta: é sobrevivência cultural. Você vai ver por que comprar a ferramenta mais cara não cria cultura orientada a dados, o que fazer quando a liderança decide no achismo com o painel aberto, e como dar más notícias sem virar o próximo bode da reunião. Guarde deste capítulo uma só coisa: a pergunta "com quem fica o dado?" só tem resposta quando a resposta é um nome — e nome é gente, não arquitetura.
+No Capítulo 7, saímos da estrutura organizacional e entramos no dia a dia das relações entre áreas: o papel do BI como ponte e tradutor universal entre Vendas, Finanças, Supply Chain, Marketing e TI. Você vai ver por que comprar ferramentas caras não cria cultura orientada a dados, como agir quando a liderança decide no achismo com o painel aberto e como dar más notícias sem virar o alvo da sala.
 
 ## Referências
 

@@ -1,24 +1,26 @@
 # Capítulo 10 — Gestão de Prazos, Entregas e o Manual do Excelente Analista
 
-**Demanda recorrente e projeto estratégico na mesma fila: como negociar escopo sem criar atrito.**
+**Demanda recorrente e projeto estratégico disputando a mesma semana: como negociar escopo sem criar atrito.**
 
-**OBJETIVO:** separar o trabalho que sustenta a operação do trabalho que muda a operação, instalar a negociação de escopo como hábito (e não como conflito) e destilar os comportamentos invisíveis que separam o analista que entrega do analista que se destaca.
+**Objetivo:** separar o trabalho que mantém a empresa girando do trabalho que faz a empresa evoluir, transformar a negociação de escopo em hábito leve — e não em briga — e destilar os comportamentos discretos que diferenciam quem apenas entrega de quem realmente se destaca.
 
 ---
 
 ## As duas filas: o recorrente e o estratégico
 
-### O que distingue a demanda recorrente do projeto estratégico, e por que misturá-los é o erro mais comum?
+### Qual é a diferença entre demanda recorrente e projeto estratégico, e por que misturar os dois gera tanto desgaste?
 
-*Pergunta para você: Segundo a seção, o que distingue a demanda recorrente do projeto estratégico e por que misturá-los é o erro mais comum?*
+*Pergunta para você: Segundo a seção, qual é a diferença entre demanda recorrente e projeto estratégico e por que misturar os dois gera tanto desgaste?*
 
-Sexta-feira, 17h30. O analista passou a semana inteira fechando relatórios semanais, respondendo ajustes urgentes e salvando três apresentações da diretoria. Quando finalmente fecha o último arquivo, chega a pergunta do gestor: "e aquele projeto de automação do trimestre, andou?". Toda área de dados tem dois tipos de trabalho, e confundi-los é a origem de boa parte do sofrimento do time. O recorrente é o que mantém a operação viva: fechamento, consolidado semanal, painel de acompanhamento, relatório para a diretoria. Ele tem data fixa, formato conhecido e público cativo. O estratégico é o que muda a operação: novo modelo, nova fonte, automação de um processo manual, camada semântica. Ele tem escopo variável, prazo negociável e resultado incerto.
+Sexta-feira, cinco e meia da tarde. Você passou a semana inteira fechando relatórios semanais, atendendo pedidos urgentes de última hora e salvando três apresentações da diretoria. Quando finalmente respira fundo e fecha a última planilha, pipoca uma mensagem do seu gestor: "e aquele projeto de automação do trimestre, conseguiu avançar?". Se essa cena deu um aperto no estômago, bem-vindo ao dia a dia real das áreas de dados.
 
-O erro mais comum é tratar os dois na mesma régua. O recorrente cobrado como estratégico vira projeto: o time passa duas semanas estudando o que deveria entregar em duas horas. O estratégico tratado como recorrente vira entrega pela metade: a automação nasce torta porque tinha que sair "para ontem", e alguém a desfaz no trimestre seguinte.
+Quase todo sofrimento de prazo nasce de misturar dois tipos de trabalho que funcionam com lógicas opostas. A primeira fila é a recorrente, aquela que mantém a operação respirando: fechamento mensal, consolidado semanal, painel de acompanhamento, rotina da diretoria. Ela tem calendário fixo, formato conhecido e gente esperando na porta no horário combinado. A segunda fila é a estratégica, aquela que muda o patamar da operação: criar uma base nova, automatizar um processo manual, construir uma camada semântica, desenhar um modelo novo. Aqui, o escopo pede conversa, o prazo precisa ser negociado e o resultado exige testes.
 
-A régua correta é simples. O recorrente tem hora marcada e não negocia data: negocia escopo, e o escopo negociado diz exatamente o que entra e o que fica de fora. O estratégico tem escopo negociado e não negocia prazo: negocia ambição, e a ambição cabe no tempo que a organização garante. Quem inverte essas duas alavancas troca o que é fixo pelo que é variável — e produz o pior dos mundos: atraso no certo e insatisfação no novo.
+Quando você coloca as duas filas na mesma régua, tudo desanda. Tratar uma demanda recorrente como se fosse um grande projeto faz o time gastar duas semanas sofisticando algo que precisava estar pronto em duas horas. Tratar um projeto estratégico com a pressa do recorrente produz o efeito inverso: a automação sai remendada "para ontem", quebra no mês seguinte e alguém precisa jogar tudo fora no trimestre depois.
 
-O teste de diagnóstico leva um minuto. Pegue a sua última semana e some o tempo por tipo de trabalho. Se o recorrente passa de setenta por cento, você não tem um problema de produtividade: tem um problema de automação. Se o estratégico passa de cinquenta por cento, você não tem um problema de prioridade: tem um problema de operação, e a operação vai cobrar a conta no próximo fechamento. O equilíbrio saudável não é cinquenta e cinquenta — é o recorrente pequeno, previsível e cada vez mais automático, para que o estratégico tenha gente e cabeça.
+A lógica certa é bem mais limpa. No trabalho recorrente, a data é sagrada e o que se negocia é o recorte — o escopo negociado deixa claro o que entra na entrega daquela semana e o que fica de fora. No trabalho estratégico, o escopo combinado é o que protege a qualidade, e o que se ajusta é o prazo ou o tamanho da ambição de cada fase. Inverter essas peças gera o pior dos dois mundos: atraso no básico que todo mundo espera e entrega rasa no projeto que deveria fazer diferença.
+
+Quer um diagnóstico honesto em um minuto? Olhe para a sua última semana e divida suas horas entre as duas filas. Se o recorrente consumiu mais de setenta por cento do seu tempo, o seu problema dificilmente é falta de esforço: é falta de automação. Se o estratégico tomou mais de cinquenta por cento enquanto os fechamentos vivem atrasando, a operação está descoberta e vai cobrar a conta logo ali na frente. O ponto saudável não é dividir meio a meio — é deixar o recorrente cada vez mais enxuto, previsível e automatizado, justamente para liberar cabeça e fôlego para o estratégico.
 
 | | Recorrente | Estratégico |
 |---|---|---|
@@ -38,47 +40,47 @@ question: Que percentual da sua última semana foi consumido por trabalho recorr
 
 ## Negociar escopo sem criar atrito
 
-### Como negociar escopo sem que a negociação pareça resistência?
+### Como negociar escopo sem parecer resistente ou difícil de lidar?
 
-*Pergunta para você: Segundo a seção, como negociar escopo sem que a negociação pareça resistência?*
+*Pergunta para você: Segundo a seção, como negociar escopo sem parecer resistente ou difícil de lidar?*
 
-Negociar escopo tem má fama porque muita gente negocia atrasando em vez de negociar troca. A negociação que funciona começa pelo briefing de 3 perguntas — qual decisão o número apoia, com que recorte, até quando — e termina com uma proposta de troca, não com um não.
+Muita gente evita negociar escopo com medo de parecer preguiçosa ou pouco colaborativa. Só que a má fama da negociação costuma vir de um erro simples: tentar negociar atrasando a entrega em vez de propor uma troca honesta desde o começo. A boa negociação começa ainda no briefing de 3 perguntas — qual decisão o número vai apoiar, qual recorte faz sentido e para quando precisa estar pronto — e termina com uma escolha clara na mão de quem pediu, nunca com uma porta fechada na cara.
 
-A forma da proposta é sempre a mesma: "consigo X até a data que você precisa; consigo X e Y se a data mudar para tal". Duas opções, ambas viáveis, ambas com data. Quem pede escolhe — e qualquer escolha foi dele. É o oposto do "não dá tempo", que não oferece nada e deixa quem pede com a sensação de ter esbarrado em preguiça.
+O formato que funciona quase sempre tem a mesma cara: "até quinta-feira consigo te entregar o recorte X fechado e validado; se precisarmos incluir também Y e Z, a entrega passa para terça". Duas opções reais, viáveis e com data marcada. Quem solicitou escolhe o caminho — e, a partir daí, o combinado é dos dois. Isso é completamente diferente de responder "não dá tempo", uma frase seca que não oferece saída e deixa o solicitante sentindo que esbarrou em má vontade.
 
-O atrito nasce de três lugares, e todos são evitáveis. Nasce quando a negociação acontece na véspera, em vez de no briefing. Nasce quando quem negocia não conhece o suficiente do negócio para propor a troca certa. E nasce quando a área de dados nega por padrão — aí ela ganha a reputação de gargalo antes de discutir qualquer mérito, e cada pedido passa a vir por cima dela, o que é o pior resultado possível.
+Quando o atrito explode, quase sempre vem de um de três descuidos fáceis de evitar. Primeiro, deixar para negociar na véspera da entrega, quando o outro lado já contou com o número. Segundo, negociar sem entender o mínimo do negócio para sugerir uma troca que realmente ajude. Terceiro, cair no vício de dizer "não" no automático para tudo. Quando a área de dados ganha fama de gargalo, as áreas param de pedir — e começam a dar a volta por cima, montando números paralelos por conta própria.
 
-Vale um aviso sobre o tom: negociar escopo não é disputa de poder, é divisão de responsabilidade. Quando você oferece a troca, está dizendo que a decisão sobre o que cabe é de quem pede — e está transferindo para essa pessoa o risco da escolha. Quem negocia assim não perde autoridade: ganha a autoridade de quem sabe o que está fazendo. Quem aceita tudo, ao contrário, acumula promessa e distribui decepção.
+Vale ajustar também a postura mental. Negociar escopo não é queda de braço para ver quem manda mais; é dividir a responsabilidade pela prioridade. Quando você coloca as opções na mesa, está sendo transparente sobre o que cabe na agenda e deixando quem precisa da decisão escolher o que pesa mais. Quem trabalha assim ganha respeito de parceiro técnico. Já quem diz sim para tudo acumula promessas impossíveis e acaba entregando atraso e frustração para todo mundo.
 
-> Regra de Ouro — negociar escopo é oferecer opções com data, não recusar com justificativa. Quem oferece escolha é consultor; quem nega por hábito é obstáculo.
+> Regra de Ouro — negociar escopo é colocar opções viáveis com data na mesa, nunca recusar com desculpa. Quem oferece escolha age como consultor; quem trava sem alternativa vira obstáculo.
 
 ## Os hábitos invisíveis de quem se destaca
 
-### Quais são os quatro comportamentos que os analistas destacados têm e os outros não têm?
+### Quais são os quatro comportamentos que diferenciam os analistas que realmente se destacam?
 
-*Pergunta para você: Segundo a seção, quais são os quatro comportamentos que os analistas destacados têm e os outros não têm?*
+*Pergunta para você: Segundo a seção, quais são os quatro comportamentos que diferenciam os analistas que realmente se destacam?*
 
-Os quatro comportamentos não aparecem em nenhum manual de ferramenta. O primeiro é a validação antes do envio: o analista que se destaca confere o número antes de todo mundo, com amostra manual e origem declarada — não porque desconfia da própria competência, mas porque sabe que ninguém lhe dará tempo de consertar depois.
+Se você observar de perto os analistas mais respeitados dentro de uma empresa, vai notar quatro hábitos que nenhum curso de ferramenta ensina. O primeiro é validar antes de enviar: esse profissional confere os próprios números antes de apertar o botão, testa uma amostra na fonte e deixa a origem clara. Ele faz isso porque já aprendeu que, depois que um número errado entra numa sala de diretoria, ninguém te dá uma segunda chance tranquila para consertar.
 
-O segundo é a visão de negócio: ele pergunta o que a decisão vai fazer com o número antes de calcular o número. O terceiro é a comunicação executiva: ele abre com a conclusão, declara a ressalva e só depois mostra o caminho. O quarto é a postura de dono: quando o problema é estrutural, ele escala com nome e prazo em vez de absorver e reclamar no corredor.
+O segundo hábito é a visão de negócio. Antes de abrir o SQL ou o painel, ele quer entender o que vai acontecer na prática com aquele número — qual ação será tomada se o indicador subir ou cair. O terceiro é a comunicação executiva: em vez de contar a novela inteira de como extraiu os dados, ele abre direto pela conclusão, avisa as limitações do recorte e só depois mostra o detalhamento para quem quiser aprofundar. O quarto é a postura de dono: quando percebe que o problema é estrutural e se repete todo mês, ele não se conforma em remendar a planilha reclamando no café — ele leva o problema para cima com diagnóstico, responsável sugerido e proposta de prazo.
 
-O que une os quatro é uma mesma escolha: assumir o custo agora para não cobrar depois. Analista que não valida transfere o custo para a reunião; analista sem visão de negócio entrega a resposta certa da pergunta errada; analista que não comunica em formato executivo é ignorado apesar de estar certo; analista sem postura de dono vira cola humana para sempre.
+O fio que liga esses quatro comportamentos é a disposição de pagar o preço cedo para não pagar caro depois. Quem pula a validação empurra o constrangimento para a reunião; quem ignora o negócio responde perfeitamente a uma pergunta inútil; quem não sabe resumir é ignorado mesmo estando certo; e quem nunca escala o problema vira o quebra-galho eterno da empresa.
 
-Uma nota sobre o perfil que o mercado procura: é o mesmo perfil em T que vimos no Capítulo 7 — profundidade técnica para sustentar credibilidade e amplitude de negócio para traduzir entre áreas. Quem tem só o vertical é respeitado e consultado; quem tem só o horizontal é convidado e ignorado.
+É exatamente aqui que volta o perfil em T de que falamos no Capítulo 7: profundidade técnica suficiente para sustentar o que você afirma e repertório de negócio suficiente para conversar de igual para igual com outras áreas. Quem domina só a parte técnica costuma ser chamado apenas para tirar pedido; quem só fala bonito sem sustentar a base perde moral na primeira pergunta mais funda.
 
-Há um quinto comportamento, menos romântico e mais decisivo: o analista destacado protege a própria atenção. Ele sabe que o valor dele não está no volume de entregas, e sim na qualidade das três que importam — e por isso recusa, com educação e com data, o trabalho que não sustenta decisão nenhuma. Recusar não é falta de iniciativa: é a manutenção do único ativo que nenhuma ferramenta delega, que é a cabeça dele.
+Existe ainda um quinto hábito, menos glamouroso e igualmente decisivo: proteger a própria atenção. O analista maduro entende que seu valor não está em fechar cinquenta chamados irrelevantes na semana, mas em acertar com profundidade nas três entregas que realmente movem o ponteiro. Saber recusar com educação e transparência o que não apoia decisão nenhuma é cuidar do único ativo que nenhuma ferramenta substitui: a sua clareza mental.
 
 ## A comunicação executiva em três linhas
 
-### Qual é a estrutura de três linhas que faz um número ser lido pela diretoria?
+### Qual é a estrutura de três linhas que faz uma análise ser lida pela diretoria?
 
-*Pergunta para você: Segundo a seção, qual é a estrutura de três linhas que faz um número ser lido pela diretoria?*
+*Pergunta para você: Segundo a seção, qual é a estrutura de três linhas que faz uma análise ser lida pela diretoria?*
 
-A estrutura tem três linhas e cabe num cartão. A primeira é a Grande Ideia: a análise destilada em uma frase — ponto de vista, o que está em jogo e a chamada à ação. A segunda é a ressalva: o selo do número e o que ele não faz, declarados antes de qualquer gráfico. A terceira é o pedido: a decisão que você precisa da sala, com prazo.
+A estrutura que funciona com lideranças ocupadas cabe em três linhas curtas. A primeira traz a Grande Ideia: a síntese da sua análise em uma única frase direta, juntando o seu ponto de vista, o que está em jogo para o negócio e a ação sugerida. A segunda linha apresenta a ressalva: o nível de confiabilidade daquele dado e o que ele *não* responde, dito com transparência antes de abrir qualquer gráfico. A terceira fecha com o pedido: exatamente qual decisão precisa sair daquela sala e até quando.
 
-A ordem importa mais que o texto. Quem abre com método abre com processo, e processo em sessenta segundos de atenção é detalhe ignorado. Quem abre com a Grande Ideia compra os sessenta segundos seguintes — e é neles que a ressalva e o pedido entram. Diretoria não lê análise: lê a primeira linha e decide se vai ler o resto.
+A ordem dessas três linhas pesa mais do que o vocabulário bonito. Se você começa explicando a metodologia, as tabelas cruzadas e o histórico dos últimos seis meses, perde a atenção da sala antes de chegar ao ponto central. Diretoria raramente lê uma análise do início ao fim por curiosidade; ela lê a primeira frase e decide na hora se vale gastar os próximos cinco minutos no resto. Quando você abre pela Grande Ideia, compra a atenção necessária para que a ressalva e o pedido sejam ouvidos de verdade.
 
-O efeito colateral é profissional: quem escreve em três linhas é chamado para a reunião em que a decisão acontece, em vez de receber a decisão por e-mail. É a diferença entre participar do jogo e ouvir o placar. E o hábito se treina: toda análise que você fizer esta semana, escreva a Grande Ideia primeiro — se não couber numa frase, a análise ainda não está pronta.
+Esse hábito muda a sua posição dentro da empresa. Quem consegue resumir impacto em três linhas passa a ser convidado para as conversas em que as decisões acontecem, em vez de só ficar sabendo do resultado por e-mail na semana seguinte. E dá para treinar já na sua próxima entrega: antes de montar o primeiro slide ou gráfico, tente escrever a Grande Ideia em uma frase. Se você não conseguir, é sinal de que a análise ainda precisa amadurecer.
 
 ```fluxo: A análise que não é lida e a análise que decide
 
@@ -101,48 +103,46 @@ Reunião termina com próximo passo assinado
 
 **AS CINQUENTA HORAS QUE EU DEVOLVI**
 
-Em 2019, na Stanley Black & Decker, eu era coordenador de uma equipe de três analistas e o time estava afogado em recorrente: todo dia um consolidado, toda semana um fechamento, todo mês uma maratona. Ninguém tocava em projeto estratégico nenhum, e todos reclamavam que não havia tempo.
+Em 2019, na Stanley Black & Decker, eu coordenava uma equipe de três analistas e estávamos todos afogados em trabalho recorrente: consolidado diário, fechamento toda semana, maratona no fim do mês. Nenhum projeto estratégico saía do papel, e a sensação geral era de correr o dia inteiro sem sair do lugar.
 
-Separei as duas filas num quadro. O recorrente era oitenta por cento do tempo e respondia por vinte por cento do valor. Automatizamos três consolidados — o de vendas, o de canal e o de recuperação — e o tempo recorrente caiu pela metade. As cinquenta horas semanais que voltaram não viraram folga: viraram o Daily Sales, a camada de definições e o Sales Cockpit que os outros capítulos deste livro contam.
+Resolvi colocar todas as demandas num quadro e separar as duas filas. O susto veio rápido: o trabalho recorrente consumia cerca de oitenta por cento das nossas horas e gerava uma fração pequena do valor percebido. Atacamos a raiz e automatizamos três consolidados pesados — vendas, canal e recuperação —, derrubando o esforço repetitivo pela metade. As cerca de cinquenta horas semanais que recuperamos não viraram tempo ocioso: foi dali que nasceram o Daily Sales, a camada de definições e o Sales Cockpit que aparecem ao longo deste livro.
 
-A lição que carrego: gestão de prazo não é fazer mais rápido — é parar de fazer o que pode ser feito sem gente. O analista que só corre recorrente nunca vira estrategista; vira exausto. E time exausto não inova, apenas sobrevive com qualidade decrescente.
-
-**Conexão com o capítulo:** destaque não é velocidade — é saber qual fila você está servindo e negociar a outra sem criar inimigo.
+**Conexão com o capítulo:** gerir prazos não é digitar mais depressa, mas parar de gastar energia humana no que pode rodar sozinho — e negociar a fila com clareza antes de se afogar.
 
 ## IA em Ação — como a máquina acelera esta etapa
 
-- **Separadora de filas:** cole a lista das suas tarefas do mês; ela devolve a divisão entre recorrente e estratégico, com o custo de cada uma. Você só corrige a classificação.
-- **Redatora de escopo:** dite o pedido; ela devolve o escopo negociado em cinco linhas e as duas opções de troca com data. Você escolhe quais oferecer.
-- **Destiladora da Grande Ideia:** alimente a análise pronta; ela devolve a frase de abertura e as três ressalvas. Você aprova ou reescreve — e reescrever é quase sempre melhor.
-- **Limite crítico:** decidir o que não entregar é ato de gestão, não de texto. A máquina oferece opções; quem escolhe a troca é você.
+- **Raio-X das filas:** cole a lista das suas entregas do mês e peça para separar o que é recorrente do que é estratégico, estimando onde o tempo está vazando.
+- **Rascunho de escopo e troca:** descreva o pedido recebido e peça um escopo negociado em cinco linhas com duas opções de prazo para apresentar ao solicitante.
+- **Teste da Grande Ideia:** cole o resumo da sua análise e peça para condensar a frase de abertura e listar as principais ressalvas — depois ajuste com as suas palavras.
+- **Limite crítico:** escolher o que fica de fora da semana é decisão de gestão, não de texto. A máquina ajuda a formular as opções; quem sustenta a conversa é você.
 
 ## Na prática — o que fazer na segunda-feira
 
 **Checklist de ação:**
 
-Liste tudo que você fez no último mês e separe em recorrente e estratégico
+Liste tudo o que você entregou no último mês e separe o que era recorrente do que era estratégico
 
-Automatize ou elimine um recorrente — um só — e devolva o tempo ao estratégico
+Escolha um único relatório recorrente para automatizar ou simplificar nesta quinzena
 
-Na próxima demanda, escreva o escopo negociado antes de começar
+Na próxima demanda que chegar, escreva o escopo negociado antes de começar a puxar dados
 
-Escreva a Grande Ideia da sua análise atual em uma frase — se não couber, simplifique
+Treine resumir a Grande Ideia da sua análise atual em uma frase curta antes de abrir o gráfico
 
-Antes de enviar, confira a origem do número e declare a ressalva na primeira linha
+Antes de disparar o e-mail, confira a origem do número e deixe a principal ressalva visível logo no início
 
 ## Como responderia?
 
-*Pergunta para você: O que distingue a demanda recorrente do projeto estratégico e por que misturá-los é o erro mais comum? (na seção "As duas filas: o recorrente e o estratégico")*
+*Pergunta para você: Qual é a diferença entre demanda recorrente e projeto estratégico, e por que misturar os dois gera tanto desgaste? (na seção "As duas filas: o recorrente e o estratégico")*
 
-*Pergunta para você: Como negociar escopo sem que a negociação pareça resistência? (na seção "Negociar escopo sem criar atrito")*
+*Pergunta para você: Como negociar escopo sem parecer resistente ou difícil de lidar? (na seção "Negociar escopo sem criar atrito")*
 
-*Pergunta para você: Quais são os quatro comportamentos que os analistas destacados têm e os outros não têm? (na seção "Os hábitos invisíveis de quem se destaca")*
+*Pergunta para você: Quais são os quatro comportamentos que diferenciam os analistas que realmente se destacam? (na seção "Os hábitos invisíveis de quem se destaca")*
 
-*Pergunta para você: Qual é a estrutura de três linhas que faz um número ser lido pela diretoria? (na seção "A comunicação executiva em três linhas")*
+*Pergunta para você: Qual é a estrutura de três linhas que faz uma análise ser lida pela diretoria? (na seção "A comunicação executiva em três linhas")*
 
 ## O que vamos ver no próximo capítulo?
 
-O Capítulo 11 fecha a travessia: da função técnica para a coordenação. Os erros clássicos de quem chega lá na primeira viagem, como delegar sem microgerenciar, como desenvolver analistas, como dizer não à diretoria com argumento de negócio e como construir uma área respeitada em vez de temida. Guarde deste capítulo uma só coisa: negociar escopo é oferecer opções com data — e quem oferece escolha é consultor, não obstáculo.
+No Capítulo 11, chegamos à última etapa da jornada: a passagem da cadeira técnica para a coordenação. Vamos falar dos cinco tropeços mais comuns da primeira viagem como líder, como delegar sem virar fiscal de tela, como desenvolver gente de verdade, como dizer não à diretoria com argumento de negócio e como construir uma área respeitada. Leve deste capítulo uma regra prática: negociar escopo é oferecer opções com data — e quem oferece caminhos claros deixa de ser visto como obstáculo e passa a ser tratado como parceiro.
 
 ## Referências
 
